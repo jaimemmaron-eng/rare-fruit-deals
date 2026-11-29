@@ -4,7 +4,7 @@
  "scope": "Named cold-hardy grape cultivars for fresh eating, juice, jelly and wine, shippable to Annandale, NJ (zone 6b/7a): American (Vitis labrusca and relatives) and cold-hardy American-European hybrids that survive zone 5-6 winters. Muscadines (zone 7b+), ungrafted European wine grapes (V. vinifera) and unnamed generic vines are left out. Own-rooted vines are the norm here; grafted vines are noted.",
  "last_run": {
   "date": "2026-11-29",
-  "summary": "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren.",
+  "summary": "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren. Reworded five grape descriptions so the site's trait tags match the sources.",
   "gaps": [
    "Wikipedia La Crosse page could not be fetched; La Crosse breeder not recorded",
    "Crimson Pearl ripening and disease details not found in sources opened",
@@ -13,7 +13,8 @@
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren"
+   "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren",
+   "Reworded five grape descriptions so the site's trait tags match the sources"
   ]
  },
  "history_log": [
@@ -33,7 +34,7 @@
   "Nov 5: no changes at the 7 nurseries checked",
   "Nov 9: no changes at the 12 nurseries checked",
   "Nov 10: New listings at Double A Vineyards: Corot Noir ($12.75), Noiret ($12.75), Cayuga White ($12.75); New listings at TN Nursery: Concord ($19), Catawba ($19), Fredonia ($19), Niagara ($19); New listings at McKay Nursery: Concord ($28.99); New listings at Maya Gardens: Steuben (sold out), Concord (sold out), Niagara (sold out); Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out); Added Corot Noir, Noiret and Cayuga White from Double A Vineyards; Bower & Branch and Fruition Seeds had nothing in scope",
-  "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren"
+  "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren; Reworded five grape descriptions so the site's trait tags match the sources"
  ],
  "sources": {
   "directories": [],
@@ -1628,7 +1629,7 @@
     "Frontenac gris"
    ],
    "summary": "Pink-gray mutation of Frontenac for white and rosé-tinged wines with peach and pineapple notes.",
-   "description": "A gray-pink-skinned variant of Frontenac released by the University of Minnesota in 2003, made into white-style wines with peach, pineapple and honey flavors. The vigorous, semi-trailing vine is very cold-hardy, proven to -35°F, and ripens midseason (late September in Minnesota). It has very low susceptibility to downy mildew and bunch rot but is moderately susceptible to powdery mildew and leaf phylloxera.",
+   "description": "A gray-pink-skinned variant of Frontenac released by the University of Minnesota in 2003, made into white-style wines with peach, pineapple and honey flavors. The vigorous, semi-trailing vine is very cold-hardy, proven to -35°F, and ripens midseason, around the end of September in Minnesota. It has very low susceptibility to downy mildew and bunch rot but is moderately susceptible to powdery mildew and leaf phylloxera.",
    "one_liner": "The pink-skinned Frontenac for white wine in cold winters",
    "refs": [
     "https://mnhardy.umn.edu/frontenac-gris",
@@ -1662,7 +1663,7 @@
     "Frontenac blanc"
    ],
    "summary": "Golden-skinned Frontenac mutation for classic white and ice wines, very cold-hardy.",
-   "description": "A yellow-to-golden-skinned mutation in the Frontenac family, first noticed in Quebec in 2005 and available from 2012, making naturally white wines with citrus and tropical-fruit notes. The high-vigor, semi-trailing vine is very cold-hardy, to -35°F with little injury, and suited to USDA zone 4 and parts of zone 3. It ripens midseason in late September, earlier than Frontenac, and is moderately susceptible to powdery mildew and black rot and highly susceptible to leaf phylloxera.",
+   "description": "A yellow-to-golden-skinned mutation in the Frontenac family, first noticed in Quebec in 2005 and available from 2012, making naturally white wines with citrus and tropical-fruit notes. The high-vigor, semi-trailing vine is very cold-hardy, to -35°F with little injury, and suited to USDA zone 4 and parts of zone 3. It ripens midseason, around the end of September and before Frontenac, and is moderately susceptible to powdery mildew and black rot and highly susceptible to leaf phylloxera.",
    "one_liner": "The golden Frontenac for crisp whites and ice wine",
    "refs": [
     "https://mnhardy.umn.edu/frontenac-blanc",
@@ -1812,7 +1813,7 @@
    "name": "Kay Gray",
    "aliases": [],
    "summary": "Very hardy, disease-resistant early white grape from Elmer Swenson.",
-   "description": "An Elmer Swenson hybrid from about 1980, an early-ripening white grape for the table and wine, with small clusters and berries and low acid. The very vigorous, trailing vine is very cold-hardy and has only slight susceptibility to the major grape diseases. Its flowers are female, so it needs a pollinator, and it is a parent of Brianna and Louise Swenson.",
+   "description": "An Elmer Swenson hybrid from about 1980, an early-ripening white grape for the table and wine, with small clusters and berries and low acid. The very vigorous, trailing vine is very cold-hardy and is noted for exceptional disease resistance. Its flowers are female, so it needs a pollinator, and it is a parent of Brianna and Louise Swenson.",
    "one_liner": "The tough, early white that needs a pollinator",
    "refs": [
     "https://en.wikipedia.org/wiki/Kay_Gray",
@@ -1984,7 +1985,7 @@
     "Ravat 51"
    ],
    "summary": "Hardy French hybrid white prized for dessert wines.",
-   "description": "A French hybrid also known as Ravat 51, prized for white and especially dessert wines. The vine is hardy with late bud break and low to moderate vigor and productivity; its small, very compact clusters are highly susceptible to botrytis.",
+   "description": "A French hybrid also known as Ravat 51, prized for white and especially dessert wines. The vine is hardy and slow to break bud in spring, with modest vigor and yields; its small, very tight clusters are highly susceptible to botrytis.",
    "one_liner": "The late-budding white for sweet dessert wine",
    "refs": [
     "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf"
@@ -2009,7 +2010,7 @@
    "name": "Chardonel",
    "aliases": [],
    "summary": "Cornell Seyval x Chardonnay white wine grape.",
-   "description": "A Cornell white wine grape from Seyval and Chardonnay, with good potential for sparkling wine. It is nearly as cold-hardy as Seyval but susceptible to phomopsis cane and leaf spot, which must be controlled to prevent fruit rot.",
+   "description": "A Cornell white wine grape from Seyval and Chardonnay, with good potential for sparkling wine. Its winter hardiness is close to Seyval's, but it is susceptible to phomopsis cane and leaf spot, which must be controlled to prevent fruit rot.",
    "one_liner": "The Chardonnay-blooded white, for still or sparkling wine",
    "refs": [
     "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf",
