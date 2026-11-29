@@ -934,7 +934,7 @@ main{overflow-x:clip}
 .psec{margin-top:34px;scroll-margin-top:140px}
 .fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;margin-top:12px}
 .fit div{border-radius:12px;padding:16px 18px}
-.fit .yes{background:var(--ok-bg)}.fit .no{background:var(--est-bg)}
+.fit .yes{background:var(--ok-bg)}.fit .no{background:var(--est-bg)}.fit .none{background:var(--card2);border:1px solid var(--line)}.fit .none b{color:var(--soft)}
 .fit b{display:block;font-weight:900;font-size:16.5px;margin-bottom:8px}.fit .yes b{color:var(--ok)}.fit .no b{color:var(--est)}
 .fit ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px}
 .two{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;margin-top:12px}
@@ -3251,7 +3251,7 @@ function profileView() {
   </div></nav>
   <section class="psec" id="p-fit"><h2 class="h2">Is ${esc(v.name)} right for you?</h2>
     <div class="fit"><div class="yes"><b>Great if you…</b><ul>${f.good.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
-    <div class="no"><b>Think twice if…</b><ul>${(f.bad.length ? f.bad : ["nothing stands out in what we've gathered so far"]).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>
+    ${f.bad.length ? `<div class="no"><b>Think twice if…</b><ul>${f.bad.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : `<div class="none"><b>Downsides?</b><ul><li>None reported yet. We'll add any as we learn more.</li></ul></div>`}</div>
   </section>
   <section class="psec" id="p-grow"><div class="two">
     <div class="card"><h2 class="h2">Growing profile</h2>
