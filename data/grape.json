@@ -1,22 +1,19 @@
 {
  "fruit": "grape",
- "updated": "2026-11-10",
+ "updated": "2026-11-29",
  "scope": "Named cold-hardy grape cultivars for fresh eating, juice, jelly and wine, shippable to Annandale, NJ (zone 6b/7a): American (Vitis labrusca and relatives) and cold-hardy American-European hybrids that survive zone 5-6 winters. Muscadines (zone 7b+), ungrafted European wine grapes (V. vinifera) and unnamed generic vines are left out. Own-rooted vines are the norm here; grafted vines are noted.",
  "last_run": {
-  "date": "2026-11-10",
-  "summary": "New listings at Double A Vineyards: Corot Noir ($12.75), Noiret ($12.75), Cayuga White ($12.75). New listings at TN Nursery: Concord ($19), Catawba ($19), Fredonia ($19), Niagara ($19). New listings at McKay Nursery: Concord ($28.99). New listings at Maya Gardens: Steuben (sold out), Concord (sold out), Niagara (sold out). Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out). Added Corot Noir, Noiret and Cayuga White from Double A Vineyards. Bower & Branch and Fruition Seeds had nothing in scope.",
+  "date": "2026-11-29",
+  "summary": "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren.",
   "gaps": [
-   "Regent page at Double A did not load",
-   "Hand Picked Nursery leads (Himrod, Einset, Niagara, Swenson Red) not checked tonight"
+   "Wikipedia La Crosse page could not be fetched; La Crosse breeder not recorded",
+   "Crimson Pearl ripening and disease details not found in sources opened",
+   "Hardiness for UVM-sourced cultivars given only on a relative scale, so hardy_to left blank"
   ],
-  "checked": [
-   "double-a-vineyards"
-  ],
+  "checked": [],
   "held": [],
   "notes": [
-   "Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out)",
-   "Added Corot Noir, Noiret and Cayuga White from Double A Vineyards",
-   "Bower & Branch and Fruition Seeds had nothing in scope"
+   "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren"
   ]
  },
  "history_log": [
@@ -35,7 +32,8 @@
   "Nov 2: no changes at the 8 nurseries checked",
   "Nov 5: no changes at the 7 nurseries checked",
   "Nov 9: no changes at the 12 nurseries checked",
-  "Nov 10: New listings at Double A Vineyards: Corot Noir ($12.75), Noiret ($12.75), Cayuga White ($12.75); New listings at TN Nursery: Concord ($19), Catawba ($19), Fredonia ($19), Niagara ($19); New listings at McKay Nursery: Concord ($28.99); New listings at Maya Gardens: Steuben (sold out), Concord (sold out), Niagara (sold out); Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out); Added Corot Noir, Noiret and Cayuga White from Double A Vineyards; Bower & Branch and Fruition Seeds had nothing in scope"
+  "Nov 10: New listings at Double A Vineyards: Corot Noir ($12.75), Noiret ($12.75), Cayuga White ($12.75); New listings at TN Nursery: Concord ($19), Catawba ($19), Fredonia ($19), Niagara ($19); New listings at McKay Nursery: Concord ($28.99); New listings at Maya Gardens: Steuben (sold out), Concord (sold out), Niagara (sold out); Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out); Added Corot Noir, Noiret and Cayuga White from Double A Vineyards; Bower & Branch and Fruition Seeds had nothing in scope",
+  "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren"
  ],
  "sources": {
   "directories": [],
@@ -65,7 +63,8 @@
    "Hand Picked Nursery: Himrod, Einset Seedless, Swenson Red, Cowart Muscadine grapes listed, not on file",
    "Double A Vineyards: Regent (page URL not found), Alwood, VanBuren, Sheridan, Joy, Gratitude, Everest Seedless, Norton, Chambourcin grapes listed, not on file; Corot Noir, Noiret and Cayuga White added Nov 10",
    "Maya Gardens: Canadice, Vanessa, Lakemont, Suffolk Red, Einset grapes named on its Steuben page, product pages not read",
-   "McKay Nursery: only the Concord page read (site search blocked); check for other grape pages"
+   "McKay Nursery: only the Concord page read (site search blocked); check for other grape pages",
+   "Double A Vineyards / Grafted Grapevine Nursery: named as licensees for Arandell, Aromella and Valvin Muscat (Cornell), not on file"
   ]
  },
  "nurseries": [
@@ -1621,6 +1620,449 @@
    "notes": [],
    "fruit": "grape",
    "first_seen": "2026-11-10"
+  },
+  {
+   "id": "frontenac-gris",
+   "name": "Frontenac Gris",
+   "aliases": [
+    "Frontenac gris"
+   ],
+   "summary": "Pink-gray mutation of Frontenac for white and rosé-tinged wines with peach and pineapple notes.",
+   "description": "A gray-pink-skinned variant of Frontenac released by the University of Minnesota in 2003, made into white-style wines with peach, pineapple and honey flavors. The vigorous, semi-trailing vine is very cold-hardy, proven to -35°F, and ripens midseason (late September in Minnesota). It has very low susceptibility to downy mildew and bunch rot but is moderately susceptible to powdery mildew and leaf phylloxera.",
+   "one_liner": "The pink-skinned Frontenac for white wine in cold winters",
+   "refs": [
+    "https://mnhardy.umn.edu/frontenac-gris",
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": {
+    "name": "University of Minnesota (2003)",
+    "kind": "university",
+    "short": "Minnesota"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "White wine",
+    "Cold hardy to -35F",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "frontenac-blanc",
+   "name": "Frontenac Blanc",
+   "aliases": [
+    "Frontenac blanc"
+   ],
+   "summary": "Golden-skinned Frontenac mutation for classic white and ice wines, very cold-hardy.",
+   "description": "A yellow-to-golden-skinned mutation in the Frontenac family, first noticed in Quebec in 2005 and available from 2012, making naturally white wines with citrus and tropical-fruit notes. The high-vigor, semi-trailing vine is very cold-hardy, to -35°F with little injury, and suited to USDA zone 4 and parts of zone 3. It ripens midseason in late September, earlier than Frontenac, and is moderately susceptible to powdery mildew and black rot and highly susceptible to leaf phylloxera.",
+   "one_liner": "The golden Frontenac for crisp whites and ice wine",
+   "refs": [
+    "https://mnhardy.umn.edu/frontenac-blanc",
+    "https://midwestwinepress.com/2014/05/20/frontenac-blanc/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": 4,
+   "tags": [
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "White wine",
+    "Cold hardy to -35F",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crimson-pearl",
+   "name": "Crimson Pearl",
+   "aliases": [],
+   "summary": "Tom Plocher's hardiest red wine grape, a sibling of Petite Pearl.",
+   "description": "A red wine grape from Minnesota breeder Tom Plocher, from the same 1996 cross as Petite Pearl, with Manitoba riparia in its background. It is described as the hardiest of Plocher's wine grapes, hardening off quickly in fall and surviving test plots near Duluth, Minnesota. Ripening and disease details are not yet well documented.",
+   "one_liner": "The hardiest of the Plocher reds, for the far north",
+   "refs": [
+    "https://midwestwinepress.com/2016/02/15/tom-plocher/"
+   ],
+   "breeder": {
+    "name": "Tom Plocher",
+    "kind": "breeder",
+    "short": "Plocher"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "Red wine"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "valvin-muscat",
+   "name": "Valvin Muscat",
+   "aliases": [],
+   "summary": "Cornell muscat white wine grape for floral semi-dry or dessert wines.",
+   "description": "Released by Cornell in 2006 from a cross of Muscat du Moulin and Muscat Ottonel, for spicy, floral muscat wines finished semi-dry or sweet. It ripens mid-season and is moderately winter-hardy; Cornell advises some care with disease control and growing it on suitable rootstocks.",
+   "one_liner": "The Cornell muscat for floral, aromatic whites",
+   "refs": [
+    "https://ctl.cornell.edu/wp-content/uploads/products/valvinmuscat-web.pdf",
+    "https://www.news.cornell.edu/stories/2006/07/cornell-releases-three-new-wine-grape-varieties"
+   ],
+   "breeder": {
+    "name": "Cornell University (2006)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Muscat flavor",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "arandell",
+   "name": "Arandell",
+   "aliases": [],
+   "summary": "Disease-resistant Cornell red wine grape suited to low-spray growing.",
+   "description": "Released by Cornell in 2013, a mid-season red wine grape making dark red wines with clean berry aromas. It has a high degree of natural disease resistance, with superior resistance to downy and powdery mildew, and is recommended for minimal-spray or organic growing. It is moderately winter-hardy, with primary bud injury around -13°F.",
+   "one_liner": "The disease-resistant red for low-spray vineyards",
+   "refs": [
+    "https://midwestwinepress.com/2013/02/08/cornell-releases-new-grapes/",
+    "https://blogs.cornell.edu/grapes/production/cornell-grape-varieties/"
+   ],
+   "breeder": {
+    "name": "Cornell University (2013)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "Red wine",
+    "Disease resistant",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "aromella",
+   "name": "Aromella",
+   "aliases": [],
+   "summary": "Aromatic Cornell muscat-type white from Traminette x Ravat 34.",
+   "description": "Released by Cornell in 2013 from a 1976 cross of Traminette and Ravat 34, for aromatic semi-dry white wines with peach and tropical-fruit notes. The vine is winter-hardy, having come through -16°F at its Finger Lakes test site, and is expected to be productive there.",
+   "one_liner": "The aromatic muscat-style white from the Finger Lakes",
+   "refs": [
+    "https://cals.cornell.edu/news/2014/09/new-wine-cornells-latest-grape-variety",
+    "https://midwestwinepress.com/2013/02/08/cornell-releases-new-grapes/"
+   ],
+   "breeder": {
+    "name": "Cornell University (2013)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Muscat flavor",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "kay-gray",
+   "name": "Kay Gray",
+   "aliases": [],
+   "summary": "Very hardy, disease-resistant early white grape from Elmer Swenson.",
+   "description": "An Elmer Swenson hybrid from about 1980, an early-ripening white grape for the table and wine, with small clusters and berries and low acid. The very vigorous, trailing vine is very cold-hardy and has only slight susceptibility to the major grape diseases. Its flowers are female, so it needs a pollinator, and it is a parent of Brianna and Louise Swenson.",
+   "one_liner": "The tough, early white that needs a pollinator",
+   "refs": [
+    "https://en.wikipedia.org/wiki/Kay_Gray",
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": {
+    "name": "Elmer Swenson",
+    "kind": "breeder",
+    "short": "Swenson"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Table grape",
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "Disease resistant",
+    "Needs a pollinator",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "la-crosse",
+   "name": "La Crosse",
+   "aliases": [
+    "LaCrosse"
+   ],
+   "summary": "Early, hardy Seyval-derived white wine grape.",
+   "description": "A Seyval-derived white wine grape that ripens early, slightly before Seyval, and is more cold-hardy. The very vigorous, semi-upright vine has medium-small tight clusters with thin skins prone to leaking, and it is highly susceptible to black rot and bunch rot. Its wine is fruitier than Seyval's.",
+   "one_liner": "The early, hardier Seyval-style white",
+   "refs": [
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf",
+    "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "White wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "swenson-white",
+   "name": "Swenson White",
+   "aliases": [],
+   "summary": "Very hardy late white for table use and floral wine.",
+   "description": "A white grape for the table and for high-quality wine with a pronounced floral aroma. It is very cold-hardy and late-ripening, with a semi-trailing vine and moderate susceptibility to downy and powdery mildew; it is very sensitive to 2,4-D and dicamba drift.",
+   "one_liner": "The very hardy late white for eating and floral wine",
+   "refs": [
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Table grape",
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "White wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "leon-millot",
+   "name": "Léon Millot",
+   "aliases": [
+    "Leon Millot"
+   ],
+   "summary": "Early, vigorous red wine hybrid similar to Maréchal Foch.",
+   "description": "An early-ripening red wine hybrid similar to Maréchal Foch but usually more vigorous and productive, with small, tight clusters. The very vigorous, trailing vine is cold-hardy but highly susceptible to powdery mildew and sensitive to sulfur.",
+   "one_liner": "The early red like Foch, only more vigorous",
+   "refs": [
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "Cold-hardy hybrid",
+    "Red wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "elvira",
+   "name": "Elvira",
+   "aliases": [],
+   "summary": "Very hardy American white wine grape with labrusca flavor.",
+   "description": "An American hybrid white wine grape making labrusca-flavored, often acidic wine. The very vigorous, semi-trailing vine is very cold-hardy and ripens late-midseason, but needs cluster thinning, its berries are prone to cracking, and it is highly susceptible to bunch rot.",
+   "one_liner": "The very hardy old American white for country wine",
+   "refs": [
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "seyval-blanc",
+   "name": "Seyval Blanc",
+   "aliases": [
+    "Seyval",
+    "Seyve-Villard 5-276"
+   ],
+   "summary": "Widely planted French hybrid white wine grape.",
+   "description": "A French hybrid (Seyve-Villard 5-276) that is among the most widely planted hybrids east of the Rockies, making white wine with honeysuckle, grapefruit and melon aromas. The vine tends to overbear and needs cluster and shoot thinning, and its clusters are very susceptible to botrytis bunch rot.",
+   "one_liner": "The classic eastern hybrid white, a heavy cropper",
+   "refs": [
+    "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "vignoles",
+   "name": "Vignoles",
+   "aliases": [
+    "Ravat 51"
+   ],
+   "summary": "Hardy French hybrid white prized for dessert wines.",
+   "description": "A French hybrid also known as Ravat 51, prized for white and especially dessert wines. The vine is hardy with late bud break and low to moderate vigor and productivity; its small, very compact clusters are highly susceptible to botrytis.",
+   "one_liner": "The late-budding white for sweet dessert wine",
+   "refs": [
+    "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "chardonel",
+   "name": "Chardonel",
+   "aliases": [],
+   "summary": "Cornell Seyval x Chardonnay white wine grape.",
+   "description": "A Cornell white wine grape from Seyval and Chardonnay, with good potential for sparkling wine. It is nearly as cold-hardy as Seyval but susceptible to phomopsis cane and leaf spot, which must be controlled to prevent fruit rot.",
+   "one_liner": "The Chardonnay-blooded white, for still or sparkling wine",
+   "refs": [
+    "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf",
+    "https://blogs.cornell.edu/grapes/production/cornell-grape-varieties/"
+   ],
+   "breeder": {
+    "name": "Cornell University",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "van-buren",
+   "name": "Van Buren",
+   "aliases": [],
+   "summary": "Early Concord-type blue grape for eating and juice.",
+   "description": "A Cornell blue grape released in 1935 from Fredonia x Worden, an early-ripening Concord type for the table and juice. It is cold-hardy.",
+   "one_liner": "The early Concord-type, ripe before Concord",
+   "refs": [
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf",
+    "https://blogs.cornell.edu/grapes/production/cornell-grape-varieties/"
+   ],
+   "breeder": {
+    "name": "Cornell University (1935)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Table grape",
+    "Juice & jelly",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-11-29"
   }
  ],
  "listings": [
