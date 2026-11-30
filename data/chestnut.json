@@ -1,23 +1,19 @@
 {
  "fruit": "chestnut",
- "updated": "2026-11-11",
+ "updated": "2026-11-30",
  "scope": "Named chestnut cultivars for zone 6b/7a sold as grafted, layered, tissue-culture or self-rooted trees, which come true to name: Chinese, Japanese, European, European × Japanese and complex hybrids, plus the Dunstan line, which is sold only as seedlings and tagged so. Seedlings grown from a named cultivar, unnamed seedlings, horse chestnut (Aesculus) and water chestnut are left out. Prices are for one grafted tree, the 2–4 ft size where a seller offers it. Every chestnut needs a second, pollen-producing tree nearby; pollen-sterile types are tagged.",
  "last_run": {
-  "date": "2026-11-11",
-  "summary": "New listings at Spencer Creek Nursery: Colossal (sold out), Bouche de Bétizac (sold out), Gillet (sold out), Layeroka (sold out), Marron Comballe (sold out), Marrone di Val di Susa (sold out), Marrone di Chiusa Pesio (sold out), Marsol (sold out). Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts. Eight are tracked, all out of stock until new orders open. EBB Farms had only seedlings. Nolin River and England's Orchard still block automated reading. New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock).",
+  "date": "2026-11-30",
+  "summary": "Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane.",
   "gaps": [
-   "Spencer Creek has about 18 more named cultivars (e.g. Bisalta #3, Bracalla, Marron du Var, Prolific, Whitten North/South, Nevada, Primato, Szego, Tanzawa, Torakuri, Tsukuba) whose grafted prices weren't readable tonight.",
-   "Nolin River and England's Orchard & Nursery block automated reading (robots), so not checked.",
-   "Stark Bro's Peach and Auburn Homestead chestnuts are out of stock with no price or grafted status, so not added."
+   "Auburn Homestead vs AU Homestead: taken as the same Auburn University selection; no source states the long name outright.",
+   "CAES cultivar list N–Z pages not read verbatim; Nanking, Meiling, Kuling, Orrin, Carolina, Jersey Gem, Little Giant, Lockwood, Labor Day and AU Cropper left for a later night (names only so far).",
+   "Bellefer, Maridonne and Heritage rest on one source each."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts",
-   "Eight are tracked, all out of stock until new orders open",
-   "EBB Farms had only seedlings",
-   "Nolin River and England's Orchard still block automated reading",
-   "New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock)"
+   "Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane"
   ]
  },
  "history_log": [
@@ -28,7 +24,8 @@
   "Nov 2: no changes at the 2 nurseries checked",
   "Nov 5: no changes at the 2 nurseries checked",
   "Nov 9: no changes at the 5 nurseries checked",
-  "Nov 11: New listings at Spencer Creek Nursery: Colossal (sold out), Bouche de Bétizac (sold out), Gillet (sold out), Layeroka (sold out), Marron Comballe (sold out), Marrone di Val di Susa (sold out), Marrone di Chiusa Pesio (sold out), Marsol (sold out); Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts; Eight are tracked, all out of stock until new orders open; EBB Farms had only seedlings; Nolin River and England's Orchard still block automated reading; New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock)"
+  "Nov 11: New listings at Spencer Creek Nursery: Colossal (sold out), Bouche de Bétizac (sold out), Gillet (sold out), Layeroka (sold out), Marron Comballe (sold out), Marrone di Val di Susa (sold out), Marrone di Chiusa Pesio (sold out), Marsol (sold out); Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts; Eight are tracked, all out of stock until new orders open; EBB Farms had only seedlings; Nolin River and England's Orchard still block automated reading; New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock)",
+  "Nov 30: Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane"
  ],
  "sources": {
   "directories": [
@@ -765,6 +762,354 @@
    "awards": [],
    "first_seen": "2026-10-22",
    "notes": []
+  },
+  {
+   "id": "qing",
+   "name": "Qing",
+   "aliases": [],
+   "summary": "Sweet, mahogany-shelled Chinese-type chestnut that stores well.",
+   "description": "A Chinese-type chestnut described by The American Chestnut Foundation as a Chinese × chinquapin hybrid, with medium to large, shiny mahogany nuts of excellent sweet flavor that store well. The tree has a compact, spreading crown with good branch angles and is a heavy producer that can set too many nuts; in Missouri trials nuts fall in early October.",
+   "one_liner": "The sweet, heavy-bearing one whose nuts store well",
+   "refs": [
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agroforestry/af1007.pdf",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "aliases": [],
+   "summary": "Chinese chestnut with consistently large nuts, slow to come into bearing.",
+   "description": "A Chinese chestnut known for consistently large nuts. Missouri trials found it slow to start, not reaching commercial production until about age 15, later than the other recommended cultivars; its seedlings have also made good seedling orchards.",
+   "one_liner": "The big-nut Chinese chestnut, if you can wait for it",
+   "refs": [
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agroforestry/af1007.pdf",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "eaton",
+   "name": "Eaton",
+   "aliases": [],
+   "summary": "Chinese × (Japanese × American) hybrid with excellent nuts but a graft-failure problem.",
+   "description": "An open-pollinated hybrid of Chinese chestnut with a Japanese × American parent, from the Connecticut chestnut work of R.A. Jaynes. It produces excellent-quality nuts, but the University of Missouri no longer recommends it because many grafted trees fail 7–8 years or more after grafting.",
+   "one_liner": "The excellent-nut hybrid with a delayed graft-failure warning",
+   "refs": [
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agroforestry/af1007.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "au-homestead",
+   "name": "AU Homestead",
+   "aliases": [
+    "Auburn Homestead"
+   ],
+   "summary": "Chinese chestnut selection from Auburn University.",
+   "description": "A Chinese chestnut selection from Auburn University in Alabama, listed among recommended eastern cultivars by The American Chestnut Foundation. It is the seed parent of Auburn's very-large-nut wildlife chestnut AU Buck II; few other traits are documented in the sources we read.",
+   "one_liner": "The AU Homestead selection we're still learning about",
+   "refs": [
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://patents.google.com/patent/USPP20337"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "revival",
+   "name": "Revival",
+   "aliases": [],
+   "summary": "Vigorous, blight-resistant American × Chinese hybrid with large sweet nuts.",
+   "description": "A grafted, patented selection (1985) from the Dunstan American × Chinese chestnut line, combining an American chestnut with the Chinese cultivars Kuling, Meiling and Nanking. Its patent describes very high blight resistance, a vigorous upright tree, and large, very sweet nuts (about 24–32 per pound) that ripen over a short season from mid-September to October 1.",
+   "one_liner": "The vigorous blight-resistant hybrid with large sweet nuts",
+   "refs": [
+    "https://patents.google.com/patent/USPP5537",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": {
+    "name": "Robert D. Wallace",
+    "kind": "breeder",
+    "short": "Wallace"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid",
+    "Blight resistant"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "willamette",
+   "name": "Willamette",
+   "aliases": [],
+   "summary": "Blight-resistant American × Chinese hybrid with extremely large nuts that drop free.",
+   "description": "A patented (1990) third-generation seedling of the Dunstan American × Chinese chestnut line, grown as a grafted tree. It bears extremely large, rounded, chocolate-brown nuts (about 18–22 per pound) that ripen in mid-September and fall free of the bur, with a thin, easily removed pellicle; the tree is upright, about as wide as tall, and described as highly blight-resistant.",
+   "one_liner": "The giant-nut hybrid that drops clean for easy harvest",
+   "refs": [
+    "https://patents.google.com/patent/USPP7195",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid",
+    "Blight resistant"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "heritage",
+   "name": "Heritage",
+   "aliases": [],
+   "summary": "Tall, timber-type American × Chinese hybrid with sweet medium nuts.",
+   "description": "A patented (1989) second-generation seedling of the Dunstan American × Chinese chestnut line that closely resembles American chestnut in form, leaves, nut shape and taste. It grows into a large, straight, upright timber-type tree with no blight observed in over 25 years, but bears lightly; its medium nuts are very sweet and ripen in late September to early October.",
+   "one_liner": "The American-looking timber tree with sweet nuts",
+   "refs": [
+    "https://patents.google.com/patent/USPP6674"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid",
+    "Blight resistant"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "au-buck-ii",
+   "name": "AU Buck II",
+   "aliases": [],
+   "summary": "Auburn wildlife chestnut with very large nuts from mid-September.",
+   "description": "A Chinese chestnut patented by Auburn University in 2009 as a wildlife food tree for deer and squirrels, an open-pollinated seedling of AU Homestead. It is a large, very vigorous, spreading tree that bears early in life and heavily, with very large nuts (about 27 per pound) dropping from mid-September over six to seven weeks; described as blight-resistant.",
+   "one_liner": "The deer-plot chestnut with very large nuts",
+   "refs": [
+    "https://patents.google.com/patent/USPP20337"
+   ],
+   "breeder": {
+    "name": "Auburn University",
+    "kind": "university",
+    "short": "Auburn"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese",
+    "Blight resistant"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "au-gobbler-i",
+   "name": "AU Gobbler I",
+   "aliases": [],
+   "summary": "Very early, small-nut Auburn chestnut bred as turkey food.",
+   "description": "A Chinese chestnut patented by Auburn University in 2009 for wildlife, an open-pollinated seedling of AU Leader. Its small nuts (about 59 per pound) start dropping in late August, three to four weeks before most cultivars; the tall, upright tree is very vigorous and prolific, and has not been affected by chestnut blight or gall wasp.",
+   "one_liner": "The very early small-nut one, bred to feed turkeys",
+   "refs": [
+    "https://patents.google.com/patent/USPP20338"
+   ],
+   "breeder": {
+    "name": "Auburn University",
+    "kind": "university",
+    "short": "Auburn"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese",
+    "Early",
+    "Blight resistant"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "bournette",
+   "name": "Bournette",
+   "aliases": [],
+   "summary": "Productive early French Euro-Japanese hybrid and good pollinator.",
+   "description": "A natural Japanese × European chestnut hybrid from Ardèche, France. It ripens early and crops very heavily from a young age on a spreading tree of medium vigor, with medium to very large nuts depending on crop load; it is valued as a pollinator but is sensitive to bark canker and spring frost.",
+   "one_liner": "The early heavy cropper that pollinizes French chestnuts",
+   "refs": [
+    "https://charente.chambre-agriculture.fr/fileadmin/user_upload/National/FAL_commun/publications/Nouvelle-Aquitaine/GuideChataignierAB_2015.pdf",
+    "https://www.fao.org/4/AD235E/ad235e0c.htm",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "eurojapanese",
+   "tags": [
+    "Euro-Japanese hybrid",
+    "Pollen producer",
+    "Early"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "bellefer",
+   "name": "Bellefer",
+   "aliases": [],
+   "summary": "Very productive French hybrid with small to medium nuts; makes no pollen.",
+   "description": "A French Euro-Japanese hybrid from INRA, Ctifl and Invenio, a cross of Belle Épine with a Japanese chestnut. The vigorous, weeping tree comes into bearing quickly and is very productive, with small to medium nuts ripening mid-early, best for processing; it makes no pollen, so it needs a pollinator such as Bournette.",
+   "one_liner": "The heavy-cropping processing chestnut that needs a pollinator",
+   "refs": [
+    "https://charente.chambre-agriculture.fr/fileadmin/user_upload/National/FAL_commun/publications/Nouvelle-Aquitaine/GuideChataignierAB_2015.pdf"
+   ],
+   "breeder": {
+    "name": "INRA, Ctifl and Invenio (France)",
+    "kind": "university",
+    "short": "INRA"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "eurojapanese",
+   "tags": [
+    "Euro-Japanese hybrid",
+    "Pollen sterile"
+   ],
+   "poor_pollinizer": true,
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "maridonne",
+   "name": "Maridonne",
+   "aliases": [],
+   "summary": "Late French INRA hybrid with large to very large nuts that store well.",
+   "description": "An INRA hybrid of the European chestnut Sardonne with a Japanese chestnut. It is a late-ripening variety with large to very large nuts that store well and comes into bearing quickly, but it has low self-fertility and fragile wood that breaks in wind or under a heavy crop.",
+   "one_liner": "The late big-nut French hybrid that stretches your season",
+   "refs": [
+    "https://charente.chambre-agriculture.fr/fileadmin/user_upload/National/FAL_commun/publications/Nouvelle-Aquitaine/GuideChataignierAB_2015.pdf"
+   ],
+   "breeder": {
+    "name": "INRA (France)",
+    "kind": "university",
+    "short": "INRA"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "eurojapanese",
+   "tags": [
+    "Euro-Japanese hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "black-satin",
+   "name": "Black Satin",
+   "aliases": [],
+   "summary": "Chinese chestnut seedling of Peach with large, late-dropping nuts.",
+   "description": "A Chinese chestnut grown from an open-pollinated seed of Peach. It has large nuts that drop late in Missouri.",
+   "one_liner": "The late-dropping Peach seedling with large nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "jenny",
+   "name": "Jenny",
+   "aliases": [],
+   "summary": "Upright Chinese chestnut with large nuts that drop very early.",
+   "description": "A Chinese chestnut listed by The American Chestnut Foundation as having large nuts that drop very early, on an upright tree.",
+   "one_liner": "The very early large-nut Chinese chestnut",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese",
+    "Early"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "crane",
+   "name": "Crane",
+   "aliases": [],
+   "summary": "Early-bearing Chinese chestnut released by the USDA.",
+   "description": "A Chinese chestnut from Chekiang, China, selected by J.W. McKay and released by the USDA as one of its early-bearing horticultural varieties, alongside Meiling, Nanking and Orrin. Little else about its nuts is documented in the sources we read.",
+   "one_liner": "The early-bearing USDA Chinese chestnut",
+   "refs": [
+    "https://npn.rngr.net/publications/chestnut/1978/chestnut-breeding-in-the-united-states-department-of-agriculture/at_download/file",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "USDA",
+    "kind": "university",
+    "short": "USDA"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-11-30"
   }
  ],
  "listings": [
