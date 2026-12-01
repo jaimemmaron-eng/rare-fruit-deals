@@ -1,24 +1,30 @@
 {
  "fruit": "perennial",
- "updated": "2026-11-19",
+ "updated": "2026-12-01",
  "scope": "Perennial vegetables that overwinter in the ground in zone 6b/7a (Annandale, NJ) and are sold by mail: asparagus, rhubarb, horseradish, sunchokes, perennial onions and leeks, skirret, groundnut, crosnes, sea kale, Good King Henry, sorrels, Turkish rocket, perennial kale, sochan, lovage, Caucasian mountain spinach, nettles, fuki, ostrich fern and similar crops. Every form is tracked: live plants, crowns, tubers, root cuttings and seed packets. Named cultivars are listed separately from the plain species, and seed packets are listed separately from plants. Left out: crops that don't survive a zone 6 winter outdoors (yacon, oca, mashua, tree collards, globe artichoke), ordinary annual vegetables, and culinary herbs.",
  "last_run": {
-  "date": "2026-11-19",
-  "summary": "Catalog deep dive on perennial vegetables added six asparagus (Jersey Giant, Jersey Supreme, Apollo, Viking, Pacific Purple, Pacific 2000), five rhubarbs (Canada Red, Valentine, MacDonald, Cherry Red, Timperley Early) and four sunchokes (Dwarf Sunray, Jack's Copperclad, Beaver Valley Purple, Clearwater).",
+  "date": "2026-12-01",
+  "summary": "Added 15 named perennial vegetables: Glaskin's Perpetual rhubarb (plants and seed), Holstein Bloodred, Sutton's Seedless and German Wine rhubarb. French Mammoth White, Columbia, Golden Nugget, Smooth Garnet, Skorospelka and Sugar Ball sunchokes. Big Top and Maliner Kren horseradish. And Guelph Eclipse and Guelph Equinox asparagus. 'Guelph Millennium' added as an alias of Millennium asparagus.",
   "gaps": [
-   "Rhubarb hardiness and origins mostly undocumented in the sources opened; Timperley Early has only one source (Wikipedia list)",
-   "Skorospelka, Golden Nugget, Smooth Garnet, Glaskin's Perpetual and Jersey Gem/General seen but not added (thin or unopened sources)",
-   "'Fuseau' added as an alias of White Fuseau on the assumption that the plain name means the white form"
+   "Wikipedia's list of rhubarb cultivars couldn't be read (fetch blocked); Cawood Delight, Starkrimson, Colorado Red, Stockbridge Arrow and Raspberry Red not yet sourced",
+   "Other sunchokes named only in passing (Long Red, Challenger, Oregon White, Boston Red, Gurney's Red, Dave's Shrine) left for a later run",
+   "Guelph Galaxy asparagus (registered 2024) left out: little documented beyond the registration",
+   "Holstein Bloodred, Sutton's Seedless and German Wine rhubarb rest on one source (rhubarbinfo archive)"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive on perennial vegetables added six asparagus (Jersey Giant, Jersey Supreme, Apollo, Viking, Pacific Purple, Pacific 2000), five rhubarbs (Canada Red, Valentine, MacDonald, Cherry Red, Timperley Early) and four sunchokes (Dwarf Sunray, Jack's Copperclad, Beaver Valley Purple, Clearwater)"
+   "Added 15 named perennial vegetables: Glaskin's Perpetual rhubarb (plants and seed), Holstein Bloodred, Sutton's Seedless and German Wine rhubarb",
+   "French Mammoth White, Columbia, Golden Nugget, Smooth Garnet, Skorospelka and Sugar Ball sunchokes",
+   "Big Top and Maliner Kren horseradish",
+   "And Guelph Eclipse and Guelph Equinox asparagus",
+   "'Guelph Millennium' added as an alias of Millennium asparagus"
   ]
  },
  "history_log": [
   "Nov 13: New listings at One Green World: Sea kale ($13.95), Colewort (sold out), Skirret (sold out), Sunchoke ($12.95), Victoria rhubarb (sold out), Purple Passion asparagus ($19.95), Sweet Purple asparagus (sold out), Mary Washington asparagus (sold out) and 8 more; New listings at Planting Justice: Horseradish ($8), Red Welsh onion ($9), Welsh onion ($8), Stinging nettle ($8), McCullar's White walking onion ($10), Han Chung garlic chives ($10), Good King Henry (sold out), Perennial leek (sold out) and 20 more; New listings at Strictly Medicinal Seeds: Skirret ($13.60), Good King Henry (sold out), French sorrel (sold out), Walking onion ($9.90), Bear's garlic (sold out), Garlic chives ($13.60), Lovage ($13.60), Asparagus ($13.60) and 14 more; New listings at Experimental Farm Network: Turkish rocket seeds (sold out), Skirret seeds (sold out), Good King Henry seeds (sold out), Homesteader's Kaleidoscopic Perennial kale seeds ($5), The Next Homesteader's Kaleidoscopic Perennial kale seeds ($5.25), Welsh onion seeds ($4), Nodding onion seeds ($4), Garlic chives seeds ($3.75) and 8 more; New listings at Truelove Seeds: Skirret seeds ($5), Stinging nettle seeds ($5); New listings at Prairie Moon Nursery: Sochan seeds ($3.50); New listings at Sow True Seed: Sochan seeds (sold out); New listings at Cultivariable: Skirret seeds (sold out); New listings at Baker Creek Heirloom Seeds: Mary Washington asparagus seeds ($3.25), Conover's Colossal asparagus seeds ($4), Précoce d'Argenteuil asparagus seeds ($4), Green de Belleville sorrel seeds ($3.50), Red-veined sorrel seeds ($3.50); New listings at Territorial Seed Company: Sea kale ($24.95), Kosmic Kale ($8.65), Walking onion ($19.95), Sunchoke ($24.95), Crimson Red rhubarb ($20.95), Millennium asparagus ($44.95), Purple Passion asparagus ($44.95), Walker Deluxe asparagus ($44.95) and 7 more; New listings at Edible Acres: Sochan (sold out), Sea kale (sold out), Good King Henry (sold out), Horseradish (sold out), Garden sorrel (sold out), Groundnut (sold out), Crosnes (sold out), Turkish rocket (sold out) and 2 more; New listings at Fedco Seeds: Garden sorrel seeds (closed for the season), Turkish rocket seeds (closed for the season), Good King Henry seeds (sold out), Sea kale seeds (sold out), Caucasian mountain spinach seeds (sold out), Skirret seeds (sold out); New listings at Fedco Trees: Millennium asparagus (unconfirmed); New listings at Plant Detectives: Sochan ($19.99); New listings at Johnny's Selected Seeds: Mary Washington asparagus ($53), Tallems asparagus ($53.35), Millennium asparagus ($55.25); New listings at Grow Organic: Purple Passion asparagus (sold out), Atlas asparagus (sold out), Mary Washington asparagus (sold out), Crimson Red rhubarb (sold out), Horseradish (sold out), Sunchoke (sold out); New listings at Raintree Nursery: Purple Passion asparagus (sold out), Millennium asparagus (sold out); Added three new sellers, Johnny's Selected Seeds (Mary Washington, Tallems and Millennium asparagus crowns), Grow Organic (Purple Passion, Atlas and Mary Washington asparagus, Crimson Red rhubarb, horseradish cuttings, sunchoke tubers) and Raintree Nursery (Purple Passion and Millennium asparagus); Grow Organic and Raintree are sold out until spring pre-order",
-  "Nov 19: Catalog deep dive on perennial vegetables added six asparagus (Jersey Giant, Jersey Supreme, Apollo, Viking, Pacific Purple, Pacific 2000), five rhubarbs (Canada Red, Valentine, MacDonald, Cherry Red, Timperley Early) and four sunchokes (Dwarf Sunray, Jack's Copperclad, Beaver Valley Purple, Clearwater)"
+  "Nov 19: Catalog deep dive on perennial vegetables added six asparagus (Jersey Giant, Jersey Supreme, Apollo, Viking, Pacific Purple, Pacific 2000), five rhubarbs (Canada Red, Valentine, MacDonald, Cherry Red, Timperley Early) and four sunchokes (Dwarf Sunray, Jack's Copperclad, Beaver Valley Purple, Clearwater)",
+  "Dec 1: Added 15 named perennial vegetables: Glaskin's Perpetual rhubarb (plants and seed), Holstein Bloodred, Sutton's Seedless and German Wine rhubarb; French Mammoth White, Columbia, Golden Nugget, Smooth Garnet, Skorospelka and Sugar Ball sunchokes; Big Top and Maliner Kren horseradish; And Guelph Eclipse and Guelph Equinox asparagus; 'Guelph Millennium' added as an alias of Millennium asparagus"
  ],
  "sources": {
   "directories": [
@@ -53,7 +59,10 @@
    "Stark Bro's: asparagus crowns, rhubarb, horseradish (page wouldn't load Nov 13).",
    "Johnny's Selected Seeds: rhubarb and horseradish pages (only asparagus checked Nov 13).",
    "Raintree Nursery: other perennial vegetable pages (only the collection page was read Nov 13).",
-   "Prairie Gardens (Alberta): 'Beaver Valley Purple' sunchoke appears in search results, not on file (Canadian; check US shipping)"
+   "Prairie Gardens (Alberta): 'Beaver Valley Purple' sunchoke appears in search results, not on file (Canadian; check US shipping)",
+   "West Coast Seeds (Canada): Glaskin's Perpetual rhubarb seed listed, not on file; check US shipping",
+   "Nature Hills: 'Maliner Kren' horseradish listed (out of stock Dec 1), not on file",
+   "Nourse Farms: Big Top horseradish now a variety on file (big-top-horseradish); page shows $3.86 with minimum order quantities"
   ],
   "dead": []
  },
@@ -432,7 +441,9 @@
     "Asparagus",
     "Named cultivar"
    ],
-   "aliases": [],
+   "aliases": [
+    "Guelph Millennium"
+   ],
    "summary": "All-male hybrid known for cold hardiness and heavy yields.",
    "description": "All-male green hybrid from the University of Guelph, widely planted in cold climates. Long-lived crown that sends up spears every spring. Plant in full sun and well-drained soil and harvest lightly from the second or third year. Hardy to zone 3.",
    "breeder": {
@@ -2308,6 +2319,430 @@
    "notes": [],
    "fruit": "perennial",
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "glaskins-perpetual-rhubarb",
+   "name": "Glaskin's Perpetual rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "kind": "stalk",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Vigorous English heirloom you can keep picking into late summer.",
+   "description": "English heirloom rhubarb with vigorous green stalks flushed red at the base, pink and red toward the top. Its acidity stays low as the season goes on, so stalks can be pulled from late spring into late summer, later than most rhubarb. It is cold-hardy and is usually grown from seed, which can give a light pull the first year.",
+   "one_liner": "The heirloom you can keep picking into late summer",
+   "refs": [
+    "https://rhs.org.uk/plants/88806/rheum-hybridum-glaskin-s-perpetual/details",
+    "https://westcoastseeds.com/collections/rhubarb-seeds/products/glaskins-perpetual-rhubarb",
+    "https://maphew.github.io/rhubarb/varieties/rhubarb-varieties/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "glaskins-perpetual-rhubarb-seed",
+   "name": "Glaskin's Perpetual rhubarb seeds",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "kind": "stalk",
+   "named": true,
+   "sold": "seed",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar",
+    "Seeds"
+   ],
+   "aliases": [],
+   "summary": "Seed of the long-season English heirloom rhubarb.",
+   "description": "English heirloom rhubarb with vigorous green stalks flushed red at the base, pink and red toward the top. Its acidity stays low as the season goes on, so stalks can be pulled from late spring into late summer, later than most rhubarb. It is cold-hardy and is usually grown from seed, which can give a light pull the first year. Plants from seed can vary somewhat.",
+   "one_liner": "The rhubarb you can start from seed and pick into late summer",
+   "refs": [
+    "https://westcoastseeds.com/collections/rhubarb-seeds/products/glaskins-perpetual-rhubarb",
+    "https://rhs.org.uk/plants/88806/rheum-hybridum-glaskin-s-perpetual/details",
+    "https://maphew.github.io/rhubarb/varieties/rhubarb-varieties/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "holstein-bloodred-rhubarb",
+   "name": "Holstein Bloodred rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "kind": "stalk",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Vigorous grower with juicy dark blood-red stalks.",
+   "description": "Old rhubarb variety described as a vigorous grower that crops juicy, dark blood-red stalks. Little else is documented about its origin, timing or habit.",
+   "one_liner": "The vigorous one with juicy dark blood-red stalks",
+   "refs": [
+    "https://maphew.github.io/rhubarb/varieties/rhubarb-varieties/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "suttons-seedless-rhubarb",
+   "name": "Sutton's Seedless rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "kind": "stalk",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Sutton"
+   ],
+   "summary": "Old variety with large pink stalks.",
+   "description": "Old rhubarb variety, also listed simply as 'Sutton', with large stalks and pink petioles. Its origin and ripening time are not well documented in the sources we found.",
+   "one_liner": "The Sutton's Seedless selection we're still learning about",
+   "refs": [
+    "https://maphew.github.io/rhubarb/varieties/rhubarb-varieties/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "german-wine-rhubarb",
+   "name": "German Wine rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "kind": "stalk",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Speckled pink-on-green stalks, a bit more vigorous than Victoria.",
+   "description": "Green-stalked rhubarb with darker pink speckling, similar to Victoria but slightly more vigorous and more intensely colored. Origin and timing are not well documented.",
+   "one_liner": "The speckled one like a more vigorous Victoria",
+   "refs": [
+    "https://maphew.github.io/rhubarb/varieties/rhubarb-varieties/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "french-mammoth-white-sunchoke",
+   "name": "French Mammoth White sunchoke",
+   "crop": "sunchoke",
+   "crop_name": "Sunchoke",
+   "latin": "Helianthus tuberosus",
+   "kind": "tuber",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Sunchoke",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Mammoth French White"
+   ],
+   "summary": "The common knobby white sunchoke, tubers clustered under the plant.",
+   "description": "Long-grown standard sunchoke with knobby, whitish, round to oblong tubers produced in a cluster under the plant. It is one of the types most seed companies sell as plain 'Jerusalem artichoke' and is very cold-hardy, needing about 125 days to mature.",
+   "one_liner": "The classic knobby white one most catalogs sell",
+   "refs": [
+    "https://garden.org/learn/howto/grow/sunroots/",
+    "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/jerusalem-artichoke.php",
+    "https://edis.ifas.ufl.edu/pdffiles/MV/MV01200.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "columbia-sunchoke",
+   "name": "Columbia sunchoke",
+   "crop": "sunchoke",
+   "crop_name": "Sunchoke",
+   "latin": "Helianthus tuberosus",
+   "kind": "tuber",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Sunchoke",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Early-maturing white-skinned sunchoke with strong yields in trials.",
+   "description": "White-skinned sunchoke described as early-maturing. In Minnesota trials reported by the University of Wisconsin it yielded about twice as much as French Mammoth White. Like other sunchokes it is very cold-hardy.",
+   "one_liner": "The early white one that out-yielded Mammoth in trials",
+   "refs": [
+    "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/jerusalem-artichoke.php",
+    "https://corn.agronomy.wisc.edu/Crops/JerusalemArtichoke.aspx"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "golden-nugget-sunchoke",
+   "name": "Golden Nugget sunchoke",
+   "crop": "sunchoke",
+   "crop_name": "Sunchoke",
+   "latin": "Helianthus tuberosus",
+   "kind": "tuber",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Sunchoke",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Small golden-skinned tubers, good for slicing.",
+   "description": "Sunchoke with golden skin and tubers smaller than Fuseau, noted as a good slicing type. Very cold-hardy like other sunchokes.",
+   "one_liner": "The small golden one that slices neatly",
+   "refs": [
+    "https://garden.org/learn/howto/grow/sunroots/",
+    "https://edis.ifas.ufl.edu/pdffiles/MV/MV01200.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "smooth-garnet-sunchoke",
+   "name": "Smooth Garnet sunchoke",
+   "crop": "sunchoke",
+   "crop_name": "Sunchoke",
+   "latin": "Helianthus tuberosus",
+   "kind": "tuber",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Sunchoke",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Deep red skin and a blocky shape.",
+   "description": "Red-skinned sunchoke with deep red skin and blocky tubers. Very cold-hardy like other sunchokes; other details are sparsely documented.",
+   "one_liner": "The deep red, blocky one",
+   "refs": [
+    "https://garden.org/learn/howto/grow/sunroots/",
+    "https://edis.ifas.ufl.edu/pdffiles/MV/MV01200.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "skorospelka-sunchoke",
+   "name": "Skorospelka sunchoke",
+   "crop": "sunchoke",
+   "crop_name": "Sunchoke",
+   "latin": "Helianthus tuberosus",
+   "kind": "tuber",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Sunchoke",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Russian variety with large, fat, knobby tubers held close to the plant.",
+   "description": "Sunchoke originating in Russia, with large, fat, knobby tubers concentrated under the plant rather than spread out on runners, which makes digging easier. Very cold-hardy.",
+   "one_liner": "The Russian one with big tubers bunched under the plant",
+   "refs": [
+    "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/jerusalem-artichoke.php"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sugar-ball-sunchoke",
+   "name": "Sugar Ball sunchoke",
+   "crop": "sunchoke",
+   "crop_name": "Sunchoke",
+   "latin": "Helianthus tuberosus",
+   "kind": "tuber",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Sunchoke",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Sugarball"
+   ],
+   "summary": "Round tubers that are nearly knob-free.",
+   "description": "Sunchoke selection whose tubers are nearly knob-free, so they are easier to clean than knobby types. Very cold-hardy; other details are sparsely documented.",
+   "one_liner": "The nearly knob-free one that's easy to clean",
+   "refs": [
+    "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/jerusalem-artichoke.php"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "big-top-horseradish",
+   "name": "Big Top horseradish",
+   "crop": "horseradish",
+   "crop_name": "Horseradish",
+   "latin": "Armoracia rusticana",
+   "kind": "root",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Horseradish",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Big Top Western"
+   ],
+   "summary": "Large-rooted, vigorous strain bred for disease resistance.",
+   "description": "Horseradish selected for root size, vigor and wide adaptability, with large roots and wide, smooth leaves. It was bred for disease resistance, especially to turnip mosaic virus, and is described as resistant to rust and bacterial spot. Hardy in zones 3–8; roots mature in about 180 days.",
+   "one_liner": "The big-rooted, disease-resistant one",
+   "refs": [
+    "https://lancaster.unl.edu/horseradish",
+    "https://www.noursefarms.com/products/big-top-horseradish-plants",
+    "https://www.uaex.uada.edu/publications/PDF/FSA-6087.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "maliner-kren-horseradish",
+   "name": "Maliner Kren horseradish",
+   "crop": "horseradish",
+   "crop_name": "Horseradish",
+   "latin": "Armoracia rusticana",
+   "kind": "root",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Horseradish",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Kren"
+   ],
+   "summary": "Old European horseradish with large white roots.",
+   "description": "Long-grown European horseradish with large white roots, maturing in about 180 days. Sources disagree on its type: Nebraska Extension groups it with the broad, crinkle-leaved common type known for superior eating quality but susceptible to white rust, while Arkansas Extension calls it a true Bohemian type.",
+   "one_liner": "The old European one with large white roots",
+   "refs": [
+    "https://lancaster.unl.edu/horseradish",
+    "https://www.uaex.uada.edu/publications/PDF/FSA-6087.pdf",
+    "https://naturehills.com/products/maliner-kren-horseradish"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "guelph-eclipse-asparagus",
+   "name": "Guelph Eclipse asparagus",
+   "crop": "asparagus",
+   "crop_name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "kind": "shoot",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Asparagus",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Thick-speared male hybrid from Guelph, early to harvest.",
+   "description": "Male asparagus hybrid from the University of Guelph breeding program, registered in Canada in 2017. Selected for high yield, resistance to foliar diseases, long harvest life and long smooth spears with tight tips; it is early to harvest and gives thicker spears than its sister Equinox. Plants are almost all male.",
+   "one_liner": "The thick-speared Guelph hybrid that's early to harvest",
+   "refs": [
+    "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/asp/app00010195e.shtml",
+    "https://news.uoguelph.ca/2021/07/u-of-g-asparagus-research-yielding-strong-successful-varieties",
+    "https://vegetablegrowersnews.com/news/university-of-guelphs-new-asparagus-hybrids-survive-tough-season/"
+   ],
+   "breeder": {
+    "name": "University of Guelph (David Wolyn)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "guelph-equinox-asparagus",
+   "name": "Guelph Equinox asparagus",
+   "crop": "asparagus",
+   "crop_name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "kind": "shoot",
+   "named": true,
+   "sold": "plant",
+   "tags": [
+    "Asparagus",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Early male hybrid from Guelph with traditional-size spears.",
+   "description": "Male asparagus hybrid from the University of Guelph breeding program, registered in Canada in 2017. Selected for high yield, resistance to foliar diseases, long harvest life and long smooth spears with tight tips; it is early to harvest, with the traditional spear diameter growers prefer and taller fern than Eclipse.",
+   "one_liner": "The early Guelph hybrid with classic-size spears",
+   "refs": [
+    "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/asp/app00010196e.shtml",
+    "https://news.uoguelph.ca/2021/07/u-of-g-asparagus-research-yielding-strong-successful-varieties",
+    "https://vegetablegrowersnews.com/news/university-of-guelphs-new-asparagus-hybrids-survive-tough-season/"
+   ],
+   "breeder": {
+    "name": "University of Guelph (David Wolyn)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-01"
   }
  ],
  "listings": [
