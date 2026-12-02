@@ -1,18 +1,21 @@
 {
  "fruit": "pawpaw",
- "updated": "2026-11-19",
+ "updated": "2026-12-02",
  "scope": "Named, grafted pawpaw (Asimina triloba) cultivars only; generic seedlings and unnamed “select” grades are left out.",
  "last_run": {
-  "date": "2026-11-19",
-  "summary": "No stock or price changes at the 1 nurseries checked.",
+  "date": "2026-12-02",
+  "summary": "Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel. Wansevwan added as Shenandoah's cultivar name.",
   "gaps": [
-   "one-green-world: stock status unclear: store API and product pages disagree"
+   "Several additions (Kirsten, Collins, Zimmerman, Glaser, Rigel) have little documented about fruit or ripening.",
+   "Other Red Fern Farm hybrids (Betria, Gatria) and Peterson patent names Aidfievate and Levfiv not added: no source tying them to more than parentage or a trade name.",
+   "Many 'lost' cultivars on the UPenn list (e.g. Betty Wirt, Rees, Martin) left for a later run."
   ],
-  "checked": [
-   "restoring-eden"
-  ],
+  "checked": [],
   "held": [],
-  "notes": []
+  "notes": [
+   "Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel",
+   "Wansevwan added as Shenandoah's cultivar name"
+  ]
  },
  "history_log": [
   "Sep 15: seeded (Perry Paw Paws, Madison Citrus Nursery, One Green World).",
@@ -54,7 +57,8 @@
   "Nov 9: Price changes at Perry Paw Paws: Valley East (VE-21) priced at $59.99, NC-1 priced at $59.99, Allegheny priced at $59.99",
   "Nov 12: New listings at Raintree Nursery: Mango ($37.99), NC-1 ($37.99), Potomac ($35.99), Rebecca's Gold ($37.99), Allegheny ($37.99); New listings at Perry Paw Paws: Mango (sold out), Florence White (sold out), Jerry's Big Girl (sold out), Lehman's Chiffon (sold out), Maria's Joy (166-13) (sold out), KSU Atwood (sold out), KSU Benson (sold out), Marshmallow (sold out) and 2 more; New listings at Restoring Eden: Valley East (VE-21) ($39.99), Jerry's Big Girl (sold out), Benny's Favorite (sold out); New listings at One Green World: Benny's Favorite ($32.95), Valley East (VE-21) ($39.95), Jerry's Big Girl (sold out); New listings at Trees of Joy: Maria's Joy (166-13) (sold out), Allegheny (sold out), KSU Benson (sold out), KSU Chappell (sold out), Taytwo (sold out); New listings at Sublime Gardens: Shenandoah (sold out); Checked 6 new sellers: Sublime Gardens (WA, pickup only) has a Shenandoah, while Feralwood, Edgewood, Possibility Place, Nativ and Garden for Wildlife had nothing in scope; Added missing named listings at Raintree, Perry Paw Paws, Restoring Eden, One Green World and Trees of Joy, and cleared the parked leads; VE-21, Benny's Favorite, Jerry's Big Girl)",
   "Nov 14: New listings at Green Mammoth Nursery: Allegheny (sold out), Potomac (sold out), Wabash (sold out), Tallahatchie (sold out), Rappahannock (sold out), KSU Chappell (sold out), KSU Dunnigan (sold out), KSU Pomper's Choice (sold out) and 18 more; New listings at Perry Paw Paws: Sweet Alice (sold out); New listings at West Farm Nursery: Lehman's Delight (275-48) (closed for the season); No new sellers with named pawpaws; Valley View Woodlands, Lily Patch Farm, Napa Orchard and Pawpawschule had nothing usable in scope; Cleared the parked leads: Green Mammoth's full 2027 grafted list, West Farm's Lehman's Delight and Perry Paw Paws' Sweet Alice are now on file; The Bob Wells, Edible Landscaping, Elmore Roots and Mehrabyan items are generic seedlings",
-  "Nov 19: no changes at the 1 nurseries checked"
+  "Nov 19: no changes at the 1 nurseries checked",
+  "Dec 2: Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel; Wansevwan added as Shenandoah's cultivar name"
  ],
  "sources": {
   "directories": [
@@ -1487,7 +1491,9 @@
    "id": "shenandoah",
    "fruit": "pawpaw",
    "name": "Shenandoah",
-   "aliases": [],
+   "aliases": [
+    "Wansevwan"
+   ],
    "summary": "Peterson Pawpaws release, seedling of Overleese from Boyce VA. Mild fragrant-sweet flavor, few seeds, precocious.",
    "description": "Peterson Pawpaws release, a Boyce, VA seedling of Overleese. One of the mildest, most fragrant-sweet cultivars — custardy texture, very few seeds, precocious and early-to-mid ripening.",
    "breeder": {
@@ -2179,6 +2185,289 @@
    "awards": [],
    "first_seen": "2026-10-02",
    "notes": []
+  },
+  {
+   "id": "middletown",
+   "name": "Middletown",
+   "aliases": [],
+   "summary": "Old wild Ohio selection from 1915 with small fruit ripening mid-September.",
+   "description": "A wild pawpaw selected near Middletown, Ohio, in 1915, making it one of the older named cultivars still recorded. It bears small fruit of about 75 g that ripens in mid-September in Kentucky.",
+   "one_liner": "The century-old Ohio selection with small, mid-September fruit",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm"
+   ],
+   "breeder": {
+    "name": "E.J. Downing",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "mary-foos-johnson",
+   "name": "Mary Foos Johnson",
+   "aliases": [
+    "Mary (Foos) Johnson"
+   ],
+   "summary": "Large yellow-skinned fruit with buttery flesh and few seeds; ripens early October in Michigan.",
+   "description": "A named cultivar kept at Oregon State's North Willamette station collection and once sold by Northwoods Nursery. It bears large fruit with yellow skin, buttery flesh and few seeds, ripening in the first week of October in Michigan.",
+   "one_liner": "The large, buttery one with few seeds",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "kirsten",
+   "name": "Kirsten",
+   "aliases": [],
+   "summary": "Pennsylvania hybrid of Taytwo and Overleese.",
+   "description": "A Pennsylvania selection from Aliquippa, raised as a Tom Mansell seedling from a cross of Taytwo and Overleese. Sherwood's once offered it; fruit size, flavor and ripening are not described in the sources we found.",
+   "one_liner": "The Taytwo × Overleese hybrid we're still learning about",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "convis",
+   "name": "Convis",
+   "aliases": [],
+   "summary": "Large yellow-fleshed fruit from the Corwin Davis orchard; ripens early October in Michigan.",
+   "description": "A selection from Corwin Davis's pawpaw orchard in Michigan. It bears large fruit with yellow flesh that ripens in the first week of October in Michigan.",
+   "one_liner": "The large yellow-fleshed one from the Corwin Davis orchard",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "wilson",
+   "name": "Wilson",
+   "aliases": [],
+   "summary": "Wild Kentucky selection (1985) with small golden-fleshed fruit ripening in September.",
+   "description": "A wild pawpaw found in Cumberland, Kentucky, by John Creech and named in 1985. It bears small fruit of about 90 g with yellow skin and golden flesh, ripening in September.",
+   "one_liner": "The small golden-fleshed Kentucky wild find",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "zimmerman",
+   "name": "Zimmerman",
+   "aliases": [],
+   "summary": "New York selection from the G.A. Zimmerman seed collection; medium fruit.",
+   "description": "A cultivar selected in New York from seed in G.A. Zimmerman's pioneering pawpaw collection, and parent of SAA-Zimmerman. It bears medium-sized fruit; other traits are not well documented.",
+   "one_liner": "The Zimmerman collection selection we're still learning about",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "glaser",
+   "name": "Glaser",
+   "aliases": [],
+   "summary": "Indiana selection from Evansville with medium-sized fruit.",
+   "description": "A pawpaw selected by P. Glaser in Evansville, Indiana, and kept in the Glaser collection alongside Little Rosie. It bears medium-sized fruit; flavor and ripening are not well documented.",
+   "one_liner": "The Evansville, Indiana selection we're still learning about",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": {
+    "name": "P. Glaser",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "collins",
+   "name": "Collins",
+   "aliases": [],
+   "summary": "Georgia selection kept in the USDA/KSU collection.",
+   "description": "A pawpaw selected in Georgia and held in the H.R. Benson research farm collection in Kentucky. Its fruit and growth habit are not described in the sources we found.",
+   "one_liner": "The Georgia selection we're still learning about",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ruby-keenan",
+   "name": "Ruby Keenan",
+   "aliases": [],
+   "summary": "Medium fruit noted for excellent flavor.",
+   "description": "A named cultivar held in the H.R. Benson research farm collection in Kentucky. It bears medium-sized fruit described as having excellent flavor; origin and ripening are not documented in the sources we found.",
+   "one_liner": "The medium-sized one noted for excellent flavor",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "la-native",
+   "name": "LA Native",
+   "aliases": [],
+   "summary": "Louisiana pawpaw that blooms late and bears small fruit.",
+   "description": "A pawpaw from Louisiana, once offered by Hidden Springs Nursery in Tennessee. In Tennessee it blooms late and bears small fruit.",
+   "one_liner": "The late-blooming Louisiana native with small fruit",
+   "refs": [
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/2009-pawpaw-cultivars-and-grafted-tree-sources.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "little-rosie",
+   "name": "Little Rosie",
+   "aliases": [],
+   "summary": "Small-fruited Evansville, Indiana selection noted as an excellent pollinator.",
+   "description": "A pawpaw selected by R. Glaser in Evansville, Indiana. It bears small fruit and is noted as an excellent pollinator for other pawpaws.",
+   "one_liner": "The small-fruited one kept as an excellent pollinator",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": {
+    "name": "R. Glaser",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "uncle-tom",
+   "name": "Uncle Tom",
+   "aliases": [],
+   "summary": "Probably the first named pawpaw on record (Indiana, c. 1896); ripens mid-September.",
+   "description": "A wild pawpaw from Cartersburg, Indiana, selected by J.A. Little around 1896 and probably the first named pawpaw variety on record. Fruit sets singly and in pairs and ripens in mid-September in Indiana; it is considered lost and not available.",
+   "one_liner": "The first named pawpaw on record, now considered lost",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php"
+   ],
+   "breeder": {
+    "name": "J.A. Little",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ketter",
+   "name": "Ketter",
+   "aliases": [],
+   "summary": "Early-ripening Ohio selection with large yellow fruit and thick, tough skin.",
+   "description": "An Ohio pawpaw from Ironton selected by Mrs. F. Ketter, and the seed parent of the old cultivar Fairchild. It is early-ripening and ripens evenly, with large yellow fruit, thick tough skin, medium yellow flesh and a mild, rich flavor.",
+   "one_liner": "The early-ripening Ohio heirloom with tough skin",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php"
+   ],
+   "breeder": {
+    "name": "Mrs. F. Ketter",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "talbot",
+   "name": "Talbot",
+   "aliases": [],
+   "summary": "Very large-fruited Indiana chance seedling (c. 1950) from Corwin Davis seed.",
+   "description": "A chance seedling selected around 1950 by John Talbot in Linton, Indiana, from Corwin Davis seed. It bears large fruit of about 285 g with yellow flesh of average quality; the old cultivar Vena may be the same tree.",
+   "one_liner": "The very large-fruited Indiana seedling from Davis seed",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm"
+   ],
+   "breeder": {
+    "name": "John Talbot",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "rigel",
+   "name": "Rigel",
+   "aliases": [],
+   "summary": "Red Fern Farm hybrid of Shenandoah and Susquehanna.",
+   "description": "A hybrid pawpaw from Tom Wahl's breeding at Red Fern Farm in Wapello, Iowa, from a cross of Shenandoah and Susquehanna, a sibling of Regulus. Fruit size, flavor and ripening are not yet documented.",
+   "one_liner": "The Red Fern Farm Shenandoah × Susquehanna cross we're still learning about",
+   "refs": [
+    "https://growingfruit.org/t/pawpaw-varieties/8374?page=55",
+    "https://growingfruit.org/t/pawpaw-plants-listed-for-retail-sale-in-the-u-s-c-5-2022/45606"
+   ],
+   "breeder": {
+    "name": "Tom Wahl (Red Fern Farm)",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-02"
   }
  ],
  "listings": [
