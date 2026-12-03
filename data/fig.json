@@ -1,21 +1,20 @@
 {
  "fruit": "fig",
- "updated": "2026-11-21",
+ "updated": "2026-12-03",
  "scope": "Named fig (Ficus carica) cultivars that gardeners grow in zone 6b/7a: in the ground with winter protection (most figs die back and regrow from the roots there), or in pots brought into a garage or cellar for winter. Cultivars sellers describe as cold hardy are tagged. Unnamed seedlings and the ornamental climbing fig (Ficus pumila) are left out. Prices are for one plant of the size noted (usually a 1-gallon pot).",
  "last_run": {
-  "date": "2026-11-21",
-  "summary": "Added 15 fig cultivars from Alabama, Texas A&M, LSU and UC sources: Champagne, LSU Tiger, Alma, Kadota, Sal's, Osborn Prolific, Excel, Tena, Flanders, Sierra, Beall, Adriatic, Nero, Mary Lane and Early Violet. Added synonyms to six figs on file.",
+  "date": "2026-12-03",
+  "summary": "Catalog added 12 figs: Hartford Hardy, Ronde de Bordeaux, Takoma Violet, Grantham's Royal, Gino's Black, Marseilles Black VS, LSU Improved Celeste, Blue Giant, Bournabat, Black Ischia, White Genoa and Ventura. Synonyms added for Mary Lane, Adriatic and Black Spanish.",
   "gaps": [
-   "UF/IFAS EDIS MG214 fig cultivar page could not be fetched.",
-   "Calimyrna and caprifigs (Gillette) left out: need caprification, not practical here.",
-   "Black Jack left out: its listed synonym Black Spanish conflicts with the Black Spanish on file.",
-   "Not yet added, one source only: Blue Giant, Bournabat, Lemon (Texas), Jurupa, Gulbun, Pasquale, Royal Vineyard, Sequoia, LSU Scott's Black."
+   "Texas A&M 'Lemon' fig skipped: Purdue uses 'Lemon' as a synonym of Marseilles, so the name is ambiguous.",
+   "Grantham's Royal: no skin color in the source, so no color set.",
+   "Not researched tonight: Sicilian Red/Paradiso, Scott's Black, Texas BA-1, Malta Black, Sweet George, Saint Rita."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 fig cultivars from Alabama, Texas A&M, LSU and UC sources: Champagne, LSU Tiger, Alma, Kadota, Sal's, Osborn Prolific, Excel, Tena, Flanders, Sierra, Beall, Adriatic, Nero, Mary Lane and Early Violet",
-   "Added synonyms to six figs on file"
+   "Catalog added 12 figs: Hartford Hardy, Ronde de Bordeaux, Takoma Violet, Grantham's Royal, Gino's Black, Marseilles Black VS, LSU Improved Celeste, Blue Giant, Bournabat, Black Ischia, White Genoa and Ventura",
+   "Synonyms added for Mary Lane, Adriatic and Black Spanish"
   ]
  },
  "history_log": [
@@ -32,7 +31,8 @@
   "Nov 5: Sold out at Raintree Nursery: Petite Negri",
   "Nov 9: Back in stock at Raintree Nursery: Chicago Hardy $30.99, Brown Turkey $27.99, Sultane $32.99",
   "Nov 15: New listings at Trees of Antiquity: Lattarula ($39.95), Violette de Bordeaux ($39.95), Brown Turkey ($39.95), Peter's Honey ($39.95), Panache ($39.95), Conadria ($39.95), Green Ischia ($39.95), Black Mission (sold out); New listings at Sooner Plant Farm: Chicago Hardy ($70); New sellers: Trees of Antiquity (Italian Honey, Violette de Bordeaux, Brown Turkey, Peter's Honey, Panache, Conadria, Verte, Black Mission sold out; $39.95 bareroot for 2027) and Sooner Plant Farm (Chicago Hardy jumbo gallon $70); Silver Run Forest Farm, Bower & Branch, Art's Nursery and Louie's Nursery had nothing in scope; New sellers Trees of Antiquity (7 named figs) and Sooner Plant Farm (Chicago Hardy)",
-  "Nov 21: Added 15 fig cultivars from Alabama, Texas A&M, LSU and UC sources: Champagne, LSU Tiger, Alma, Kadota, Sal's, Osborn Prolific, Excel, Tena, Flanders, Sierra, Beall, Adriatic, Nero, Mary Lane and Early Violet; Added synonyms to six figs on file"
+  "Nov 21: Added 15 fig cultivars from Alabama, Texas A&M, LSU and UC sources: Champagne, LSU Tiger, Alma, Kadota, Sal's, Osborn Prolific, Excel, Tena, Flanders, Sierra, Beall, Adriatic, Nero, Mary Lane and Early Violet; Added synonyms to six figs on file",
+  "Dec 3: Catalog added 12 figs: Hartford Hardy, Ronde de Bordeaux, Takoma Violet, Grantham's Royal, Gino's Black, Marseilles Black VS, LSU Improved Celeste, Blue Giant, Bournabat, Black Ischia, White Genoa and Ventura; Synonyms added for Mary Lane, Adriatic and Black Spanish"
  ],
  "sources": {
   "directories": [
@@ -74,7 +74,9 @@
    "Roots to Fruits: 'LSU Fig' listed, not on file",
    "One Green World: 'Sconosciuto', 'Princessa', 'Luv', 'Saint Germain', 'Calderona', 'San Biagio', 'Pastilliere', 'Bass Favorite', 'Madeira Island Black' figs listed, not on file",
    "Roots to Fruits: 'LSU' fig listed (1G container only), not on file",
-   "Peaceful Heritage: 'Alma' fig appears listed (search result), not checked"
+   "Peaceful Heritage: 'Alma' fig appears listed (search result), not checked",
+   "One Green World: 'Takoma Violet' and 'Grantham's Royal' figs listed ($29.95, 1-gal, fall preorder), not on file",
+   "Logee's: 'Hartford Hardy' fig listed ($28, 4-inch pot only)"
   ]
  },
  "nurseries": [
@@ -858,7 +860,10 @@
    "tags": [
     "Compact"
    ],
-   "aliases": [],
+   "aliases": [
+    "Purple Genca",
+    "Black Genoa"
+   ],
    "summary": "Naturally dwarf, dark mahogany fig suited to containers.",
    "description": "Grown for many years in Oregon. Dark mahogany skin with pink, strawberry-flavored flesh; very sweet, juicy and firm, good fresh, preserved or dried. A naturally dwarf tree (8–10 ft) that suits container culture and can bear two crops a year, ripening late July to early August; rated to zone 7 by One Green World.",
    "breeder": null,
@@ -1186,7 +1191,9 @@
    "id": "adriatic",
    "name": "Adriatic",
    "aliases": [
-    "Verdone"
+    "Verdone",
+    "White Adriatic",
+    "Grosse Verte"
    ],
    "color": "green",
    "tags": [],
@@ -1226,7 +1233,10 @@
   {
    "id": "mary-lane",
    "name": "Mary Lane",
-   "aliases": [],
+   "aliases": [
+    "Jelly",
+    "Mary Lane Seedless"
+   ],
    "color": "yellow",
    "tags": [],
    "summary": "Juicy yellow fig described as seedless.",
@@ -1258,6 +1268,239 @@
    "notes": [],
    "fruit": "fig",
    "first_seen": "2026-11-21"
+  },
+  {
+   "id": "hartford-hardy",
+   "name": "Hartford Hardy",
+   "aliases": [
+    "Hardy Hartford"
+   ],
+   "summary": "Reddish-brown fig found growing unprotected in Hartford, Connecticut.",
+   "description": "Found growing unprotected in a Hartford, Connecticut garden, this fig bears sweet reddish-brown figs with red flesh. It is described as cold-hardy and ripens two to three weeks earlier than Chicago Hardy, in late summer to early fall, which helps northern gardens beat the first frost. It stays about 3–5 feet tall in a container.",
+   "one_liner": "The early Connecticut fig that ripens ahead of Chicago Hardy",
+   "refs": [
+    "https://www.logees.com/products/fig-tree-hartford-hardy"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Cold hardy"
+   ],
+   "color": "brown",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ronde-de-bordeaux",
+   "name": "Ronde de Bordeaux",
+   "aliases": [],
+   "summary": "Small, round dark purple-black fig with sweet red flesh.",
+   "description": "A French fig with small, round, dark reddish-purple to nearly black figs and sweet red flesh, ripening in late summer into autumn. The plant is a vigorous, spreading large shrub or small tree, self-pollinating and described as cold-hardy, though it needs protection in zones 6–7. In a northern New England high-tunnel trial it died back to the ground in winter, regrew from the base, and was the only variety to ripen fruit on uncovered plants.",
+   "one_liner": "The small dark fig that still ripened uncovered in a New England trial",
+   "refs": [
+    "https://www.gardenia.net/plant/ficus-carica-ronde-de-bordeaux-fig",
+    "https://www.rhs.org.uk/plants/308410/ficus-carica-ronde-de-bordeaux-f/details",
+    "https://projects.sare.org/project-reports/fne14-797/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Cold hardy"
+   ],
+   "color": "dark",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "takoma-violet",
+   "name": "Takoma Violet",
+   "aliases": [],
+   "summary": "Violet-skinned Mt. Etna-type fig with bright red, jammy flesh.",
+   "description": "A Mt. Etna-type fig similar to Chicago Hardy, with violet skin and bright red flesh with a well-rounded, jammy flavor. It sets a decent breba crop and ripens its main crop late August through September. The tree is vigorous and self-fertile, hardy to about 0–5°F; colder areas need winter protection.",
+   "one_liner": "The jammy Chicago Hardy look-alike that thrives on neglect",
+   "refs": [
+    "https://onegreenworld.com/product/takoma-violet-fig-tree"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "dark",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "grantham-royal",
+   "name": "Grantham's Royal",
+   "aliases": [
+    "Granthams Royal"
+   ],
+   "summary": "San Pedro-type fig with berry and peach flavor and a large early breba crop.",
+   "description": "A San Pedro-type fig, like Desert King, grown in the Pacific Northwest for its large, early breba crop with berry and peach notes. The main crop needs fig-wasp pollination, so where the wasp is absent only the breba crop counts, and the tree must hold last year's wood through winter. It ripens from late July into early October and is hardy to about 0–5°F.",
+   "one_liner": "The breba-crop fig with berry and peach notes",
+   "refs": [
+    "https://onegreenworld.com/product/granthams-royal-fig-tree"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ginos-black",
+   "name": "Gino's Black",
+   "aliases": [],
+   "summary": "Dark fig that tasted of banana in a New England high-tunnel trial.",
+   "description": "A dark fig grown in a northern New England high-tunnel trial, where it died back to the ground each winter and regrew from the roots, with only half of the uncovered plants surviving. Covered plants set many figs but ripened few in that short season; tasters noted banana flavors and placed it third of four.",
+   "one_liner": "The banana-flavored fig from a New England tunnel trial",
+   "refs": [
+    "https://projects.sare.org/project-reports/fne14-797/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "dark",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "marseilles-black-vs",
+   "name": "Marseilles Black VS",
+   "aliases": [
+    "Marseilles Black"
+   ],
+   "summary": "Dark fig that scored best for flavor in a New England high-tunnel trial.",
+   "description": "A dark fig trialed in a northern New England high tunnel, where it died back in winter and regrew from the base. Covered plants ripened the sweetest figs in the trial, small at about half an ounce, and tasters ranked it first overall for its sweet, melon-like flavor.",
+   "one_liner": "The sweet melon-flavored fig that won a New England taste test",
+   "refs": [
+    "https://projects.sare.org/project-reports/fne14-797/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "dark",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "lsu-improved-celeste",
+   "name": "LSU Improved Celeste",
+   "aliases": [],
+   "summary": "LSU improvement of Celeste with better yield and fruit size.",
+   "description": "An LSU improvement on Celeste with better yield and larger figs. Fruit has light brown to violet skin and caramel-pink flesh, good for drying and preserves, and it bears several crops from mid-July until frost. It is suited to zones 7–10.",
+   "one_liner": "The bigger, heavier-bearing Celeste from LSU",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/FigVarieties.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "brown",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "blue-giant",
+   "name": "Blue Giant",
+   "aliases": [],
+   "summary": "Large purple fig with pink flesh from Fanick's Nursery in San Antonio.",
+   "description": "Introduced by Fanick's Nursery in San Antonio, Texas. Large figs have purple skin, pinkish flesh and a closed eye, mild in flavor but quite sweet when fully ripe on the tree. Texas A&M lists it for trial plantings and notes it is less cold-hardy than Celeste.",
+   "one_liner": "The big purple Texas fig, sweet when tree-ripened",
+   "refs": [
+    "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/05/Figs.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "dark",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "bournabat",
+   "name": "Bournabat",
+   "aliases": [],
+   "summary": "Large pinkish fig believed to come from Bournabat on Turkey's Aegean coast.",
+   "description": "Believed to have originated in the town of Bournabat on the Aegean coast of Turkey. Large figs have pinkish skin, a closed eye and juicy, sweet flesh with a distinctive flavor and texture, ripening late summer through fall. Texas A&M calls it rather cold-tender and suggests it for trial in coastal areas.",
+   "one_liner": "The large, luscious Turkish fig for a protected spot",
+   "refs": [
+    "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/05/Figs.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "brown",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "black-ischia",
+   "name": "Black Ischia",
+   "aliases": [
+    "Blue Ischia"
+   ],
+   "summary": "Italian pear-shaped purple-black fig with violet-red flesh.",
+   "description": "An Italian fig with elongated, pear-shaped, heavily ribbed figs about 2.5 inches long, dark purple-black with violet-red flesh of good quality. The breba crop is small and poorly flavored, but the tree is a heavy bearer with ornamental glossy leaves.",
+   "one_liner": "The heavy-bearing Italian black fig with glossy leaves",
+   "refs": [
+    "https://projects.sare.org/media/pdf/F/i/g/Fig-Field-Day-handout-092119.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "dark",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "white-genoa",
+   "name": "White Genoa",
+   "aliases": [
+    "Genoa"
+   ],
+   "summary": "Greenish-yellow fig with amber, red-tinged flesh.",
+   "description": "A fig with pear-shaped to top-shaped, faintly ribbed figs above medium size, with downy greenish-yellow skin and mostly amber flesh tinged with red. Purdue rated the main crop of fair quality and the breba crop fair to good.",
+   "one_liner": "The green-gold fig with amber flesh",
+   "refs": [
+    "https://projects.sare.org/media/pdf/F/i/g/Fig-Field-Day-handout-092119.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "yellow",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ventura",
+   "name": "Ventura",
+   "aliases": [
+    "Verdal Louange"
+   ],
+   "summary": "Large green fig with deep red flesh and a long neck.",
+   "description": "Large green figs with a long neck and deep red flesh of excellent flavor, good fresh or preserved. The crop ripens late, in August and September.",
+   "one_liner": "The late green fig with deep red flesh",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/FigVarieties.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "color": "green",
+   "fruit": "fig",
+   "first_seen": "2026-12-03"
   }
  ],
  "listings": [
