@@ -1,22 +1,21 @@
 {
  "fruit": "raspberry",
- "updated": "2026-11-22",
+ "updated": "2026-12-04",
  "scope": "Specialty raspberries only: black, purple, gold/yellow, thornless or otherwise unusual. Ordinary red types (Heritage, Caroline, Joan J, Polana, Encore, Nova, Latham, Killarney and similar) are deliberately left out.",
  "last_run": {
-  "date": "2026-11-22",
-  "summary": "Catalog: added gold Kiwigold, Graton Gold and Goldie. Black Allegany, Huron, Dundee and New Logan. Purple Sodus, Clyde, Amethyst and Estate. And the thornless red Glen Ample.",
+  "date": "2026-12-04",
+  "summary": "Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth. Purple Columbian. Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow. And the thornless dwarf Raspberry Shortcake.",
   "gaps": [
-   "worldfloradb.net (Goldie) blocked by bot protection; Goldie's breeder/date not documented",
-   "GRIN 'Black Logan' accession has no description, so not added and not linked to New Logan",
-   "Stark Bro's Kiwigold page says no longer offered"
+   "Ripening for Golden Queen and Columbian not documented in sources opened; Golden Queen, Valentina, Golden Everest, Sugana Yellow and All Gold rest on one source each",
+   "MSU raspberry factsheet unreadable (bot protection); one GRIN page timed out (permission)"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog: added gold Kiwigold, Graton Gold and Goldie",
-   "Black Allegany, Huron, Dundee and New Logan",
-   "Purple Sodus, Clyde, Amethyst and Estate",
-   "And the thornless red Glen Ample"
+   "Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth",
+   "Purple Columbian",
+   "Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow",
+   "And the thornless dwarf Raspberry Shortcake"
   ]
  },
  "history_log": [
@@ -52,7 +51,8 @@
   "Nov 5: Back in stock at Gurney's Seed & Nursery Co.: Canby Thornless $17.99, Crimson Night $15.99; Back in stock at Willis Orchard Co.: Cumberland $9.95; Sold out at Greenwood Nursery: Cumberland",
   "Nov 9: Back in stock at Nourse Farms: Bristol $6.52, Jewel $6.52, Niwot $7.73, Double Gold $4.70, Anne $3.47; Price changes at Hartmann's Plant Company: Pequot Lakes priced at $25.50; Arbor Day Foundation Tree Nursery: Jewel now sold out",
   "Nov 16: Checked five new sellers (Seeds 'n Such, Prairie Gardens, Cornell Farm, Loen Nursery, Pandy's Garden Center) and the NARBA nursery list; None had in-scope named raspberries that ship to NJ at a trackable per-plant price, so no new nurseries or varieties were added; Searched for new specialty-raspberry sellers",
-  "Nov 22: Catalog: added gold Kiwigold, Graton Gold and Goldie; Black Allegany, Huron, Dundee and New Logan; Purple Sodus, Clyde, Amethyst and Estate; And the thornless red Glen Ample"
+  "Nov 22: Catalog: added gold Kiwigold, Graton Gold and Goldie; Black Allegany, Huron, Dundee and New Logan; Purple Sodus, Clyde, Amethyst and Estate; And the thornless red Glen Ample",
+  "Dec 4: Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth; Purple Columbian; Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow; And the thornless dwarf Raspberry Shortcake"
  ],
  "sources": {
   "directories": [
@@ -93,7 +93,8 @@
   "to_check": [
    "Fedco Trees: Jewel, Anne and Royalty Purple raspberries listed (ship spring 2027), per-plant prices and stock not shown on the cane-fruit page; need their product pages.",
    "Raintree: raspberries 'Heritage', 'Boyne', 'Rosanna', 'Meeker' in stock, 'Glencoe', 'Nova', 'Joan J' sold out, not on file",
-   "Scenic Hill Farm: 'Anne' and 'Boyne' raspberries listed, not on file"
+   "Scenic Hill Farm: 'Anne' and 'Boyne' raspberries listed, not on file",
+   "Raspberry Shortcake (NR7): sold under Bushel and Berry by White Flower Farm, PlantingTree (out of stock 2026-12-04) — not on file"
   ]
  },
  "nurseries": [
@@ -1515,6 +1516,272 @@
    "notes": [],
    "fruit": "raspberry",
    "first_seen": "2026-11-22"
+  },
+  {
+   "id": "earlysweet",
+   "name": "Earlysweet",
+   "aliases": [],
+   "color": "black",
+   "summary": "Early, sweet USDA black raspberry with western blackcap parentage.",
+   "description": "A black raspberry selected at Beltsville, Maryland, and released by USDA-ARS in the 1990s; it was the first commercial hybrid combining eastern and western black raspberry species. Early-ripening, often among the first at Beltsville, with compact clusters of medium-to-large, firm, sweet, flavorful berries. Plants are vigorous, semi-erect and crown-forming with heavily armed (thorny) canes, hardy and productive.",
+   "one_liner": "The early, sweet blackcap with western black raspberry in its genes",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1544665"
+   ],
+   "breeder": {
+    "name": "USDA-ARS (Beltsville, MD)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "black-knight",
+   "name": "Black Knight",
+   "aliases": [],
+   "color": "black",
+   "summary": "Everbearing black raspberry from Illinois, 1973.",
+   "description": "A black raspberry from Champaign, Illinois, introduced in 1973, grown from a selfed 'Johnson Everbearing' cross made in 1967. Berries are large (up to an inch across), hemispherical and firm, ripening early, about with 'Logan'. The plant is described as everbearing, fruiting from June until frost, and is vigorous and highly productive, with tall canes that root at the tips.",
+   "one_liner": "The everbearing blackcap that fruits from June until frost",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448726"
+   ],
+   "breeder": {
+    "name": "Herschel L. Boll",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "john-robertson",
+   "name": "John Robertson",
+   "aliases": [],
+   "color": "black",
+   "summary": "Very hardy South Dakota black raspberry found around 1930.",
+   "description": "A black raspberry discovered about 1930 at Hot Springs, South Dakota, by John H. Robertson and introduced around 1935; its parentage is unknown. The black fruit is of good quality and the plants are productive. It is noted as very cold-hardy, more so than 'Black Hawk'.",
+   "one_liner": "The very hardy blackcap from the South Dakota plains",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448744"
+   ],
+   "breeder": {
+    "name": "John H. Robertson",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "plum-farmer",
+   "name": "Plum Farmer",
+   "aliases": [],
+   "color": "black",
+   "summary": "Old New York black raspberry from the 1890s; large early-midseason fruit.",
+   "description": "A black raspberry found by L. J. Farmer of Pulaski, New York, around 1892 in a shipment of plants from Ohio, and introduced in 1895. The large, high-quality fruit ripens early to midseason and ships well. Plants are vigorous, hardy and productive with a spreading habit and tolerate hot, dry weather, but they are highly susceptible to anthracnose, streak and rosette.",
+   "one_liner": "The 1890s New York blackcap that takes heat and drought",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448709"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "lowden",
+   "name": "Lowden",
+   "aliases": [],
+   "color": "black",
+   "summary": "Late, sweet Ontario black raspberry patented in 1961.",
+   "description": "A black raspberry bred by nurseryman Edward W. Lowden at Ancaster, Ontario, and introduced in 1961 under a U.S. plant patent. Large, juicy, sweet fruit is a dull purplish-black when fully ripe and cans well; it is late-ripening, from mid-July into early August. Canes are vigorous, upright and productive.",
+   "one_liner": "The late, sweet Ontario blackcap that stretches the season",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448720"
+   ],
+   "breeder": {
+    "name": "Edward W. Lowden",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "ebonee",
+   "name": "Ebonee",
+   "aliases": [],
+   "color": "black",
+   "summary": "Iowa black raspberry from a 'Cumberland' seedling, 1962.",
+   "description": "A black raspberry raised by Joseph Gabrielsen of Graettinger, Iowa, from an open-pollinated 'Cumberland' seedling and patented in 1961. The large, firm, attractive black fruit keeps its size through the season, has a lively flavor and suits dessert, freezing and canning. It ripens about a week after 'Cumberland', which it closely resembles, on vigorous, very productive plants.",
+   "one_liner": "The Iowa 'Cumberland' seedling that keeps its size all season",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448745"
+   ],
+   "breeder": {
+    "name": "Joseph Gabrielsen",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "shuttleworth",
+   "name": "Shuttleworth",
+   "aliases": [],
+   "color": "black",
+   "summary": "Very early New York black raspberry from 1933.",
+   "description": "A black raspberry found by A. L. Shuttleworth at Silver Creek, New York, and introduced in 1933; its parentage is unknown. Large, glossy, firm black berries of superior quality ripen very early. Canes are strong and highly productive.",
+   "one_liner": "The very early glossy blackcap from western New York",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448710"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "columbian",
+   "name": "Columbian",
+   "aliases": [],
+   "color": "purple",
+   "summary": "Old New York purple raspberry, prized for jam and canning.",
+   "description": "An old purple raspberry from New York. Fruit is large, roundish and purplish, rather soft, with a rich, sprightly subacid flavor that is especially good for canning, jam and jelly. Bushes are tall, vigorous and heavy-cropping, with smooth, strongly bloomy canes and few prickles.",
+   "one_liner": "The old New York purple for jam, jelly and canning",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1448300",
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/Purple-Cane-Raspberry-Varieties-Rubus-Neglectus.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "all-gold",
+   "name": "All Gold",
+   "aliases": [
+    "Allgold"
+   ],
+   "color": "gold",
+   "summary": "Sweet yellow autumn-fruiting raspberry with an RHS Award of Garden Merit.",
+   "description": "A primocane (autumn-fruiting) yellow raspberry. Very sweet yellow fruit starts in late July, with the main crop in autumn, and it can give two crops a year. Canes are upright and stout, only slightly thorny, reaching about 1.5–2.5 m.",
+   "one_liner": "The sweet autumn gold with an RHS Award of Garden Merit",
+   "refs": [
+    "https://www.rhs.org.uk/plants/226554/all-gold-agm/details"
+   ],
+   "breeder": null,
+   "awards": [
+    "RHS Award of Garden Merit"
+   ],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "valentina",
+   "name": "Valentina",
+   "aliases": [],
+   "color": "gold",
+   "summary": "Summer-fruiting raspberry with unusual apricot-colored fruit.",
+   "description": "A summer-fruiting raspberry with apricot-colored fruit that ripens in June and July. Canes are upright with few spines, and the plant spreads by suckers.",
+   "one_liner": "The apricot-colored summer raspberry with few spines",
+   "refs": [
+    "https://www.rhs.org.uk/plants/210960/rubus-idaeus-valentina-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "golden-everest",
+   "name": "Golden Everest",
+   "aliases": [],
+   "color": "gold",
+   "summary": "Mid-season summer-fruiting yellow raspberry.",
+   "description": "A summer-fruiting yellow raspberry. It is a mid-season variety, with yellow fruit harvested in August. Canes are upright and clump-forming, and the plant spreads by suckers.",
+   "one_liner": "The mid-season summer yellow for an August crop",
+   "refs": [
+    "https://www.rhs.org.uk/plants/61025/rubus-idaeus-golden-everest-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "golden-queen",
+   "name": "Golden Queen",
+   "aliases": [],
+   "color": "gold",
+   "summary": "Heirloom yellow raspberry once ranked among the best-flavored.",
+   "description": "An old yellow raspberry, larger and firmer than 'Brinckle's Orange' and better colored. Canes are large, productive and winter-hardy. A 19th-century guide called it one of the best-flavored raspberries for eating fresh, though too yellow for some markets.",
+   "one_liner": "The heirloom yellow once called one of the best-flavored",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Yellow-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "twotimer-sugana-yellow",
+   "name": "Twotimer Sugana Yellow",
+   "aliases": [
+    "Sugana Yellow"
+   ],
+   "color": "gold",
+   "summary": "Yellow primocane raspberry that crops late summer to autumn.",
+   "description": "A yellow raspberry that fruits on the current year's canes from late summer into autumn; if the canes are left uncut it often gives an early crop the following year too. Canes are upright and clump-forming, and the plant spreads by suckers.",
+   "one_liner": "The yellow two-cropper for late summer and autumn",
+   "refs": [
+    "https://www.rhs.org.uk/plants/315691/rubus-idaeus-twotimer-sugana-yellow-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "raspberry-shortcake",
+   "name": "Raspberry Shortcake",
+   "aliases": [
+    "NR7",
+    "Ruby Beauty",
+    "BrazelBerries Raspberry Shortcake",
+    "Bushel and Berry Raspberry Shortcake"
+   ],
+   "color": "red",
+   "summary": "Dwarf, thornless patio raspberry from the BrazelBerries line.",
+   "description": "A compact red raspberry ('NR7', U.S. plant patent PP22141) sold in the BrazelBerries / Bushel and Berry collection, growing only 2–3 feet tall and wide with no staking needed. Canes are thornless, and it bears a heavy crop in mid-summer. Listed for zones 5–9 and suited to containers.",
+   "one_liner": "The thornless dwarf for a patio pot",
+   "refs": [
+    "https://plantingtree.com/products/raspberry-shortcake",
+    "https://www.rhs.org.uk/plants/347371/rubus-idaeus-ruby-beauty-nr7-pbr-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-04"
   }
  ],
  "listings": [
