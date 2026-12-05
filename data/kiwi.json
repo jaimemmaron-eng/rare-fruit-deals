@@ -1,21 +1,23 @@
 {
  "fruit": "kiwi",
- "updated": "2026-11-23",
+ "updated": "2026-12-05",
  "scope": "Named hardy kiwi cultivars: Actinidia arguta (kiwiberry), A. kolomikta and A. polygama (silver vine), including named male pollinators. Fuzzy kiwi (A. deliciosa: Hayward, Saanichton, Elmwood, Jenny and similar) is left out because it isn't reliably hardy in zone 6b. Most hardy kiwis need a male vine nearby; each variety is tagged female, male or self-fertile.",
  "last_run": {
-  "date": "2026-11-23",
-  "summary": "Catalog: added Dr. Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha.",
+  "date": "2026-12-05",
+  "summary": "Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan. September Sun now also answers to Sentyabrskaya. Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan.",
   "gaps": [
-   "'Sentyabraskaya'/'Sientiabrskaja' (kolomikta, Clematis and Marosz 2009) may be the same as 'September Sun' on file; no source links them, so not added.",
-   "Russian kolomikta cultivars named in Krakhmaleva et al. 2024 (Leningradskaya Krupnoplodnaya, Pamyati Kolbasinoj, Universitetskaya, Narodnaya, etc.) lack English descriptions; not added.",
-   "Clematis names 'Domino', 'Lucy' and Hokey Pokey with no description; not added.",
-   "'Broadmore' and 'Aromatnaya' (One Green World) not researched tonight."
+   "Fruit color of the Kyiv kiwiberries is not documented, so color is left blank.",
+   "Not added (too little documented): kolomikta Pavlovskaya, Matovaya, Anykšta, VIR-1, VIR-2; Kyiv arguta Krasunia, Nadiya, Rima, Zagadkova, Rubinovaya, Karavaievskaya Urozhainaya; Swiss male Nostino; arguta Ambrosia (RHS listing only).",
+   "UMN thesis says 'Passion Popper' is likely the same individual as Geneva 3 by genomics; not added as an alias since unconfirmed.",
+   "The Kyiv arguta 'Sentiabrskaya' (parent of Lasunka, Smaragdova, Originalnaya) shares its name with the kolomikta September Sun; not added to avoid confusion.",
+   "clematis.com.pl pages could not be fetched tonight (permission timeout)."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog: added Dr",
-   "Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha"
+   "Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan",
+   "September Sun now also answers to Sentyabrskaya",
+   "Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan"
   ]
  },
  "history_log": [
@@ -50,7 +52,8 @@
   "Nov 5: Back in stock at Trees.com: Anna $61.95, Meader $61.95; Back in stock at Fedco Trees: Anna $28.90; Price changes at One Green World: Natasha $24.95 → $32.95, Rossana $24.95 → $32.95, Red Princess $24.95 → $32.95; Price changes at Fedco Trees: Michigan State $26 → $28.90",
   "Nov 9: Back in stock at Raintree Nursery: Ken's Red $24.99; Back in stock at Humble Abode Nursery: Michigan State $25, Dumbarton Oaks $25; Back in stock at Blessings Grow Meadows: Anna $8, Meader $8; Back in stock at Fedco Trees: Geneva 3 $28.90, Meader $28.90; Price changes at Ison's Nursery: Issai $22.95 → $24.95, Anna $22.95 → $24.95",
   "Nov 17: New listings at One Green World: USDA Male ($24.95); New listings at Planting Justice: Hot Pepper (sold out), Pavel (sold out), Vera's Pride (sold out); New listings at Folk Rock Farm: Anna (sold out), Ken's Red (sold out), Clark (sold out); New: Folk Rock Farm (RI; Anna, Ken's Red, Clark, all sold out until spring 2027), the USDA Male kolomikta at One Green World, and Planting Justice's sold-out silver vines Hot Pepper, Pavel and Vera's Pride; Perfect Plants, Nutcracker Nursery and Pine River Blooms had nothing usable",
-  "Nov 23: Catalog: added Dr; Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha"
+  "Nov 23: Catalog: added Dr; Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha",
+  "Dec 5: Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan; September Sun now also answers to Sentyabrskaya; Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan"
  ],
  "sources": {
   "directories": [
@@ -1170,7 +1173,12 @@
     "Female",
     "A. kolomikta"
    ],
-   "aliases": [],
+   "aliases": [
+    "Sentyabrskaya",
+    "Sentyabraskaya",
+    "Sientiabrskaja",
+    "Sentiabrskaja"
+   ],
    "summary": "Russian kolomikta; small, very cold-hardy vine.",
    "description": "An Actinidia kolomikta that originated in Russia. Kolomikta is the hardiest kiwi, with smaller (3–7 g) fruit and more floral, kiwi-like flavor than arguta. Needs a kolomikta male.",
    "breeder": null,
@@ -1191,7 +1199,8 @@
    ],
    "aliases": [
     "Krupnoplodaya",
-    "Krupnopladnaya"
+    "Krupnopladnaya",
+    "Krupnoplodnaja"
    ],
    "summary": "Large-fruited kolomikta; reliably cold-hardy in Minnesota trials.",
    "description": "An Actinidia kolomikta whose name means “large-fruited”; it bears on the larger side for the species (3–7 g) and was reliably cold-hardy in University of Minnesota trials. Needs a kolomikta male.",
@@ -1916,6 +1925,402 @@
    "notes": [],
    "fruit": "kiwi",
    "first_seen": "2026-11-23"
+  },
+  {
+   "id": "aromatnaya",
+   "name": "Aromatnaya",
+   "aliases": [
+    "Aromatnaja",
+    "Aromatanaya"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Russian kolomikta kiwi from the Pavlovsk station of the Vavilov Institute.",
+   "description": "An Actinidia kolomikta from the Pavlovsk Research Station of Russia's Vavilov Institute; its name means \"aromatic\". It was brought to the US in 1986 by Northwoods Nursery and has been grown in University of Minnesota trials. Like other kolomiktas it bears small fruit (about 3-7 g), ripens early (August in Minnesota) and is very cold-hardy. Needs a kolomikta male.",
+   "one_liner": "The aromatic Russian kolomikta for the coldest gardens",
+   "refs": [
+    "https://conservancy.umn.edu/server/api/core/bitstreams/27d02ae9-53d2-4a5d-9547-1b51e36dc3e6/content",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781454",
+    "https://fruit.umn.edu/node/331"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "lande",
+   "name": "Landė",
+   "aliases": [
+    "Lande"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Lithuanian kolomikta kiwi, the top yielder in its trials.",
+   "description": "A Lithuanian Actinidia kolomikta selected from 1972 open-pollinated seedlings of 'Klara Cetkin' and 'Ananasnaja' at the Lithuanian University of Agriculture and entered in the national variety list in 1996. In trials it gave the highest yield and highest soluble solids of the Lithuanian kolomiktas, with small fruit averaging about 3.5 g and high vitamin C. Very cold-hardy like other kolomiktas. Needs a kolomikta male.",
+   "one_liner": "The heavy-cropping, sweetest of the Lithuanian kolomiktas",
+   "refs": [
+    "https://vdu.lt/cris/handle/20.500.12259/82001",
+    "https://zemdirbyste-agriculture.test.deimantinis.lm.lt/wp-content/uploads/2014/03/101_1_str11.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781454"
+   ],
+   "breeder": {
+    "name": "Lithuanian University of Agriculture (now Vytautas Magnus University Agriculture Academy)",
+    "kind": "university",
+    "source": "https://vdu.lt/cris/handle/20.500.12259/82001"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "paukstes-sakarva",
+   "name": "Paukštės Šakarva",
+   "aliases": [
+    "Paukstes Sakarva",
+    "Paukštės Sakarva"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Lithuanian kolomikta kiwi with the largest fruit of its group and high vitamin C.",
+   "description": "A Lithuanian Actinidia kolomikta selected from 1972 seedlings of 'Klara Cetkin' and 'Ananasnaja' at the Lithuanian University of Agriculture and entered in the national variety list in 1996. Its fruit averaged about 4.5 g, the largest of the four Lithuanian cultivars, and had the highest vitamin C content in trials. Very cold-hardy like other kolomiktas. Needs a kolomikta male.",
+   "one_liner": "The vitamin C champion with the biggest Lithuanian kolomikta fruit",
+   "refs": [
+    "https://vdu.lt/cris/handle/20.500.12259/82001",
+    "https://zemdirbyste-agriculture.test.deimantinis.lm.lt/wp-content/uploads/2014/03/101_1_str11.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781454"
+   ],
+   "breeder": {
+    "name": "Lithuanian University of Agriculture (now Vytautas Magnus University Agriculture Academy)",
+    "kind": "university",
+    "source": "https://vdu.lt/cris/handle/20.500.12259/82001"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "laiba",
+   "name": "Laiba",
+   "aliases": [],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Lithuanian kolomikta kiwi with small, dense fruit.",
+   "description": "A Lithuanian Actinidia kolomikta selected from 1972 seedlings of 'Klara Cetkin' and 'Ananasnaja' at the Lithuanian University of Agriculture and entered in the national variety list in 1996. Its small fruit (about 2.2 g) had the highest dry matter of the Lithuanian cultivars in trials. Very cold-hardy like other kolomiktas. Needs a kolomikta male.",
+   "one_liner": "The small-fruited Lithuanian kolomikta with the most dry matter",
+   "refs": [
+    "https://vdu.lt/cris/handle/20.500.12259/82001",
+    "https://zemdirbyste-agriculture.test.deimantinis.lm.lt/wp-content/uploads/2014/03/101_1_str11.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781454"
+   ],
+   "breeder": {
+    "name": "Lithuanian University of Agriculture (now Vytautas Magnus University Agriculture Academy)",
+    "kind": "university",
+    "source": "https://vdu.lt/cris/handle/20.500.12259/82001"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "lanke",
+   "name": "Lankė",
+   "aliases": [
+    "Lanke"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Lithuanian kolomikta kiwi from the same breeding program as Landė.",
+   "description": "A Lithuanian Actinidia kolomikta selected from 1972 seedlings of 'Klara Cetkin' and 'Ananasnaja' at the Lithuanian University of Agriculture and entered in the national variety list in 1996. It bears small fruit averaging about 2.2 g. Very cold-hardy like other kolomiktas. Needs a kolomikta male.",
+   "one_liner": "The Lankė selection we're still learning about",
+   "refs": [
+    "https://vdu.lt/cris/handle/20.500.12259/82001",
+    "https://zemdirbyste-agriculture.test.deimantinis.lm.lt/wp-content/uploads/2014/03/101_1_str11.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781454"
+   ],
+   "breeder": {
+    "name": "Lithuanian University of Agriculture (now Vytautas Magnus University Agriculture Academy)",
+    "kind": "university",
+    "source": "https://vdu.lt/cris/handle/20.500.12259/82001"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "kievskaya-krupnoplodnaya",
+   "name": "Kievskaya Krupnoplodnaya",
+   "aliases": [
+    "Kyivska Krupnoplidna"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Large-fruited Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry from an Actinidia arguta x A. arguta var. purpurea cross made at the National Botanical Garden in Kyiv; its name means \"Kyiv large-fruited\". It had the largest fruit of the Kyiv cultivars, about 17-18.5 g, and heavy yields of 20-25 kg per plant, ripening mid-season (mid to late September in Kyiv). Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The big, heavy-cropping kiwiberry from Kyiv",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "kievskaya-gibridnaya",
+   "name": "Kievskaya Gibridnaya",
+   "aliases": [
+    "Kyivska Hibrydna"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Ukrainian kiwiberry hybrid from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry from an Actinidia arguta x A. arguta var. purpurea cross made at the National Botanical Garden in Kyiv. Fruit about 9-10.5 g, ripening mid-season (mid to late September in Kyiv), with yields of 10-18 kg per plant. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The Kievskaya Gibridnaya selection we're still learning about",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "figurnaya",
+   "name": "Figurnaya",
+   "aliases": [
+    "Figurna"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Early, sweet Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry from an Actinidia arguta x A. arguta var. purpurea cross made at the National Botanical Garden in Kyiv. Early-ripening (early September in Kyiv), with fruit of about 7-8.5 g that was among the highest in dry matter and sugar of the Kyiv cultivars, and yields of 15-20 kg per plant. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The early, sugary kiwiberry from Kyiv",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "lasunka",
+   "name": "Lasunka",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Early Ukrainian kiwiberry, a Sentiabrskaya x purpurea seedling.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from 'Sentiabrskaya' x A. arguta var. purpurea. Early-ripening (early September in Kyiv), with fruit of about 8-9 g that was among the highest in dry matter; the garden describes its new cultivars of this group as highly winter-hardy. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The early Kyiv kiwiberry with rich, dense fruit",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "perlyna-sadu",
+   "name": "Perlyna Sadu",
+   "aliases": [
+    "Perlina Sadu"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Very early Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from 'Purpurnaya Sadovaya' x A. arguta; its name means \"pearl of the garden\". It is the earliest of the Kyiv cultivars, ripening in late August, with fruit of about 6.5-8.5 g that was among the highest in dry matter and sugar. Described as highly winter-hardy. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The very early kiwiberry that starts the season in August",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "juvileyna",
+   "name": "Juvileyna",
+   "aliases": [
+    "Yuvileina",
+    "Jubilejna"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Sweet, large-fruited Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from a 'Kievskaya Krupnoplodnaya' x 'Purpurnaya Sadovaya' x A. arguta line. Fruit is large for a kiwiberry, about 13-15 g, and had the highest sugar content of the Kyiv cultivars (about 10-12%), with yields of 12-15 kg per plant. Described as highly winter-hardy. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The sweetest of the Kyiv kiwiberries, with big fruit",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "smaragdova",
+   "name": "Smaragdova",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Ukrainian kiwiberry, a Sentiabrskaya x Don-Juan seedling.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from 'Sentiabrskaya' x 'Don-Juan'. Fruit about 10-11.5 g with yields of 12-15 kg per plant; described as highly winter-hardy. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The Smaragdova selection we're still learning about",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "originalnaya",
+   "name": "Originalnaya",
+   "aliases": [
+    "Oryhinalna"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Mid-season Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from 'Sentiabrskaya' x A. arguta var. purpurea. Fruit about 10-10.5 g, ripening mid-season (mid to late September in Kyiv), with yields of 15-20 kg per plant; described as highly winter-hardy. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The Originalnaya selection we're still learning about",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "don-juan",
+   "name": "Don-Juan",
+   "aliases": [
+    "Don Juan"
+   ],
+   "sex": "male",
+   "species": "arguta",
+   "color": "green",
+   "tags": [
+    "Male (pollinator)"
+   ],
+   "summary": "Male pollinator chosen for the Ukrainian kiwiberries.",
+   "description": "A male kiwiberry that the National Botanical Garden in Kyiv selected as the pollinator for all of its Ukrainian Actinidia arguta cultivars; it is also a parent of 'Smaragdova'. Bears no fruit.",
+   "one_liner": "The male picked to pollinate the Kyiv kiwiberries",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-05"
   }
  ],
  "listings": [
