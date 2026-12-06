@@ -1,21 +1,20 @@
 {
  "fruit": "persimmon",
- "updated": "2026-11-24",
+ "updated": "2026-12-06",
  "scope": "Named, grafted persimmons for zone 6b: American persimmon (Diospyros virginiana) cultivars, American × Asian hybrids, and Asian (D. kaki) cultivars only when a seller rates them hardy to zone 6. Most Asian types (Fuyu, Jiro, Hachiya, Giombo, Tamopan and similar) are rated zone 7+ and are left out; so are ungrafted seedlings.",
  "last_run": {
-  "date": "2026-11-24",
-  "summary": "Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam. Lehman Delight noted as another name for 100-46.",
+  "date": "2026-12-06",
+  "summary": "Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco. Russian Beauty recorded as another name for Rosseyanka.",
   "gaps": [
-   "England's Orchard (nuttrees.net) unreadable (redirect loop/blocked)",
-   "Beardstown, Kitch, Zirochka, Sestronka, Gora Hoverla: single or forum-only sources, not added",
-   "Pieper/Pipher naming unresolved; Hess and Beavers Big unconfirmed",
-   "Korean 'bird' series (Oriole, Cardinal, Robin, Phoenix, Calliope, Raven) rated zone 7 only: out of scope"
+   "Pieper, Kansas, Golden Gem, Fehrman, Runkwitz, Glidewell, Table Grove are named in sources but without descriptions; not added.",
+   "Sheng skipped: sources rate it only to 0F (zone 7).",
+   "England's Orchard page (nuttrees.net) could not be fetched."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam",
-   "Lehman Delight noted as another name for 100-46"
+   "Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco",
+   "Russian Beauty recorded as another name for Rosseyanka"
   ]
  },
  "history_log": [
@@ -51,7 +50,8 @@
   "Nov 9: Back in stock at Restoring Eden: Szukis $39.99; Sold out at Edible Landscaping: Prok",
   "Nov 18: New listings at Madison Citrus Nursery: Prok (unconfirmed), Sosnovskaya (unconfirmed), Zhima Khurma (NB-02) (unconfirmed), Saijo (unconfirmed), Journey ($44.99), Kasandra ($59.99); New listings at Roots to Fruits Nursery: Rosseyanka (unconfirmed), Prok (unconfirmed), Meader (unconfirmed), Early Golden (unconfirmed), Deer Candy (unconfirmed); Checked six more sellers (Northwoods, Nutcracker, Fedco, Willis Orchard, Ison's, TN Nursery) and none had in-scope named stock; Added six Madison Citrus listings (Prok, Sosnovskaya, Zhima Khurma, Saijo, Journey, Kasandra) and five Roots to Fruits listings (Rosseyanka, Prok, Meader, Early Golden, Deer Candy) for varieties already on file",
   "Nov 19: Sold out at Restoring Eden: Meader",
-  "Nov 24: Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam; Lehman Delight noted as another name for 100-46"
+  "Nov 24: Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam; Lehman Delight noted as another name for 100-46",
+  "Dec 6: Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco; Russian Beauty recorded as another name for Rosseyanka"
  ],
  "sources": {
   "directories": [
@@ -821,7 +821,9 @@
    "tags": [
     "Hybrid"
    ],
-   "aliases": [],
+   "aliases": [
+    "Russian Beauty"
+   ],
    "summary": "Russian hybrid; large, nearly seedless golden fruit, zone 5 hardy.",
    "description": "A Russian D. virginiana × kaki hybrid from the Nikita Botanical Garden in Yalta. Large (2–3 in), nearly seedless golden-orange fruit that is sweet when soft and ripens late; England's Orchard reports trees surviving temperatures in the −20s °F.",
    "breeder": {
@@ -2151,6 +2153,322 @@
    ],
    "fruit": "persimmon",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "woolbright",
+   "name": "Woolbright",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Old productive American persimmon with large, soft, excellent-flavored fruit.",
+   "description": "An older American persimmon cultivar grown in Indiana. Purdue describes large fruit with excellent flavor but a soft texture that splits when it drops, with 2-8 seeds, ripening in early October in southern Indiana. The tree is productive.",
+   "one_liner": "The large, sweet one that's best eaten right off the ground",
+   "refs": [
+    "https://www.arboretum.purdue.edu/explorer/wp-content/uploads/sites/2/2023/01/HO-108.pdf",
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/1169/1173/2697"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "festimoon",
+   "name": "Festimoon",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Seedless-bearing American persimmon from near Mitchell, Indiana.",
+   "description": "An American persimmon found near Mitchell, Indiana, where it bears consistently seedless fruit. J. C. McDaniel described the fruit as larger and firmer than Knowles, ripening in October, though less sweet than most cultivars.",
+   "one_liner": "The seedless Indiana find with firm October fruit",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/1169/1173/2697"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "california-persimmon",
+   "name": "California",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Early Golden-type American persimmon named in Pennsylvania.",
+   "description": "An American persimmon that originated in Pennsylvania, probably as a seedling of Early Golden, and was named by Harvey Steele. Grown at Linton, Indiana, it resembled Early Golden in fruit but ran slightly smaller and rounder.",
+   "one_liner": "The California selection we're still learning about",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/1169/1173/2697"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Despite the name, an American persimmon from Pennsylvania."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "marion",
+   "name": "Marion",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Large, fairly late, very productive American persimmon for market or pulp.",
+   "description": "An American persimmon that J. C. McDaniel considered the probable correct name for a large, fairly late-ripening (October-November) fruit often sold as 'Miller'. It is very productive and was rated good for market fruit or pulp in zone 6b and south, though less attractive and fresh-flavored than several others.",
+   "one_liner": "The heavy-cropping late one for pulp and baking",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/1169/1173/2697"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "McDaniel reported it is often sold under the name 'Miller'; trees sold as Miller/Millers may be this cultivar."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "beaver",
+   "name": "Beaver",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Fairly small midseason American persimmon from Mitchell, Indiana, used for puddings.",
+   "description": "A midseason American persimmon from near Mitchell, Indiana, with fairly small fruit. Its fruit was used in prize-winning persimmon puddings.",
+   "one_liner": "The midseason Indiana pudding persimmon",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/1169/1173/2697"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "william",
+   "name": "William",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Male American persimmon selected at Urbana as a pollinizer.",
+   "description": "A male American persimmon selected at Urbana, Illinois, that bears abundant male flowers over a long season. J. C. McDaniel recommended it as a pollinizer, and it is a likely pollen parent of Florence and John Rick.",
+   "one_liner": "The male pollinizer with a long bloom for fruiting trees",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/1169/1173/2697",
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/20/28/299"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Male tree: produces no fruit."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "hicks",
+   "name": "Hicks",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Very hardy American persimmon suited to short seasons.",
+   "description": "An American persimmon cultivar noted for ripening its fruit in short growing seasons. The tree survives very cold winters, and the fruit is of good quality, though not rated as high as Garretson.",
+   "one_liner": "The very cold-hardy one for short-season gardens",
+   "refs": [
+    "https://www.bellaonline.com/articles/art183329.asp"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "osage",
+   "name": "Osage (H-69A)",
+   "aliases": [
+    "H-69A",
+    "H69A"
+   ],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Large, very good American persimmon from the Claypool H-63A line.",
+   "description": "An American persimmon grown in Oklahoma from a seedling of Claypool's H-63A and named by Wes Rice. It bears large, very good-flavored fruit with clear flesh on a small tree, ripening in September.",
+   "one_liner": "The large, clear-fleshed one on a smaller tree",
+   "refs": [
+    "https://growingfruit.org/t/question-the-history-of-a-persimmon-or-know-some-history-post-it-here/64856",
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/20/28/299"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "mccampbell",
+   "name": "McCampbell",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Large, pumpkin-shaped, very sweet American persimmon.",
+   "description": "An American persimmon named by Emory Erman. Growers describe large, pumpkin-shaped, very sweet fruit that loses astringency once colored, in September.",
+   "one_liner": "The McCampbell selection we're still learning about",
+   "refs": [
+    "https://growingfruit.org/t/question-the-history-of-a-persimmon-or-know-some-history-post-it-here/64856"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "dar-sofiyivky",
+   "name": "Dar Sofiyivky",
+   "aliases": [
+    "Gift of Sofiyivka",
+    "Dar Sofiivky"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Early, winter-hardy Ukrainian American x Asian hybrid registered in 2019.",
+   "description": "A Ukrainian hybrid persimmon selected from open pollination of 'Kolhospnytsia', with American persimmon in its ancestry for cold tolerance. It was added to Ukraine's state variety register in 2019 after surviving the hard winters of 2005-06 and 2011-12, and is early-ripening with good fruit quality.",
+   "one_liner": "The early-ripening hybrid bred to survive hard winters",
+   "refs": [
+    "https://harvester.nas.gov.ua/Record/oai:ojs.journals.uran.ua:article-219810/Description?lng=en",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=9"
+   ],
+   "breeder": {
+    "name": "National Dendrological Park Sofiyivka (V. Derev'ianko et al.)",
+    "kind": "university",
+    "source": "https://harvester.nas.gov.ua/Record/oai:ojs.journals.uran.ua:article-219810/Description?lng=en"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "pamyati-chernyaeva",
+   "name": "Pamyati Chernyaeva",
+   "aliases": [
+    "Memory of Chernyaev",
+    "Cherniaev's Memoir"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Large-fruited Ukrainian hybrid persimmon, less hardy than Nikita's Gift.",
+   "description": "A Ukrainian hybrid persimmon from the Nikitskaya Bordovaya x Asian persimmon line, with large oval, bright orange fruit of roughly 200-300 g that ripens in October and keeps one to two months. It is less winter-hardy than Nikita's Gift, and growers report it leafs out early.",
+   "one_liner": "The big-fruited hybrid for milder sites",
+   "refs": [
+    "https://agronom.info/en/p/hurma-pamyati-chernyajeva-48608.html",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=9"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "davids-kandy",
+   "name": "David's Kandy",
+   "aliases": [
+    "Kandy Corn",
+    "David Lavergne"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Half-American, half-Asian hybrid from David Lavergne, trialed by England's.",
+   "description": "A hybrid persimmon from a 2011 cross by David J. Lavergne of Kuro Kaki with a Rosseyanka x American male, roughly half Asian and half American. England's grew and trialed it; it came through the 2014-15 polar vortex without winter injury and is precocious and heavy-bearing, with fruit that is astringent until soft and has few seeds.",
+   "one_liner": "The heavy-bearing half-Asian hybrid from Lavergne's cross",
+   "refs": [
+    "https://growingfruit.org/t/davids-kandy-aka-david-lavergne-aka-kandy-corn-hybrid-persimmon/71456"
+   ],
+   "breeder": {
+    "name": "David J. Lavergne",
+    "kind": "breeder",
+    "source": "https://growingfruit.org/t/davids-kandy-aka-david-lavergne-aka-kandy-corn-hybrid-persimmon/71456"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "kolhospnytsia",
+   "name": "Kolhospnytsia",
+   "aliases": [
+    "Kolhoznitsa",
+    "Kolhoznitra"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Nikita's Gift x Asian hybrid, hardier than its seed parent; parent of Dar Sofiyivky.",
+   "description": "A hybrid persimmon from Nikitskaya Bordovaya (Nikita's Gift) crossed with Asian persimmon, reported to be hardier than Nikitskaya Bordovaya. It is the seed parent of the Ukrainian cultivar Dar Sofiyivky.",
+   "one_liner": "The Kolhospnytsia selection we're still learning about",
+   "refs": [
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=9",
+    "https://harvester.nas.gov.ua/Record/oai:ojs.journals.uran.ua:article-219810/Description?lng=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "patapsco",
+   "name": "Patapsco",
+   "aliases": [],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Astringent Asian persimmon from Maryland, reliable to zone 6.",
+   "description": "An astringent Asian persimmon introduced in Maryland and described by Just Fruits and Exotics as reliable to at least zone 6. Its yellow fruit ripens in mid-November and stores well refrigerated into January.",
+   "one_liner": "The late Asian one that's hardy to zone 6 and keeps till January",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PersimmonJustFruitsExotics.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-06"
   }
  ],
  "listings": [
