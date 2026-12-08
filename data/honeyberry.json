@@ -1,21 +1,18 @@
 {
  "fruit": "honeyberry",
- "updated": "2026-11-26",
+ "updated": "2026-12-08",
  "scope": "Named honeyberry / haskap (Lonicera caerulea) cultivars, shippable to Annandale, NJ (zone 6b/7a). Nearly all need a second variety that blooms at the same time, so each variety is tagged early or late bloomer where sellers agree. In zone 6–7, late bloomers (the Boreal series and the Japanese types from Maxine Thompson) usually do better; early bloomers like Tundra and Indigo Gem can open too soon and get caught by late freezes. Names overlap: Berry Blue = Czech #17 = Berry Smart Blue; Yezberry Solo = Kapu; Yezberry Maxie = Kuchi.",
  "last_run": {
-  "date": "2026-11-26",
-  "summary": "Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora. Added Kaido as an alias of Yezberry Honey Bunch.",
+  "date": "2026-12-08",
+  "summary": "Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella.",
   "gaps": [
-   "Bloom timing not documented for the new additions; left null.",
-   "Breeder for Bakcharsky Velikan conflicts between sources; left null.",
-   "Tomichka, Kamchadalka, Fialka, Goluboe Vereteno, Yugana, Silginka, Uslada, Sinij Utes, Duet, Jolanta not added: no descriptive source opened tonight.",
-   "Possible aliases Zolushka=Cinderella and Sinyaya Ptitsa=Blue Bird not confirmed by an opened source."
+   "agroatlas.ru and tutifruti.sk could not be opened tonight",
+   "Still to research: Lebedushka, Volkhova, Moskovskaya 23, Chulymskaya, Viola, Gerda, Bakcharskaya, Volshebnitsa, Chelyabinka, Brązowa, Czarna, Lawina, Ruth, Larisa"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora",
-   "Added Kaido as an alias of Yezberry Honey Bunch"
+   "Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella"
   ]
  },
  "history_log": [
@@ -42,7 +39,8 @@
   "Nov 7: New listings at Berries Unlimited: Honey Wild (unconfirmed), Honey Gold (unconfirmed), Wild Beast (unconfirmed), Blue Cloud (unconfirmed), WildTreasure (unconfirmed), Blue Moose (unconfirmed), Happy Giant (unconfirmed); New listings at Grimm's Gardens: Borealis (sold out), Tundra (sold out), Aurora (unconfirmed); New listings at Nature Hills Nursery: Tundra (sold out), Borealis (sold out); New listings at Plant Addicts: Yezberry Honey Bunch (sold out); New sellers: Grimm's Gardens, Nature Hills Nursery (now showing Tundra and Borealis, backordered) and Plant Addicts (Yezberry Honey Bunch, sold out); Added Berries Unlimited's Honey Wild, Honey Gold, Wild Beast, Blue Cloud and WildTreasure, plus Blue Moose and Happy Giant listings",
   "Nov 9: Back in stock at Stark Bro's Nurseries: Boreal Blizzard $21.99, Borealis $21.99; Back in stock at Weaver Family Farms Nursery: Aurora $39.99; Price changes at One Green World: Tundra $21.95 → $24.95, Honey Bee $21.95 → $24.95, Cinderella $21.95 → $24.95",
   "Nov 19: Back in stock at Restoring Eden: Blue Moon $24.99",
-  "Nov 26: Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora; Added Kaido as an alias of Yezberry Honey Bunch"
+  "Nov 26: Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora; Added Kaido as an alias of Yezberry Honey Bunch",
+  "Dec 8: Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella"
  ],
  "sources": {
   "directories": [
@@ -1025,7 +1023,9 @@
     "Early bloomer"
    ],
    "aliases": [
-    "Berry Smart Belle"
+    "Berry Smart Belle",
+    "Tomichka",
+    "Tomitchka"
    ],
    "summary": "Early bloomer with large, oval deep-blue berries on a 5–6' bush.",
    "description": "Sold as Blue Belle (‘Berry Smart Belle’). Early blooming, with good crops of large, oval, deep blue berries on a 5–6' bush.",
@@ -1043,7 +1043,9 @@
    "tags": [
     "Early bloomer"
    ],
-   "aliases": [],
+   "aliases": [
+    "Sinyaya Ptitsa"
+   ],
    "summary": "Reliably productive early bloomer with light blue fruit.",
    "description": "Early-blooming, reliably productive variety with light blue fruit ripening in May in the Pacific Northwest.",
    "breeder": null,
@@ -1320,7 +1322,9 @@
   {
    "id": "cinderella",
    "name": "Cinderella",
-   "aliases": [],
+   "aliases": [
+    "Zolushka"
+   ],
    "summary": "Early-blooming honeyberry with round, sweet bluish-purple fruit.",
    "description": "A honeyberry cultivar carried by independent garden centers, grown for its round, bluish-purple berries with a sweet flavor suited to fresh eating and preserves. The shrub is a dense, multi-stemmed, rounded form reaching about 3 feet tall and wide. It opens creamy white flowers in early spring and ripens from late spring into early summer; growers note it sets a heavier crop with a second variety planted nearby.",
    "color": "blue",
@@ -1832,6 +1836,361 @@
    "tags": [],
    "fruit": "honeyberry",
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "duet",
+   "name": "Duet",
+   "aliases": [],
+   "summary": "Early Polish honeyberry with large, barrel-shaped berries.",
+   "description": "A Polish cultivar selected by the Łukaszewski family from seedlings of Russian origin. It is early-ripening, fruiting from early June, with large barrel-shaped dark blue berries up to about 2 cm long that are good fresh or preserved. The upright, rounded bush reaches about 1.5 m and needs a different honeyberry nearby for pollination, such as Atut or Wojtek.",
+   "one_liner": "The early Polish one with large berries",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/10313,jagoda-kamczacka-duet_lonicera-caerulea-duet",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449",
+    "https://czasopisma.up.lublin.pl/asphc/article/download/334/297/790"
+   ],
+   "breeder": {
+    "name": "Zofia and Hieronim Łukaszewscy (Poland)",
+    "kind": "breeder",
+    "short": "Łukaszewscy"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "jolanta",
+   "name": "Jolanta",
+   "aliases": [],
+   "summary": "Mid-early Polish honeyberry with elongated, tangy berries.",
+   "description": "A Polish cultivar bred by Zofia and Hieronim Łukaszewski from seedlings of Russian varieties. It ripens mid-early, in the first half of June, with elongated berries of about 1.7 g whose flavor is sweet-sour with some bitterness; a Romanian trial recorded the lowest sugar of its group. The vigorous, rounded, spreading bush grows 1–2 m tall, is cold-hardy, and needs a pollinator such as Wojtek.",
+   "one_liner": "The tangy Polish one for juice and jam",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/8880,jagoda-kamczacka-jolanta_lonicera-caerulea-jolanta",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449",
+    "https://horticulturejournal.usamv.ro/pdf/2024/issue_1/Art1.pdf"
+   ],
+   "breeder": {
+    "name": "Zofia and Hieronim Łukaszewscy (Poland)",
+    "kind": "breeder",
+    "short": "Łukaszewscy"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "atut",
+   "name": "Atut",
+   "aliases": [],
+   "summary": "Very early Polish honeyberry with large, sweet-tart berries.",
+   "description": "A Polish cultivar from the Łukaszewski breeding work, raised from seed of Russian origin. It is very early-ripening, from late May into June, with large dark blue berries up to about 2.5 cm long that taste sweet-tart and aromatic; ripe berries drop, so they need regular picking. The upright, rounded bush is usually about 1.2 m, cold-hardy, and needs another honeyberry for pollination.",
+   "one_liner": "The very early Polish one with big sweet-tart berries",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/9620,jagoda-kamczacka-atut_lonicera-caerulea-atut",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449",
+    "https://horticulturejournal.usamv.ro/pdf/2024/issue_1/Art1.pdf"
+   ],
+   "breeder": {
+    "name": "Zofia and Hieronim Łukaszewscy (Poland)",
+    "kind": "breeder",
+    "short": "Łukaszewscy"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sinij-utes",
+   "name": "Sinij Utes",
+   "aliases": [
+    "Siniy Utes"
+   ],
+   "summary": "Russian honeyberry with large, firm berries that hold on the bush.",
+   "description": "A Russian cultivar from the Bakchar northern horticulture station, registered in Poland. Its elongated berries average about 1.8 g and reach 3 cm long, with firm flesh, ripening in mid-June without dropping from the bush. The upright bush grows about 1.5 m, is very cold-hardy, and needs another honeyberry nearby for pollination.",
+   "one_liner": "The big-berried Russian one that doesn't drop its fruit",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/10327,jagoda-kamczacka-sinij-utes_lonicera-caerulea-sinij-utes",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449"
+   ],
+   "breeder": {
+    "name": "Bakchar station, Lisavenko Siberian Horticultural Research Institute (Russia)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "goluboye-vereteno",
+   "name": "Goluboye Vereteno",
+   "aliases": [
+    "Goluboe Vereteno"
+   ],
+   "summary": "Early Russian honeyberry with long, spindle-shaped berries.",
+   "description": "An older Russian cultivar from the Bakchar station, registered in 1989. It ripens early to mid-June, with spindle-shaped berries of about 1–1.5 g and up to 3 cm long, sweet-sour and aromatic but bitter when dry. The compact, rounded bush grows about 1.2–1.5 m, is very cold-hardy, sheds ripe berries, and needs a pollinator such as Tomichka, Morena or Kamchadalka.",
+   "one_liner": "The early Russian one with long spindle-shaped berries",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-blue-verteno-70061.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449"
+   ],
+   "breeder": {
+    "name": "Bakchar station, Lisavenko Siberian Horticultural Research Institute (Russia)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "zielona",
+   "name": "Zielona",
+   "aliases": [],
+   "summary": "Early, very sweet Polish honeyberry from Lębork.",
+   "description": "A Polish cultivar selected by Zygmunt Landowski and introduced by the Jagódka nursery in Lębork. It is early-ripening, from late May into June, with firm elongated berries of about 1 g described as very sweet with no bitterness. The compact, rounded bush reaches 1.5–2 m, is cold-hardy, and needs a pollinator such as Zojka, Wojtek or Atut.",
+   "one_liner": "The very sweet early Polish one",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/8870,jagoda-kamczacka-zielona_lonicera-caerulea-zielona",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449"
+   ],
+   "breeder": {
+    "name": "Zygmunt Landowski (Poland)",
+    "kind": "breeder",
+    "short": "Landowski"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "rebecca",
+   "name": "Rebecca",
+   "aliases": [],
+   "summary": "Late-ripening Polish honeyberry with very large berries.",
+   "description": "A Polish cultivar selected by Zofia Łukaszewska. It is late-ripening, ready in the second half of June, with very large, juicy, sweet-tart berries; a Romanian trial measured about 1.4 g berries with a reddish tone. The spreading bush grows about 1.2–1.6 m, is very cold-hardy, and is best pollinated by Ruben or Tola.",
+   "one_liner": "The late Polish one with very large berries",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/11372,jagoda-kamczacka-rebecca_lonicera-caerulea-rebecca",
+    "https://horticulturejournal.usamv.ro/pdf/2024/issue_1/Art1.pdf"
+   ],
+   "breeder": {
+    "name": "Zofia Łukaszewska (Poland)",
+    "kind": "breeder",
+    "short": "Łukaszewska"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "karina",
+   "name": "Karina",
+   "aliases": [],
+   "summary": "Very early Polish honeyberry with long, sweet-sour berries.",
+   "description": "A Polish cultivar. It is very early-ripening, from mid-May, with large elongated berries 2.5–3 cm long that are sweet-sour and good fresh; ripe berries drop, so pick regularly. The upright bush grows 1.8–2 m, is cold-hardy, and needs a pollinator such as Atut, Duet, Wojtek or Zojka.",
+   "one_liner": "The very early Polish one with long berries",
+   "refs": [
+    "https://e-katalogroslin.pl/pdf/10315,jagoda-kamczacka-karina_lonicera-caerulea-karina"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "roksana",
+   "name": "Roksana",
+   "aliases": [
+    "Roxana"
+   ],
+   "summary": "Russian honeyberry from the Bakchar station.",
+   "description": "A Russian cultivar bred at the Bakchar station of the Lisavenko Siberian Horticultural Research Institute. In an Estonian trial of 18 cultivars it gave a moderate yield and held up comparatively well to machine harvesting, though Russian cultivars there suffered more winter injury than Canadian ones.",
+   "one_liner": "The Roksana selection we're still learning about",
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449",
+    "https://agronomy.emu.ee/wp-content/uploads/2020/12/AR2020_Vol18SI4_Vinogradov.pdf"
+   ],
+   "breeder": {
+    "name": "Bakchar station, Lisavenko Siberian Horticultural Research Institute (Russia)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "silginka",
+   "name": "Silginka",
+   "aliases": [],
+   "summary": "Sweet, large-berried Russian honeyberry from Bakchar.",
+   "description": "A Russian cultivar from the Bakcharskoye station, registered in 2011. Its oval-elongated berries are sweet and juicy with no bitterness and a thin skin, ripening at the end of June; ripe berries tend to drop. The compact, rounded bush reaches about 1.5 m, is very cold-hardy, and is self-sterile, so plant it near Bakcharsky Velikan or another pollinator.",
+   "one_liner": "The sweet Russian one with no bitterness",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-silginka-70155.html",
+    "https://fryd.app/en/library/plants/27088-honigbeerelonicerakamtschatica/varieties/32771-siniczka"
+   ],
+   "breeder": {
+    "name": "Bakcharskoye station (Russia)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "kamchadalka",
+   "name": "Kamchadalka",
+   "aliases": [],
+   "summary": "Older Russian honeyberry often used as a pollinator.",
+   "description": "A Russian cultivar of Kamchatka origin, registered in 1993 and used as a parent in Siberian breeding. It has sour-sweet berries on a bush 1.5–2 m tall and is very cold-hardy. It is recommended as a pollinator for Goluboye Vereteno.",
+   "one_liner": "The older Russian pollinator partner",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-kamchadalka-70074.html",
+    "https://www.bio-conferences.org/articles/bioconf/full_html/2020/08/bioconf_pd2020_00014/bioconf_pd2020_00014.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "narymskaya",
+   "name": "Narymskaya",
+   "aliases": [],
+   "summary": "Early Russian honeyberry whose berries stay on the bush.",
+   "description": "A Russian cultivar from the Bakcharskoye station, registered in 2000. It is early-ripening, with spindle-shaped dark purple berries of about 1–1.5 g that are sour-sweet and firm, and they do not drop from the bush. The compact, rounded bush is about 1.5 m tall, cold-hardy, and self-sterile; Tomichka, Vasyuganskaya and Bakcharskaya are suggested pollinators.",
+   "one_liner": "The early Russian one that holds its berries",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-narymskaya-70122.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449"
+   ],
+   "breeder": {
+    "name": "Bakcharskoye station (Russia)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "vasyuganskaya",
+   "name": "Vasyuganskaya",
+   "aliases": [],
+   "summary": "Early, productive Russian honeyberry with no bitterness.",
+   "description": "A Russian cultivar registered in 1990. It ripens early, from early to mid-June, with berries of about 0.8–1.1 g that are sour-sweet with no bitterness; ripe berries drop readily. The productive, rounded bush grows 1.6–1.8 m, is very cold-hardy, and is self-sterile, with Tomichka and Pavlovskaya suggested as pollinators.",
+   "one_liner": "The productive early Russian one with no bitter edge",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-vasyuganskaya-70086.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171449"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "gordost-bakchara",
+   "name": "Gordost Bakchara",
+   "aliases": [
+    "Pride of Bakchar",
+    "Bakchar Pride"
+   ],
+   "summary": "Large-fruited Russian honeyberry with firm, dessert-quality berries.",
+   "description": "A Russian cultivar from the Bakcharskoye station, bred by N. V. Savinkova and A. T. Tkacheva and registered in 2006. It bears large berries of dessert quality with firm skin that travels well, used fresh, frozen or for jam. The bush is 1.5–2 m tall with a spreading crown.",
+   "one_liner": "The large-fruited Siberian dessert berry that travels well",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-pride-of-bakchara-70159.html"
+   ],
+   "breeder": {
+    "name": "Bakcharskoye station (N. V. Savinkova, A. T. Tkacheva)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "siniczka",
+   "name": "Siniczka",
+   "aliases": [
+    "Sinichka"
+   ],
+   "summary": "Russian honeyberry with honey-scented, sweet-tart berries.",
+   "description": "A Russian selection introduced in 1998. Its barrel-shaped berries of about 1 g are juicy and sweet-tart with a honey-like scent and barely noticeable seeds, ripening from early June. The dense, rounded bush grows about 1.6 m tall, is very cold-hardy, and needs a second variety such as Morena, Nimfa or Silginka for good fruit set.",
+   "one_liner": "The honey-scented Russian one",
+   "refs": [
+    "https://fryd.app/en/library/plants/27088-honigbeerelonicerakamtschatica/varieties/32771-siniczka"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-08"
   }
  ],
  "listings": [
