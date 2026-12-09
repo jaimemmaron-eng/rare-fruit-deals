@@ -1,20 +1,22 @@
 {
  "fruit": "cornelian",
- "updated": "2026-11-27",
+ "updated": "2026-12-09",
  "scope": "Named cornelian cherry (Cornus mas) cultivars grown for fruit, shippable to Annandale, NJ (zone 6b/7a; the species is hardy to zone 4). Unnamed seedlings and ornamental leaf-color forms (Variegata, Tricolor, Aurea, Golden Glory, Saffron Sentinel) are left out. US sellers mostly use trademark names for the Ukrainian cultivars (Pioneer = Lukianivskyi, Sunrise = Marina, Red Star = Vydubetskyi, Yellow = Yantarnyi), so the same tree shows up under both names. Plant two different cultivars for a good crop.",
  "last_run": {
-  "date": "2026-11-27",
-  "summary": "Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file.",
+  "date": "2026-12-09",
+  "summary": "Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum. Schumener and Pancharevo from Bulgaria. Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines. Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan.",
   "gaps": [
-   "Trees and Shrubs Online lists 'Radost' as a separate Ukrainian hybrid from 'Siretsky' (Red Dawn), but Radost is on file as an alias of Red Dawn; left unchanged, worth a review.",
-   "Trees and Shrubs Online gives 'Johan Lishka' as Jolico's selector; BOKU gives 'Josef Lischka' at HBLFA Schönbrunn; BOKU used.",
-   "Not added yet (thin or colour-unstated): Schumener/Shumen, Slowianin, Raciborski, Shan, Kostya, Grenader, Hecoma, Pancharevo, Bulgarico, Cornello Castle, Cornmas, Matador, P5, Prezent, Nezhny, Vutivka Svitlanu, Bukowiński, Ak-Zogal, Armudi-Zogal, Ntoulia 1/2, Öszi Tüz, Bo 2034.",
-   "No current US seller checked for the new additions (catalog job only)."
+   "Further named cultivars seen but not added for lack of description or clear identity: Bulgarien/Bulgarico (possibly one cultivar under two spellings), Pancharevsky, Matador, Cornmas, Öszi Tüz, Ntoulia 1 and 2, Vytivka Svitlany, Bo 2034, Ak-Zogal, Armudi-Zogal.",
+   "harvester.nas.gov.ua (Ukrainian paper on a new ultra-early cultivar) was blocked by bot protection; cultivar name not confirmed.",
+   "No US nursery found selling any of tonight's additions."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file"
+   "Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum",
+   "Schumener and Pancharevo from Bulgaria",
+   "Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines",
+   "Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan"
   ]
  },
  "history_log": [
@@ -42,7 +44,8 @@
   "Nov 9: Back in stock at Raintree Nursery: Pioneer $49.99, Coral Blaze $49.99; Sold out at Cricket Hill Garden: Sunrise; Price changes at One Green World: Elegant $44.95 → $39.95, Exotica $44.95 → $39.95, Yellow $44.95 → $39.95",
   "Nov 16: no changes at the 1 nurseries checked",
   "Nov 19: no changes at the 1 nurseries checked",
-  "Nov 27: Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file"
+  "Nov 27: Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file",
+  "Dec 9: Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum; Schumener and Pancharevo from Bulgaria; Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines; Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan"
  ],
  "sources": {
   "directories": [
@@ -1108,6 +1111,337 @@
    "notes": [],
    "fruit": "cornelian",
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "slowianin",
+   "name": "Słowianin",
+   "aliases": [
+    "Slowianin"
+   ],
+   "color": "red",
+   "tags": [
+    "Red",
+    "Sweet"
+   ],
+   "summary": "Polish Bolestraszyce cultivar with very sweet fruit, registered in 2008.",
+   "description": "A Polish cultivar from the Bolestraszyce Arboretum, registered in 2008. It grows moderately strongly with a broad crown, and its red fruit of about 3 g starts ripening in early September; it is very high in sugar and pectin but low in vitamin C. Recommended for eating fresh, preserves and liqueur.",
+   "one_liner": "The very sweet Polish one for fresh eating and preserves",
+   "refs": [
+    "https://boku.ac.at/fileadmin/data/H03000/H79000/PBU/Dirndl/subsubpage_3_1_Ausgewaehlte_Sorten_von_Cornus_mas_mit_internationalem_Ursprung.pdf",
+    "https://journal.pttz.org/?p=801",
+    "https://e-katalogroslin.pl/pdf/10408,deren-jadalny-slowianin_cornus-mas-slowianin"
+   ],
+   "breeder": {
+    "name": "Bolestraszyce Arboretum (Poland)",
+    "kind": "university",
+    "short": "Bolestraszyce"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "schumener",
+   "name": "Schumener",
+   "aliases": [
+    "Shumen",
+    "Schummer",
+    "Schumer"
+   ],
+   "color": "red",
+   "tags": [],
+   "summary": "Large-fruited Bulgarian selection named after the city of Shumen.",
+   "description": "A Bulgarian selection named after the city of Shumen and introduced by A. Koljaschev. It flowers heavily and bears large, elongated oval fruit 2.7–3.7 cm long and 4–6 g, with a slightly sour taste. Ripens mid-September.",
+   "one_liner": "The big-fruited Bulgarian with long oval fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-s-z/",
+    "https://boku.ac.at/fileadmin/data/H03000/H79000/PBU/Dirndl/subsubpage_3_1_Ausgewaehlte_Sorten_von_Cornus_mas_mit_internationalem_Ursprung.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "grenader",
+   "name": "Grenader",
+   "aliases": [
+    "Grenadier",
+    "Le Grenadier",
+    "Le Militaire"
+   ],
+   "color": "red",
+   "tags": [
+    "Dark red",
+    "Early"
+   ],
+   "summary": "Early hybrid with dark red fruit good for eating raw.",
+   "description": "A hybrid that resembles Vydubetskyi (Red Star). Its oval to cylindrical dark red fruit is early-ripening, in early August, and can be eaten raw.",
+   "one_liner": "The early dark red one you can eat off the tree",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "kostya",
+   "name": "Kostya",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Late-ripening hybrid with large cylindrical fruit.",
+   "description": "A moderately vigorous hybrid with large, cylindrical fruit. It is late-ripening, from mid-September to mid-October.",
+   "one_liner": "The very late one with large cylindrical fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-h-m/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "podolski",
+   "name": "Podolski",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Late Polish cultivar with the largest fruit of the Bolestraszyce series.",
+   "description": "One of the Polish cultivars from the Bolestraszyce Arboretum. It is late-ripening (September to October), with oval fruit that averaged the largest of the series at about 3.5 g and the smallest stone share, about 10% of the fruit.",
+   "one_liner": "The late Polish one with the biggest fruit and smallest stone",
+   "refs": [
+    "https://journal.pttz.org/?p=801",
+    "https://agronomy.emu.ee/wp-content/uploads/2020/05/AR2020_Vol18SI2_Szot.pdf"
+   ],
+   "breeder": {
+    "name": "Bolestraszyce Arboretum (Poland)",
+    "kind": "university",
+    "short": "Bolestraszyce"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "raciborski",
+   "name": "Raciborski",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Spreading Polish selection whose fruit ripens all at once.",
+   "description": "A Polish selection from the Bolestraszyce Arboretum that grows as a spreading shrub. Its oval fruit ripens mid-season, all at once around early September, which makes for a single harvest.",
+   "one_liner": "The Polish one that ripens all at once for a single picking",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/",
+    "https://journal.pttz.org/?p=801"
+   ],
+   "breeder": {
+    "name": "Bolestraszyce Arboretum (Poland)",
+    "kind": "university",
+    "short": "Bolestraszyce"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "hecoma",
+   "name": "Hecoma",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Prolific Viennese selection with small fruit.",
+   "description": "Selected by Helmut Pirc at Schönbrunn in Vienna. It bears small but plentiful fruit that ripens from late August to early September.",
+   "one_liner": "The prolific Viennese one with small fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-h-m/"
+   ],
+   "breeder": {
+    "name": "Helmut Pirc, Schönbrunn (Austria)",
+    "kind": "breeder",
+    "short": "Pirc"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "pancharevo",
+   "name": "Pancharevo",
+   "aliases": [
+    "Pantscharever"
+   ],
+   "color": "red",
+   "tags": [],
+   "summary": "Bulgarian selection with large, tart oval fruit.",
+   "description": "A Bulgarian selection with large, tart, oval fruit, ripening from late August to mid-September. Not to be confused with Pancharevsky, a different Bulgarian selection with cylindrical fruit.",
+   "one_liner": "The Bulgarian with large tart fruit for cooking",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "nizhnyi",
+   "name": "Nizhnyi",
+   "aliases": [
+    "Nezhny",
+    "Nihznyi"
+   ],
+   "color": "yellow",
+   "tags": [
+    "Yellow fruit"
+   ],
+   "summary": "Ukrainian cultivar with yellow fruit.",
+   "description": "A Ukrainian cultivar with yellow fruit. Little else about it is documented in the sources we found.",
+   "one_liner": "The Ukrainian yellow-fruited one we're still learning about",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "prezent",
+   "name": "Prezent",
+   "aliases": [],
+   "color": "yellow",
+   "tags": [
+    "Yellow fruit"
+   ],
+   "summary": "Sport of Yellow (Yantarnyi) with red-flecked yellow fruit.",
+   "description": "A sport of Yantarnyi (sold as Yellow) whose yellow fruit is flecked with red.",
+   "one_liner": "The red-flecked yellow sport of Yellow",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "bukowinski",
+   "name": "Bukowiński",
+   "aliases": [
+    "Bukovynskiy",
+    "Bukowinski"
+   ],
+   "color": "yellow",
+   "tags": [
+    "Yellow fruit"
+   ],
+   "summary": "Yellow-fruited cultivar with cylindrical fruit, ripening mid-August.",
+   "description": "A yellow-fruited cultivar with cylindrical fruit that ripens mid-season, in mid-August. The tree is a weak grower.",
+   "one_liner": "The mid-August yellow one with cylindrical fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "florianka",
+   "name": "Florianka",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Late Polish Bolestraszyce cultivar with oval fruit and a small stone.",
+   "description": "One of the Polish cultivars from the Bolestraszyce Arboretum. It is late-ripening, from September into October, with oval fruit and one of the smallest stone shares in the series, about 11% of the fruit.",
+   "one_liner": "The late Polish one with a small stone",
+   "refs": [
+    "https://journal.pttz.org/?p=801",
+    "https://agronomy.emu.ee/wp-content/uploads/2020/05/AR2020_Vol18SI2_Szot.pdf"
+   ],
+   "breeder": {
+    "name": "Bolestraszyce Arboretum (Poland)",
+    "kind": "university",
+    "short": "Bolestraszyce"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "kresowiak",
+   "name": "Kresowiak",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Polish Bolestraszyce cultivar with pear-shaped fruit ripening in September.",
+   "description": "One of the Polish cultivars from the Bolestraszyce Arboretum, with pear-shaped fruit that ripens in September. Its stone makes up a relatively large share of the fruit.",
+   "one_liner": "The Kresowiak selection we're still learning about",
+   "refs": [
+    "https://journal.pttz.org/?p=801",
+    "https://agronomy.emu.ee/wp-content/uploads/2020/05/AR2020_Vol18SI2_Szot.pdf"
+   ],
+   "breeder": {
+    "name": "Bolestraszyce Arboretum (Poland)",
+    "kind": "university",
+    "short": "Bolestraszyce"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "shan",
+   "name": "Shan",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Selection with very large buds and large cherry-shaped fruit.",
+   "description": "A selection with extremely large flower buds and large, cherry-shaped fruit about 2.5–3.2 cm long. It ripens mid-season, in mid-August.",
+   "one_liner": "The one with large cherry-shaped fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-s-z/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "cornello-castle",
+   "name": "Cornello Castle",
+   "aliases": [],
+   "color": "red",
+   "tags": [],
+   "summary": "Large-fruited Swiss selection ripening mid-September.",
+   "description": "A selection from Häberli in Switzerland with large fruit that ripens in mid-September.",
+   "one_liner": "The large-fruited Swiss one",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-09"
   }
  ],
  "listings": [
