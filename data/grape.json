@@ -1,20 +1,19 @@
 {
  "fruit": "grape",
- "updated": "2026-11-29",
+ "updated": "2026-12-11",
  "scope": "Named cold-hardy grape cultivars for fresh eating, juice, jelly and wine, shippable to Annandale, NJ (zone 6b/7a): American (Vitis labrusca and relatives) and cold-hardy American-European hybrids that survive zone 5-6 winters. Muscadines (zone 7b+), ungrafted European wine grapes (V. vinifera) and unnamed generic vines are left out. Own-rooted vines are the norm here; grafted vines are noted.",
  "last_run": {
-  "date": "2026-11-29",
-  "summary": "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren. Reworded five grape descriptions so the site's trait tags match the sources.",
+  "date": "2026-12-11",
+  "summary": "Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early.",
   "gaps": [
-   "Wikipedia La Crosse page could not be fetched; La Crosse breeder not recorded",
-   "Crimson Pearl ripening and disease details not found in sources opened",
-   "Hardiness for UVM-sourced cultivars given only on a relative scale, so hardy_to left blank"
+   "Sheridan skipped: sources disagree on berry color (Cornell blue, wein.plus red)",
+   "Other old Cornell releases (Ontario, Portland, Schuyler, Melody, Suffolk Red, Remaily Seedless and more) need a description source before adding",
+   "Cornell grape blog page from refs needed a search to open"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren",
-   "Reworded five grape descriptions so the site's trait tags match the sources"
+   "Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early"
   ]
  },
  "history_log": [
@@ -34,7 +33,8 @@
   "Nov 5: no changes at the 7 nurseries checked",
   "Nov 9: no changes at the 12 nurseries checked",
   "Nov 10: New listings at Double A Vineyards: Corot Noir ($12.75), Noiret ($12.75), Cayuga White ($12.75); New listings at TN Nursery: Concord ($19), Catawba ($19), Fredonia ($19), Niagara ($19); New listings at McKay Nursery: Concord ($28.99); New listings at Maya Gardens: Steuben (sold out), Concord (sold out), Niagara (sold out); Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out); Added Corot Noir, Noiret and Cayuga White from Double A Vineyards; Bower & Branch and Fruition Seeds had nothing in scope",
-  "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren; Reworded five grape descriptions so the site's trait tags match the sources"
+  "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren; Reworded five grape descriptions so the site's trait tags match the sources",
+  "Dec 11: Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early"
  ],
  "sources": {
   "directories": [],
@@ -65,7 +65,10 @@
    "Double A Vineyards: Regent (page URL not found), Alwood, VanBuren, Sheridan, Joy, Gratitude, Everest Seedless, Norton, Chambourcin grapes listed, not on file; Corot Noir, Noiret and Cayuga White added Nov 10",
    "Maya Gardens: Canadice, Vanessa, Lakemont, Suffolk Red, Einset grapes named on its Steuben page, product pages not read",
    "McKay Nursery: only the Concord page read (site search blocked); check for other grape pages",
-   "Double A Vineyards / Grafted Grapevine Nursery: named as licensees for Arandell, Aromella and Valvin Muscat (Cornell), not on file"
+   "Double A Vineyards / Grafted Grapevine Nursery: named as licensees for Arandell, Aromella and Valvin Muscat (Cornell), not on file",
+   "Stark Bro's: 'Buffalo' grape page in search results, not on file",
+   "Raintree: 'Buffalo' grape page in search results, not on file",
+   "Double A Vineyards: licensed 'Everest Seedless' (Cornell, 2018), check for listing"
   ]
  },
  "nurseries": [
@@ -2064,6 +2067,454 @@
    ],
    "fruit": "grape",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "everest-seedless",
+   "name": "Everest Seedless",
+   "aliases": [],
+   "summary": "Large blue seedless Concord-type table grape from Cornell.",
+   "description": "A blue Concord-type table grape released by Cornell in 2018, described as the first truly seedless Concord type, with berries up to about twice the size of Concord. Cold-hardy to about -10 to -15°F and moderately disease-resistant to downy and powdery mildew. Bred for fresh eating rather than juice or wine.",
+   "one_liner": "The big seedless Concord-type for fresh eating",
+   "refs": [
+    "https://www.news.cornell.edu/stories/2018/09/big-blue-everest-seedless-cornells-newest-grape",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Bruce Reisch, Cornell University (2018)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "table",
+   "seedless": true,
+   "hardy_to": null,
+   "tags": [
+    "Seedless",
+    "Table grape",
+    "Concord type",
+    "Disease resistant"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "aravelle",
+   "name": "Aravelle",
+   "aliases": [],
+   "summary": "White Cornell wine grape from Cayuga White x Riesling.",
+   "description": "A white wine grape released by Cornell in 2023 from a 1981 cross of Cayuga White and Riesling, aimed at Riesling-like wine quality. It is more disease-resistant than Riesling, with moderate resistance to powdery and downy mildew and Botrytis bunch rot, and slightly more cold-hardy than Riesling.",
+   "one_liner": "The Riesling-style white with better disease resistance",
+   "refs": [
+    "https://news.cornell.edu/stories/2023/03/new-cornell-variety-raises-grape-expectations-nys-wine?lv=true",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Bruce Reisch, Cornell University (2023)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Disease resistant",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "geneva-red",
+   "name": "Geneva Red",
+   "aliases": [],
+   "summary": "Very winter-hardy Cornell red wine grape from Buffalo x Baco noir.",
+   "description": "A Cornell red wine grape released in 2003 from Buffalo x Baco noir. The vine is high-yielding, very winter-hardy (about -15 to -20°F, zone 5) and virus-tolerant, and makes a standard-quality red table wine that is less acidic than Baco noir and useful in blends.",
+   "one_liner": "The very hardy, high-yielding red for blending",
+   "refs": [
+    "https://ctl.cornell.edu/wp-content/uploads/plants/Cornell_grape_varieties_comparison_chart.pdf",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Cornell University (2003)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": "5",
+   "tags": [
+    "Wine grape",
+    "Red wine",
+    "Blending grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "horizon",
+   "name": "Horizon",
+   "aliases": [],
+   "summary": "Cornell white wine grape from Seyval x Schuyler, used for blending.",
+   "description": "A white wine grape released by Cornell in 1982 from Seyval x Schuyler. It ripens mid-season and is low in acid with a neutral character, so it is mainly used for blending.",
+   "one_liner": "The mild, low-acid white for blending",
+   "refs": [
+    "https://blogs.cornell.edu/grapes/?p=498",
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": {
+    "name": "Cornell University (1982)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Blending grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "buffalo",
+   "name": "Buffalo",
+   "aliases": [],
+   "summary": "Mid-season blue Cornell slipskin grape, sweet and juicy.",
+   "description": "A blue Cornell grape released in 1938 from Herbert x Watkins. It ripens mid-season, with juicy, sweet slipskin berries like Concord, on a very vigorous and productive vine.",
+   "one_liner": "The sweet blue slipskin that ripens ahead of Concord's season",
+   "refs": [
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Grape-Varieties-for-Connecticut",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Cornell University (1938)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Table grape",
+    "Slipskin",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "golden-muscat",
+   "name": "Golden Muscat",
+   "aliases": [],
+   "summary": "Late amber grape with muscat and labrusca flavor in very large clusters.",
+   "description": "A Cornell grape released in 1927 from Muscat Hamburg x Diamond. Its amber, oval berries come in very large clusters, ripen late and blend muscat with labrusca flavor; it can be acidic if not fully ripe. The vine is moderately hardy and productive, but the clusters are susceptible to bunch rot. Used for the table and for wine.",
+   "one_liner": "The late golden table grape with muscat flavor",
+   "refs": [
+    "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Cornell University (1927)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Table & wine",
+    "Muscat flavor",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "seneca",
+   "name": "Seneca",
+   "aliases": [],
+   "summary": "Very early white Cornell table grape, firm, crisp and sweet.",
+   "description": "A white Cornell table grape released in 1930 from Lignan blanc x Ontario. It ripens very early, with firm, crisp, sweet European-type fruit, on a vigorous, productive and moderately hardy vine.",
+   "one_liner": "The very early crisp white for fresh eating",
+   "refs": [
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Grape-Varieties-for-Connecticut",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Cornell University (1930)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "table",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Table grape",
+    "Very early",
+    "Crisp",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "worden",
+   "name": "Worden",
+   "aliases": [],
+   "summary": "Early Concord-like blue grape for short seasons.",
+   "description": "A 19th-century American grape of the Concord type with large, round, dark purplish-black berries that ripen early. The vine is vigorous, very hardy, healthy, productive and self-fertile, and suits short seasons; the flavor is sweet and mild, but the skin cracks badly.",
+   "one_liner": "The early Concord-like grape for short seasons",
+   "refs": [
+    "https://gutenberg.org/files/29659/29659-h/29659-h.htm",
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Grape-Varieties-for-Connecticut"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Early",
+    "Concord type",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "norton",
+   "name": "Norton",
+   "aliases": [
+    "Cynthiana"
+   ],
+   "summary": "Late, disease-resistant American red wine grape.",
+   "description": "An old American (V. aestivalis) red wine grape that originated in Virginia in the early 1800s, with small black berries in small clusters. It ripens late, is vigorous and disease-resistant (very resistant to phylloxera), self-fertile, and rated hardy to about -20°F; it is sensitive to sulfur. Mainly for red wine, also used for juice.",
+   "one_liner": "The late, disease-resistant native red wine grape",
+   "refs": [
+    "https://www.extension.purdue.edu/extmedia/HO/HO-221-W.pdf",
+    "https://gutenberg.org/files/29659/29659-h/29659-h.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "Red wine",
+    "Disease resistant",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "trollhaugen",
+   "name": "Trollhaugen",
+   "aliases": [
+    "ES 3-22-18"
+   ],
+   "summary": "Black Swenson grape with sweet, mild, Concord-like flavor.",
+   "description": "A black grape developed by Elmer Swenson in Wisconsin (tested as ES 3-22-18). Its small to medium slipskin berries are sweet and mild with a Concord-like flavor, and the vine is very cold-hardy, rated for zone 4b.",
+   "one_liner": "The very hardy black slipskin with Concord-like flavor",
+   "refs": [
+    "https://extension.umn.edu/fruit/table-grape-varieties-minnesota"
+   ],
+   "breeder": {
+    "name": "Elmer Swenson",
+    "kind": "breeder",
+    "short": "Swenson"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "table",
+   "seedless": false,
+   "hardy_to": "4",
+   "tags": [
+    "Table grape",
+    "Slipskin",
+    "Very cold hardy",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "esprit",
+   "name": "Esprit",
+   "aliases": [
+    "ES 422"
+   ],
+   "summary": "Elmer Swenson white wine grape with no labrusca flavor.",
+   "description": "A white wine grape bred by Elmer Swenson from Edelweiss x S.V. 12-375 (ES 422), with medium to large clusters of yellow-green seeded berries ripening mid to late mid-season. It shows excellent downy mildew resistance, some black rot resistance, and survived -28°F with little vine injury; the wine is mild and fruity with no foxy flavor.",
+   "one_liner": "The hardy Swenson white with no foxy flavor",
+   "refs": [
+    "https://patents.google.com/patent/USPP5716",
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": {
+    "name": "Elmer Swenson",
+    "kind": "breeder",
+    "short": "Swenson"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Disease resistant",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "petite-amie",
+   "name": "Petite Amie",
+   "aliases": [],
+   "summary": "Cold-hardy white wine grape with muscat and floral aromas.",
+   "description": "A white wine grape bred by David MacGregor in Minnesota, with a fine muscat flavor and floral, rose-petal aromas. Its seeded yellow-green berries ripen early mid-season, resist splitting after rain, and the vine is moderately disease-resistant and cold-hardy to around -26°F.",
+   "one_liner": "The hardy white with muscat and rose-petal aromas",
+   "refs": [
+    "https://midwestwinepress.com/2011/12/07/petite-amie-wine-romances-midwest-winemakers/",
+    "https://www.uvm.edu/~orchard/fruit/grapes/gr_horticulture/ColdHardyCultivars-07rev.pdf"
+   ],
+   "breeder": {
+    "name": "David MacGregor",
+    "kind": "breeder",
+    "short": "MacGregor"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Wine grape",
+    "White wine",
+    "Muscat flavor",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "isabella",
+   "name": "Isabella",
+   "aliases": [],
+   "summary": "Old late-ripening black American grape that keeps and ships well.",
+   "description": "An old American grape with medium to large, oval black berries that ripen late and keep and ship well. The vine is vigorous, hardy, productive and self-fertile; the flavor is good though the skin is thick and somewhat musky.",
+   "one_liner": "The very late heirloom that stretches your season",
+   "refs": [
+    "https://gutenberg.org/files/29659/29659-h/29659-h.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "aliases": [],
+   "summary": "Early green-to-yellow American white grape that keeps well.",
+   "description": "An old American white grape (a labrusca-vinifera hybrid) with large green-to-yellowish berries that ripen early and keep well, of very good quality. The vine is vigorous, hardy, productive and self-fertile, growing much like Concord.",
+   "one_liner": "The early white heirloom that keeps well",
+   "refs": [
+    "https://gutenberg.org/files/29659/29659-h/29659-h.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Early",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "moore-early",
+   "name": "Moore Early",
+   "aliases": [
+    "Moore's Early"
+   ],
+   "summary": "Early large blue-black Concord-like grape.",
+   "description": "An old American grape with large, round, purplish-black berries that ripen early, long the standard grape of its season, with fair to good Concord-like flavor. The vine is vigorous, hardy and self-fertile but not very productive, and the fruit does not keep well.",
+   "one_liner": "The early Concord-like heirloom",
+   "refs": [
+    "https://gutenberg.org/files/29659/29659-h/29659-h.htm"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Early",
+    "Concord type",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-11"
   }
  ],
  "listings": [
