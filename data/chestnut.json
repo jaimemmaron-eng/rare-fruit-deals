@@ -1,19 +1,18 @@
 {
  "fruit": "chestnut",
- "updated": "2026-11-30",
+ "updated": "2026-12-12",
  "scope": "Named chestnut cultivars for zone 6b/7a sold as grafted, layered, tissue-culture or self-rooted trees, which come true to name: Chinese, Japanese, European, European × Japanese and complex hybrids, plus the Dunstan line, which is sold only as seedlings and tagged so. Seedlings grown from a named cultivar, unnamed seedlings, horse chestnut (Aesculus) and water chestnut are left out. Prices are for one grafted tree, the 2–4 ft size where a seller offers it. Every chestnut needs a second, pollen-producing tree nearby; pollen-sterile types are tagged.",
  "last_run": {
-  "date": "2026-11-30",
-  "summary": "Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane.",
+  "date": "2026-12-12",
+  "summary": "Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl.",
   "gaps": [
-   "Auburn Homestead vs AU Homestead: taken as the same Auburn University selection; no source states the long name outright.",
-   "CAES cultivar list N–Z pages not read verbatim; Nanking, Meiling, Kuling, Orrin, Carolina, Jersey Gem, Little Giant, Lockwood, Labor Day and AU Cropper left for a later night (names only so far).",
-   "Bellefer, Maridonne and Heritage rest on one source each."
+   "Auburn's AURORA repository (AU Cropper/Leader bulletin) behind a bot check; AU Super, AU Premier and other patented AU cultivars not added (no description opened)",
+   "Regis Montis, Serr, Yixian Good Flavor, Yixian Orange, Sweet Surprise and De Coppi Marrone documented in the TACF list; left for a later run"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane"
+   "Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl"
   ]
  },
  "history_log": [
@@ -25,7 +24,8 @@
   "Nov 5: no changes at the 2 nurseries checked",
   "Nov 9: no changes at the 5 nurseries checked",
   "Nov 11: New listings at Spencer Creek Nursery: Colossal (sold out), Bouche de Bétizac (sold out), Gillet (sold out), Layeroka (sold out), Marron Comballe (sold out), Marrone di Val di Susa (sold out), Marrone di Chiusa Pesio (sold out), Marsol (sold out); Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts; Eight are tracked, all out of stock until new orders open; EBB Farms had only seedlings; Nolin River and England's Orchard still block automated reading; New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock)",
-  "Nov 30: Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane"
+  "Nov 30: Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane",
+  "Dec 12: Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl"
  ],
  "sources": {
   "directories": [
@@ -1110,6 +1110,359 @@
    ],
    "fruit": "chestnut",
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "nanking",
+   "name": "Nanking",
+   "aliases": [],
+   "summary": "USDA-released Chinese chestnut with heavy annual crops of large nuts.",
+   "description": "A Chinese chestnut from Hangzhou, China (PI 108552), released by the USDA as an early-bearing variety. The Arnold Arboretum calls it the most widely distributed Chinese cultivar, bearing heavy annual crops of large nuts that are not highly regarded for flavor or storage; it ripens in mid-October in Boston.",
+   "one_liner": "The heavy-cropping USDA classic with large nuts",
+   "refs": [
+    "https://arboretum.harvard.edu/stories/castanea-mollissima-a-chinese-chestnut-for-the-northeast",
+    "https://npn.rngr.net/publications/chestnut/1978/chestnut-breeding-in-the-united-states-department-of-agriculture/at_download/file",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "USDA",
+    "kind": "university",
+    "short": "USDA"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "orrin",
+   "name": "Orrin",
+   "aliases": [],
+   "summary": "Hardy USDA Chinese chestnut with large, dark nuts that store well.",
+   "description": "A Chinese chestnut from a tree at O.S. Good's in Pennsylvania, selected by J.W. McKay and released by the USDA. It is reported very cold-hardy (to -34°F) and bears large, dark nuts that ripen a few days before Nanking and store better than most.",
+   "one_liner": "The very cold-hardy one with large, dark nuts that keep",
+   "refs": [
+    "https://arboretum.harvard.edu/stories/castanea-mollissima-a-chinese-chestnut-for-the-northeast",
+    "https://npn.rngr.net/publications/chestnut/1978/chestnut-breeding-in-the-united-states-department-of-agriculture/at_download/file",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "USDA",
+    "kind": "university",
+    "short": "USDA"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "meiling",
+   "name": "Meiling",
+   "aliases": [],
+   "summary": "Early-bearing Chinese chestnut released by the USDA.",
+   "description": "A Chinese chestnut of Chinese origin, released by the USDA as one of its early-bearing horticultural varieties alongside Crane, Nanking and Orrin. Little else about its nuts is documented in the sources we read.",
+   "one_liner": "The early-bearing USDA Chinese chestnut we're still learning about",
+   "refs": [
+    "https://npn.rngr.net/publications/chestnut/1978/chestnut-breeding-in-the-united-states-department-of-agriculture/at_download/file",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "USDA",
+    "kind": "university",
+    "short": "USDA"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "henry-viii",
+   "name": "Henry VIII",
+   "aliases": [],
+   "summary": "New Jersey Chinese chestnut from Crane x Orrin with top-quality nuts.",
+   "description": "A Chinese chestnut from New Jersey, grown from a cross of Crane and Orrin. The Arnold Arboretum describes its nuts as top quality; size and ripening time are not given in the sources we read.",
+   "one_liner": "The New Jersey Crane x Orrin seedling with top-quality nuts",
+   "refs": [
+    "https://arboretum.harvard.edu/stories/castanea-mollissima-a-chinese-chestnut-for-the-northeast",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "au-cropper",
+   "name": "AU Cropper",
+   "aliases": [],
+   "summary": "Chinese chestnut selected and released by Auburn's experiment station.",
+   "description": "A Chinese chestnut selected and released by the Auburn University experiment station in Alabama, one of three it introduced with AU Homestead and AU Leader. Its nut traits are not described in the sources we read.",
+   "one_liner": "The Auburn Chinese selection we're still learning about",
+   "refs": [
+    "https://arboretum.harvard.edu/stories/castanea-mollissima-a-chinese-chestnut-for-the-northeast",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "Auburn University (Alabama Agricultural Experiment Station)",
+    "kind": "university",
+    "short": "Auburn"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "au-leader",
+   "name": "AU Leader",
+   "aliases": [],
+   "summary": "Chinese chestnut selected and released by Auburn's experiment station.",
+   "description": "A Chinese chestnut selected and released by the Auburn University experiment station in Alabama, alongside AU Cropper and AU Homestead. Its nut traits are not described in the sources we read.",
+   "one_liner": "The AU Leader selection we're still learning about",
+   "refs": [
+    "https://arboretum.harvard.edu/stories/castanea-mollissima-a-chinese-chestnut-for-the-northeast",
+    "https://growingfruit.org/t/auburn-university-chestnuts/39730"
+   ],
+   "breeder": {
+    "name": "Auburn University (Alabama Agricultural Experiment Station)",
+    "kind": "university",
+    "short": "Auburn"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "lockwood",
+   "name": "Lockwood",
+   "aliases": [],
+   "summary": "Broad-spreading Connecticut hybrid chestnut with really large nuts.",
+   "description": "A complex hybrid with Japanese chestnut in its background, named by R.A. Jaynes and released by the Connecticut Agricultural Experiment Station. The original tree is broadly spreading and bears really large nuts, which filled unusually well when pollinated by Sleeping Giant or Eaton.",
+   "one_liner": "The broad-spreading Connecticut hybrid with really large nuts",
+   "refs": [
+    "https://portal.ct.gov/CAES/Plant-Science-Day/1999/New-Chestnuts-for-Connecticut",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "Connecticut Agricultural Experiment Station",
+    "kind": "university",
+    "short": "CAES"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "little-giant",
+   "name": "Little Giant",
+   "aliases": [],
+   "summary": "Very small Connecticut hybrid chestnut tree with decent-sized nuts.",
+   "description": "A complex hybrid of Chinese and Seguin chestnut, named by Sandra Anagnostakis and released by the Connecticut Agricultural Experiment Station. It makes an extremely small tree with decent-sized nuts, which filled unusually well when pollinated by Sleeping Giant or Eaton.",
+   "one_liner": "The extremely small tree for a tight spot",
+   "refs": [
+    "https://portal.ct.gov/CAES/Plant-Science-Day/1999/New-Chestnuts-for-Connecticut",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "Connecticut Agricultural Experiment Station",
+    "kind": "university",
+    "short": "CAES"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "chandler",
+   "name": "Chandler",
+   "aliases": [],
+   "summary": "Chinese chestnut with large nuts that drop midseason.",
+   "description": "A Chinese chestnut from the United States. The American Chestnut Foundation lists it with large nuts that drop midseason in South Carolina.",
+   "one_liner": "The large-nut Chinese chestnut that drops midseason",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "emalyns-purple",
+   "name": "Emalyn's Purple",
+   "aliases": [
+    "Emalyns Purple"
+   ],
+   "summary": "Chinese chestnut with large nuts that drop early.",
+   "description": "A Chinese chestnut named by J.M. Nave in California. The American Chestnut Foundation lists it with large nuts that drop early in California.",
+   "one_liner": "The early-dropping Chinese chestnut with large nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese",
+    "Early"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ness",
+   "name": "Ness",
+   "aliases": [],
+   "summary": "Chinese chestnut with large nuts that drop midseason.",
+   "description": "A Chinese chestnut named by J.M. Nave in California. The American Chestnut Foundation lists it with large nuts that drop midseason in California.",
+   "one_liner": "The midseason Chinese chestnut with large nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "payne",
+   "name": "Payne",
+   "aliases": [
+    "Byron 3-3"
+   ],
+   "summary": "Very productive Chinese chestnut with medium-large nuts.",
+   "description": "A Chinese chestnut from Georgia, also known as Byron 3-3, named by J.M. Nave. The American Chestnut Foundation describes it as very productive, with medium-large nuts.",
+   "one_liner": "The very productive one with medium-large nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "yixian-large",
+   "name": "Yixian Large",
+   "aliases": [],
+   "summary": "Chinese chestnut with very large nuts that drop early.",
+   "description": "A Chinese chestnut named by J.M. Nave in California. The American Chestnut Foundation lists it with very large nuts that drop early.",
+   "one_liner": "The early one with very large nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "chinese",
+   "tags": [
+    "Chinese",
+    "Early"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "mipung",
+   "name": "Mipung",
+   "aliases": [],
+   "summary": "Korean Japanese-type chestnut with medium-large nuts that peel well.",
+   "description": "A Korean selection of Japanese chestnut (Castanea crenata). The American Chestnut Foundation lists it with medium-large nuts that peel well.",
+   "one_liner": "The Korean crenata with easy-peeling nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "black-pearl",
+   "name": "Black Pearl",
+   "aliases": [
+    "Fife",
+    "Boitano"
+   ],
+   "summary": "Washington European chestnut with large black nuts.",
+   "description": "A European chestnut (Castanea sativa) from Washington state, also known as Fife or Boitano. The American Chestnut Foundation lists it with large black nuts.",
+   "one_liner": "The Washington European chestnut with large black nuts",
+   "refs": [
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-12"
   }
  ],
  "listings": [
