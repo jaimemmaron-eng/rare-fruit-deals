@@ -1,20 +1,19 @@
 {
  "fruit": "pawpaw",
- "updated": "2026-12-02",
+ "updated": "2026-12-14",
  "scope": "Named, grafted pawpaw (Asimina triloba) cultivars only; generic seedlings and unnamed “select” grades are left out.",
  "last_run": {
-  "date": "2026-12-02",
-  "summary": "Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel. Wansevwan added as Shenandoah's cultivar name.",
+  "date": "2026-12-14",
+  "summary": "Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr. Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo.",
   "gaps": [
-   "Several additions (Kirsten, Collins, Zimmerman, Glaser, Rigel) have little documented about fruit or ripening.",
-   "Other Red Fern Farm hybrids (Betria, Gatria) and Peterson patent names Aidfievate and Levfiv not added: no source tying them to more than parentage or a trade name.",
-   "Many 'lost' cultivars on the UPenn list (e.g. Betty Wirt, Rees, Martin) left for a later run."
+   "Recent names (Bertria, Big Ben, Gran Blanc, Cawood, Lehman Mammoth, Canary 166-66) found only on one seed-seller list (pawpawseeds.com); not added pending a second source.",
+   "Belle, Jonathan, Lady D, Marla and Sibley appear on KSU's 2009 nursery table with no description; not added."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel",
-   "Wansevwan added as Shenandoah's cultivar name"
+   "Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr",
+   "Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo"
   ]
  },
  "history_log": [
@@ -58,7 +57,8 @@
   "Nov 12: New listings at Raintree Nursery: Mango ($37.99), NC-1 ($37.99), Potomac ($35.99), Rebecca's Gold ($37.99), Allegheny ($37.99); New listings at Perry Paw Paws: Mango (sold out), Florence White (sold out), Jerry's Big Girl (sold out), Lehman's Chiffon (sold out), Maria's Joy (166-13) (sold out), KSU Atwood (sold out), KSU Benson (sold out), Marshmallow (sold out) and 2 more; New listings at Restoring Eden: Valley East (VE-21) ($39.99), Jerry's Big Girl (sold out), Benny's Favorite (sold out); New listings at One Green World: Benny's Favorite ($32.95), Valley East (VE-21) ($39.95), Jerry's Big Girl (sold out); New listings at Trees of Joy: Maria's Joy (166-13) (sold out), Allegheny (sold out), KSU Benson (sold out), KSU Chappell (sold out), Taytwo (sold out); New listings at Sublime Gardens: Shenandoah (sold out); Checked 6 new sellers: Sublime Gardens (WA, pickup only) has a Shenandoah, while Feralwood, Edgewood, Possibility Place, Nativ and Garden for Wildlife had nothing in scope; Added missing named listings at Raintree, Perry Paw Paws, Restoring Eden, One Green World and Trees of Joy, and cleared the parked leads; VE-21, Benny's Favorite, Jerry's Big Girl)",
   "Nov 14: New listings at Green Mammoth Nursery: Allegheny (sold out), Potomac (sold out), Wabash (sold out), Tallahatchie (sold out), Rappahannock (sold out), KSU Chappell (sold out), KSU Dunnigan (sold out), KSU Pomper's Choice (sold out) and 18 more; New listings at Perry Paw Paws: Sweet Alice (sold out); New listings at West Farm Nursery: Lehman's Delight (275-48) (closed for the season); No new sellers with named pawpaws; Valley View Woodlands, Lily Patch Farm, Napa Orchard and Pawpawschule had nothing usable in scope; Cleared the parked leads: Green Mammoth's full 2027 grafted list, West Farm's Lehman's Delight and Perry Paw Paws' Sweet Alice are now on file; The Bob Wells, Edible Landscaping, Elmore Roots and Mehrabyan items are generic seedlings",
   "Nov 19: no changes at the 1 nurseries checked",
-  "Dec 2: Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel; Wansevwan added as Shenandoah's cultivar name"
+  "Dec 2: Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel; Wansevwan added as Shenandoah's cultivar name",
+  "Dec 14: Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr; Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo"
  ],
  "sources": {
   "directories": [
@@ -2468,6 +2468,315 @@
    "notes": [],
    "fruit": "pawpaw",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "silver-creek",
+   "name": "Silver Creek",
+   "aliases": [],
+   "summary": "Old wild-selected pawpaw with medium-sized fruit, now on lists of lost cultivars.",
+   "description": "A pawpaw selected from the wild by K. Schubert, recorded from Millstadt, Illinois (some lists say Silver Creek, New York). It bears medium-sized fruit; Purdue Extension once listed it among cultivars obtainable through amateur fruit groups, but it now appears on lists of lost pawpaw cultivars.",
+   "one_liner": "The medium-fruited heirloom once passed around by amateur growers",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-220-w.html"
+   ],
+   "breeder": {
+    "name": "K. Schubert",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "martin",
+   "name": "Martin",
+   "aliases": [],
+   "summary": "Old Ohio wild selection with yellow, high-quality flesh, noted as cold-hardy.",
+   "description": "A wild pawpaw from Springfield, Ohio, selected by S.C. Martin around 1900. Sources disagree on fruit size (one calls it large, another small), but agree on yellow flesh of high quality; it was noted as cold-hardy and withstanding cold well. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The cold-hardy Ohio heirloom prized for its flesh",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "S.C. Martin",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "fairchild",
+   "name": "Fairchild",
+   "aliases": [],
+   "summary": "Early-ripening old selection grown from Ketter seed by David Fairchild.",
+   "description": "An old pawpaw selected by David Fairchild from seed of the Ohio cultivar Ketter, dating from around 1925. It was recorded as early-ripening; little else about the fruit was documented. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The early-ripening Ketter seedling from the 1920s",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "David Fairchild",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "betty-wirt",
+   "name": "Betty Wirt",
+   "aliases": [],
+   "summary": "West Virginia wild selection with fruit up to a pound, about 6 oz on average.",
+   "description": "A wild pawpaw from Wirt County, West Virginia, named around 1960. Its fruit was recorded at up to 1 lb, averaging about 6 oz. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The West Virginia heirloom with fruit up to a pound",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "buckman",
+   "name": "Buckman",
+   "aliases": [],
+   "summary": "Late-ripening old selection with white flesh and mild flavor.",
+   "description": "An old pawpaw selected by B. Buckman, dating from around 1930. It has white flesh with a mild flavor and is very late-ripening (late to very late). It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The very late white-fleshed heirloom",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "B. Buckman",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "dr-potter",
+   "name": "Dr. Potter",
+   "aliases": [
+    "Potter"
+   ],
+   "summary": "Late-ripening Indiana wild selection with small, mild fruit that ships fairly well.",
+   "description": "A wild pawpaw from Julietta, Indiana, selected by B.S. Potter around 1900. Fruit is small with rich yellow flesh and a mild flavor, late-ripening, and recorded as shipping fairly well. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The late, small-fruited Indiana heirloom that shipped fairly well",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "B.S. Potter",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "rees",
+   "name": "Rees",
+   "aliases": [],
+   "summary": "Kansas wild selection with pale yellow flesh, good flavor and very small seeds.",
+   "description": "A wild pawpaw from Pleasanton, Kansas, selected by W. Rees around 1900. The fruit is not large but has pale yellow flesh, good flavor and very small seeds. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The Kansas heirloom with very small seeds",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "W. Rees",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "hopes-august",
+   "name": "Hope's August",
+   "aliases": [],
+   "summary": "Early-ripening Ohio wild selection from Paint, Ohio.",
+   "description": "A wild pawpaw from Paint, Ohio, selected by A. Hope around 1900, and recorded as early-ripening. A companion selection, Hope's September, came from the same source. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The early-ripening Ohio heirloom from the Hope selections",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "A. Hope",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "hopes-september",
+   "name": "Hope's September",
+   "aliases": [],
+   "summary": "Ohio wild selection from Paint, Ohio, companion to Hope's August.",
+   "description": "A wild pawpaw from Paint, Ohio, selected by A. Hope around 1900 alongside Hope's August. No fruit details were recorded beyond its origin. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The Hope's September selection we're still learning about",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "A. Hope",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "kurle",
+   "name": "Kurle",
+   "aliases": [],
+   "summary": "Michigan seedling of Davis with small-to-medium yellow fruit.",
+   "description": "A Michigan pawpaw raised by R. Kurle from a seedling of Davis, named in 1982. The fruit is small to medium, with yellow skin and yellow flesh. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The small-fruited Michigan seedling of Davis",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php"
+   ],
+   "breeder": {
+    "name": "R. Kurle",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "gable",
+   "name": "Gable",
+   "aliases": [],
+   "summary": "Late-ripening Pennsylvania wild selection from around 1940.",
+   "description": "A wild pawpaw from Pennsylvania selected by J. Gable, dating from around 1940. It was recorded as late to very late ripening; fruit details were not documented. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The very late Pennsylvania heirloom",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "J. Gable",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "osborne",
+   "name": "Osborne",
+   "aliases": [
+    "Osbourne"
+   ],
+   "summary": "Late-ripening old wild selection from around 1930.",
+   "description": "An old wild-selected pawpaw dating from around 1930, also spelled Osbourne. It was recorded as late to very late ripening; fruit details were not documented. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The very late heirloom that stretched the season",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "van-der-bogart",
+   "name": "Van Der Bogart",
+   "aliases": [],
+   "summary": "New York selection from Zimmerman seed, very similar to PA-Golden.",
+   "description": "A pawpaw selected by Francis Van Der Bogart around 1970 from seed of the Zimmerman collection. It is described as very similar to PA-Golden and ripens in mid-September at Ithaca, New York. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The PA-Golden look-alike from the Zimmerman collection",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm"
+   ],
+   "breeder": {
+    "name": "Francis Van Der Bogart",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "mason-wlw",
+   "name": "Mason-WLW",
+   "aliases": [
+    "Mason/WLW",
+    "Mason - WLW"
+   ],
+   "summary": "Ohio wild selection from Mason, Ohio, made by Ernest J. Downing in 1938.",
+   "description": "A wild pawpaw from Mason, Ohio, selected in 1938 by Ernest J. Downing, who also selected Middletown. No fruit details were recorded. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The Mason-WLW selection we're still learning about",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php"
+   ],
+   "breeder": {
+    "name": "Ernest J. Downing",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "jumbo",
+   "name": "Jumbo",
+   "aliases": [],
+   "summary": "Late-ripening old selection from around 1940.",
+   "description": "An old pawpaw dating from around 1940, recorded as late to very late ripening. No fruit size or flavor details were documented. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The Jumbo selection we're still learning about",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-14"
   }
  ],
  "listings": [
