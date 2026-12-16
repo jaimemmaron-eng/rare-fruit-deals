@@ -1,21 +1,18 @@
 {
  "fruit": "raspberry",
- "updated": "2026-12-04",
+ "updated": "2026-12-16",
  "scope": "Specialty raspberries only: black, purple, gold/yellow, thornless or otherwise unusual. Ordinary red types (Heritage, Caroline, Joan J, Polana, Encore, Nova, Latham, Killarney and similar) are deliberately left out.",
  "last_run": {
-  "date": "2026-12-04",
-  "summary": "Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth. Purple Columbian. Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow. And the thornless dwarf Raspberry Shortcake.",
+  "date": "2026-12-16",
+  "summary": "Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas. Glen Coe is now recorded as another name for Glencoe.",
   "gaps": [
-   "Ripening for Golden Queen and Columbian not documented in sources opened; Golden Queen, Valentina, Golden Everest, Sugana Yellow and All Gold rest on one source each",
-   "MSU raspberry factsheet unreadable (bot protection); one GRIN page timed out (permission)"
+   "Catalog: Promyk, Jantar, Heban/Hiban, Godiva, Wawi, Gregg, Rex and Fertodi Aranyfurt are documented names not yet added; several need better descriptions."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth",
-   "Purple Columbian",
-   "Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow",
-   "And the thornless dwarf Raspberry Shortcake"
+   "Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas",
+   "Glen Coe is now recorded as another name for Glencoe"
   ]
  },
  "history_log": [
@@ -52,7 +49,8 @@
   "Nov 9: Back in stock at Nourse Farms: Bristol $6.52, Jewel $6.52, Niwot $7.73, Double Gold $4.70, Anne $3.47; Price changes at Hartmann's Plant Company: Pequot Lakes priced at $25.50; Arbor Day Foundation Tree Nursery: Jewel now sold out",
   "Nov 16: Checked five new sellers (Seeds 'n Such, Prairie Gardens, Cornell Farm, Loen Nursery, Pandy's Garden Center) and the NARBA nursery list; None had in-scope named raspberries that ship to NJ at a trackable per-plant price, so no new nurseries or varieties were added; Searched for new specialty-raspberry sellers",
   "Nov 22: Catalog: added gold Kiwigold, Graton Gold and Goldie; Black Allegany, Huron, Dundee and New Logan; Purple Sodus, Clyde, Amethyst and Estate; And the thornless red Glen Ample",
-  "Dec 4: Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth; Purple Columbian; Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow; And the thornless dwarf Raspberry Shortcake"
+  "Dec 4: Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth; Purple Columbian; Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow; And the thornless dwarf Raspberry Shortcake",
+  "Dec 16: Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas; Glen Coe is now recorded as another name for Glencoe"
  ],
  "sources": {
   "directories": [
@@ -1116,7 +1114,8 @@
    "color": "purple",
    "aliases": [
     "Glencoe Purple",
-    "Glencoe Purple Thornless"
+    "Glencoe Purple Thornless",
+    "Glen Coe"
    ],
    "summary": "Thornless purple raspberry (red × black); cold-hardy, large firm berries.",
    "description": "A purple raspberry (red × black hybrid) notable for being thornless. Cold-hardy with large, firm berries good fresh or for jam.",
@@ -1782,6 +1781,305 @@
    "notes": [],
    "fruit": "raspberry",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "haut",
+   "name": "Haut",
+   "aliases": [],
+   "color": "black",
+   "summary": "Productive University of Maryland black raspberry with a long mid-season harvest.",
+   "description": "A black raspberry released by the University of Maryland in 1987, from Manteo crossed with Bristol parentage. The dark black berries are medium-sized and attractive but can be soft. It is vigorous and ripens mid-season; in a four-year trial it was among the highest-yielding cultivars and had one of the longest picking seasons, about three weeks.",
+   "one_liner": "The productive black with a three-week picking season",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/2874/2878/6107"
+   ],
+   "breeder": {
+    "name": "University of Maryland",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "morrison",
+   "name": "Morrison",
+   "aliases": [],
+   "color": "black",
+   "summary": "Large black raspberry that ripens after Cumberland.",
+   "description": "An older black raspberry grown in Ohio to stretch the picking season, ripening three to four days after Cumberland. It was the largest black raspberry in a 1952 Ohio freezing trial, with firm, attractive fruit. Plants are vigorous but less productive than Bristol or Logan.",
+   "one_liner": "The big late black that extends the picking season",
+   "refs": [
+    "https://journal.americanpomological.org/index.php/jofaps/article/download/2625/2629/5609",
+    "https://core.ac.uk/download/286359783.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "somo",
+   "name": "Somo",
+   "aliases": [],
+   "color": "black",
+   "summary": "Vigorous early black raspberry from southern Missouri.",
+   "description": "A black raspberry selection introduced in 1956 and named for its origin in South Missouri. The black berries are average in size, very good fresh or frozen, and early-ripening. USDA records praise its vigor, hardiness, heavy crops and disease resistance, noting only small amounts of anthracnose.",
+   "one_liner": "The vigorous early black from southern Missouri",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1015523"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "explorer",
+   "name": "Explorer",
+   "aliases": [],
+   "color": "black",
+   "summary": "Fall-bearing black raspberry that needs a pollination partner.",
+   "description": "A patented black raspberry bred by Peter Tallman in Colorado from two wild-collected parents. It fruits on new canes from late summer into autumn, then again on the same canes the next summer, with berries averaging about 1.4 grams. A fall-bearing plant, it needs a pollinator of another variety, so the breeder dropped it commercially and gave it to the USDA collection; canes are rated hardy to zone 5b.",
+   "one_liner": "The fall-bearing black that needs a pollination partner",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1824063",
+    "https://patents.google.com/patent/USPP17727"
+   ],
+   "breeder": {
+    "name": "Peter H. Tallman",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "litacz",
+   "name": "Litacz",
+   "aliases": [],
+   "color": "black",
+   "summary": "Polish black raspberry that ripens very early.",
+   "description": "A Polish black raspberry with round, firm, black berries under a gray bloom; sources call the size small to medium. It is very early-ripening, starting at the end of June in Poland, and is recommended for preserves as well as fresh eating. The trailing canes are very thorny, need tying up, root where they touch the ground and can be damaged by frost.",
+   "one_liner": "The very early Polish black that's good for preserves",
+   "refs": [
+    "https://www.inhort.pl/wp-content/uploads/2026/01/10.1_Maliny-letnie-i-jesienne-w-ogrodzie.pdf",
+    "https://www.gov.pl/web/rolnictwo/maliny-z-brzeznej",
+    "https://ishs.org/ishs-article/1133_58/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "marion-purple",
+   "name": "Marion (purple raspberry)",
+   "aliases": [],
+   "color": "purple",
+   "summary": "Large, tart purple raspberry that ripens after Sodus.",
+   "description": "An older purple raspberry described by Ohio State as larger and later-ripening than Sodus, 7 to 10 days after the red variety Latham. The berries are moderately firm, slightly conical and tart, and hold their size through the season. Plants are vigorous, hardy and productive.",
+   "one_liner": "The large, tart purple that ripens after Sodus",
+   "refs": [
+    "https://core.ac.uk/download/286359783.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Not the same plant as the 'Marion' blackberry (marionberry)."
+   ],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "wyoming",
+   "name": "Wyoming",
+   "aliases": [
+    "Wyoming Black"
+   ],
+   "color": "purple",
+   "summary": "Very hardy dark purple raspberry that doesn't sucker.",
+   "description": "A black and red raspberry hybrid with very dark purple to black, sweet, juicy berries. It is very cold-hardy, listed for zone 3, and makes tall, arching, spiny canes that stay in a clump. It sets fruit without a second plant; ripening is given as mid-summer by one source and August by another.",
+   "one_liner": "The zone 3 purple that stays in a clump",
+   "refs": [
+    "https://npgstest.ars-grin.gov/gringlobal/accessiondetail?id=1801681",
+    "https://plants.dutchgrowers.net/11040004/Plant/8098/Wyoming_Raspberry",
+    "https://falknurseries.com/product/raspberry-wyoming-black"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "autumn-passion",
+   "name": "Autumn Passion",
+   "aliases": [
+    "Primeberry Autumn Passion"
+   ],
+   "color": "purple",
+   "summary": "Purple raspberry that crops in autumn.",
+   "description": "A cross of black and red raspberry that bears round, dark purple berries from mid or late August into autumn, with a smaller June crop on canes kept over winter. The flavor is sweet and slightly acidic with a hint of smokiness. The plant is self-fertile, with thorny, slightly drooping canes.",
+   "one_liner": "The purple raspberry that crops in autumn",
+   "refs": [
+    "https://www.thompson-morgan.com/p/raspberry-primeberry-autumn-passion/WKJ3472TM",
+    "https://ornamental-trees.co.uk/products/raspberry-autumn-passion"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "autumn-amber",
+   "name": "Autumn Amber",
+   "aliases": [
+    "Primeberry Autumn Amber"
+   ],
+   "color": "gold",
+   "summary": "Thornless apricot-colored autumn raspberry.",
+   "description": "An autumn raspberry with large, pointed berries that are dark yellow to apricot, sometimes salmon-pink after cold nights. The flavor is mainly sweet and unusually aromatic for a yellow. It is self-fertile and thornless, ripens from August to September on upright new canes, and is very cold-hardy.",
+   "one_liner": "The thornless apricot-gold one for autumn picking",
+   "refs": [
+    "https://www.rhs.org.uk/plants/329145/rubus-idaeus-autumn-amber-f/details",
+    "https://www.luberaedibles.com/en/products/autumn-amber%c2%ae"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "alpengold",
+   "name": "AlpenGold",
+   "aliases": [
+    "Alpen Gold"
+   ],
+   "color": "gold",
+   "summary": "Thornless golden autumn raspberry, sweeter than Autumn Bliss.",
+   "description": "A golden raspberry descended from Autumn Bliss and described as sweeter than that parent. The berries are large, firm and juicy, ripening from mid-September into October on new canes. It is self-fertile and thornless, and compact enough for patio containers.",
+   "one_liner": "The thornless gold for a patio pot in autumn",
+   "refs": [
+    "https://www.frankpmatthews.com/catalogue/raspberry/12312",
+    "https://www.coolings.co.uk/shop/products/plants/fruit/soft-fruit/raspberry-rubus-alpengold.html",
+    "https://www.agromarket-hellas.gr/en/c/Raspberry-46/Agromarket-Hellas-Kolovos-1/AlpenGold-1892"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "yellow-antwerp",
+   "name": "Yellow Antwerp",
+   "aliases": [
+    "White Antwerp",
+    "Double-bearing Yellow",
+    "Gelbe Antwerpener"
+   ],
+   "color": "gold",
+   "summary": "Very sweet European heirloom yellow raspberry.",
+   "description": "An old European yellow raspberry, already described in 19th-century fruit manuals. The pale yellow berries turn apricot gold when fully ripe and taste very sweet and honey-like, ripening in early to mid-summer. Plants are upright and cold-hardy, but crops are light by modern standards.",
+   "one_liner": "The honey-sweet heirloom yellow for early summer",
+   "refs": [
+    "https://www.rhs.org.uk/plants/131912/rubus-idaeus-yellow-antwerp-f/details",
+    "https://www.chrisbowers.co.uk/product/yellow-antwerp-raspberry-canes/",
+    "https://chestofbooks.com/gardening-horticulture/Robert-Hogg/The-Fruit-Manual-Descriptions-and-Synonymes/Raspberry-Varieties-O-Y.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "brinckles-orange",
+   "name": "Brinckle's Orange",
+   "aliases": [
+    "Orange"
+   ],
+   "color": "gold",
+   "summary": "1840s American heirloom with orange berries.",
+   "description": "An American heirloom raised by Dr. Brinckle from a seed of the crimson Dyack's Seedling that sprouted in 1844. The large, usually conical berries are orange, with a flavor rated among the best of its day and one that carries through into jam. It bears in summer, grows vigorously and spreads by suckers.",
+   "one_liner": "The orange heirloom from the 1840s, prized for flavor",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/Journal-5/Brinckle-s-Orange-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Robert-Hogg/The-Fruit-Manual-Descriptions-and-Synonymes/Raspberry-Varieties-A-B.html"
+   ],
+   "breeder": {
+    "name": "Dr. Brinckle",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "poranna-rosa",
+   "name": "Poranna Rosa",
+   "aliases": [],
+   "color": "gold",
+   "summary": "Polish yellow raspberry that fruits into autumn.",
+   "description": "A yellow, repeat-fruiting raspberry from the Brzezna fruit experiment station in Poland. The berries are round and medium-sized, and a Polish institute guide finds them milder and less sweet than other varieties, suggesting them for decorating desserts. It makes a fairly tall bush.",
+   "one_liner": "The mild Polish yellow for decorating desserts",
+   "refs": [
+    "https://www.inhort.pl/wp-content/uploads/2026/01/10.1_Maliny-letnie-i-jesienne-w-ogrodzie.pdf",
+    "https://www.gov.pl/web/rolnictwo/maliny-z-brzeznej",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707578"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "shaffers-colossal",
+   "name": "Shaffer's Colossal",
+   "aliases": [
+    "Shaffer",
+    "Shaffer's"
+   ],
+   "color": "purple",
+   "summary": "Large, tart 19th-century purple raspberry from New York.",
+   "description": "An old New York purple raspberry that was once grown across the continent. The berries are large, dark red to dull purple, soft and quite tart. It grows like a black raspberry, while the fruit is closer to a red in color and flavor.",
+   "one_liner": "The big, tart heirloom purple from New York",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/Purple-Cane-Raspberry-Varieties-Rubus-Neglectus.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "kansas",
+   "name": "Kansas",
+   "aliases": [],
+   "color": "black",
+   "summary": "Glossy heirloom black raspberry from Kansas.",
+   "description": "An heirloom black raspberry from Kansas, already in wide use by 1903. The berries are large, round and glossy black, firm enough to ship and praised for flavor. It ripens mid-season, ahead of Gregg, on strong, vigorous canes described as very hardy.",
+   "one_liner": "The glossy mid-season heirloom from Kansas",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Black-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-16"
   }
  ],
  "listings": [
