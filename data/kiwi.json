@@ -1,23 +1,20 @@
 {
  "fruit": "kiwi",
- "updated": "2026-12-05",
+ "updated": "2026-12-17",
  "scope": "Named hardy kiwi cultivars: Actinidia arguta (kiwiberry), A. kolomikta and A. polygama (silver vine), including named male pollinators. Fuzzy kiwi (A. deliciosa: Hayward, Saanichton, Elmwood, Jenny and similar) is left out because it isn't reliably hardy in zone 6b. Most hardy kiwis need a male vine nearby; each variety is tagged female, male or self-fertile.",
  "last_run": {
-  "date": "2026-12-05",
-  "summary": "Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan. September Sun now also answers to Sentyabrskaya. Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan.",
+  "date": "2026-12-17",
+  "summary": "Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova.",
   "gaps": [
-   "Fruit color of the Kyiv kiwiberries is not documented, so color is left blank.",
-   "Not added (too little documented): kolomikta Pavlovskaya, Matovaya, Anykšta, VIR-1, VIR-2; Kyiv arguta Krasunia, Nadiya, Rima, Zagadkova, Rubinovaya, Karavaievskaya Urozhainaya; Swiss male Nostino; arguta Ambrosia (RHS listing only).",
-   "UMN thesis says 'Passion Popper' is likely the same individual as Geneva 3 by genomics; not added as an alias since unconfirmed.",
-   "The Kyiv arguta 'Sentiabrskaya' (parent of Lasunka, Smaragdova, Originalnaya) shares its name with the kolomikta September Sun; not added to avoid confusion.",
-   "clematis.com.pl pages could not be fetched tonight (permission timeout)."
+   "Russian VNIISP cultivar catalogue (vk.ru) could not be read, so the Russian-registered kolomikta, arguta and polygama cultivars (Vinogradnaya, Lakomka, Primorskaya, Abrikosovaya and others) still need descriptions.",
+   "Not added yet (thin documentation or left for another night): Kuilv, Longcheng No. 2, Cheongsan, Daesung, Chilbo, Rima, Rubinovaya, Karavaievskaya Urozhainaya, Maki, Ambrosia, Julia, Domino, Lucy, and the males Prince Jumbo, Nostino and Romeo.",
+   "Fruit color of the Kyiv and Korean additions is not documented in the sources read, so color is left blank.",
+   "Sources disagree on Broadmore's fruit size and on Kokuwa's ripening time."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan",
-   "September Sun now also answers to Sentyabrskaya",
-   "Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan"
+   "Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova"
   ]
  },
  "history_log": [
@@ -53,7 +50,8 @@
   "Nov 9: Back in stock at Raintree Nursery: Ken's Red $24.99; Back in stock at Humble Abode Nursery: Michigan State $25, Dumbarton Oaks $25; Back in stock at Blessings Grow Meadows: Anna $8, Meader $8; Back in stock at Fedco Trees: Geneva 3 $28.90, Meader $28.90; Price changes at Ison's Nursery: Issai $22.95 → $24.95, Anna $22.95 → $24.95",
   "Nov 17: New listings at One Green World: USDA Male ($24.95); New listings at Planting Justice: Hot Pepper (sold out), Pavel (sold out), Vera's Pride (sold out); New listings at Folk Rock Farm: Anna (sold out), Ken's Red (sold out), Clark (sold out); New: Folk Rock Farm (RI; Anna, Ken's Red, Clark, all sold out until spring 2027), the USDA Male kolomikta at One Green World, and Planting Justice's sold-out silver vines Hot Pepper, Pavel and Vera's Pride; Perfect Plants, Nutcracker Nursery and Pine River Blooms had nothing usable",
   "Nov 23: Catalog: added Dr; Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha",
-  "Dec 5: Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan; September Sun now also answers to Sentyabrskaya; Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan"
+  "Dec 5: Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan; September Sun now also answers to Sentyabrskaya; Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan",
+  "Dec 17: Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova"
  ],
  "sources": {
   "directories": [
@@ -115,7 +113,9 @@
   ],
   "to_check": [
    "One Green World: 'Bailey's Arctic Beauty' listed ($24.95, fall preorder), not on file",
-   "One Green World: 'Broadmore' and 'Aromatnaya' Arctic Beauty kiwis linked from its site, not on file"
+   "One Green World: 'Broadmore' and 'Aromatnaya' Arctic Beauty kiwis linked from its site, not on file",
+   "One Green World: 'Frost' Arctic Beauty kiwi listed ($24.95, fall preorder)",
+   "Restoring Eden: 'Broadmore' arctic kiwi listed ($29.99, stock unconfirmed)"
   ]
  },
  "nurseries": [
@@ -2321,6 +2321,385 @@
    "notes": [],
    "fruit": "kiwi",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "broadmore",
+   "name": "Broadmore",
+   "aliases": [],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Arctic kiwi from an old USDA accession, with small, very flavorful fruit.",
+   "description": "A female Actinidia kolomikta described as an old accession from the USDA collection. Small, smooth-skinned fruit is sweet and aromatic, and it is early-ripening, usually in August. Very cold-hardy (to about -40F, zone 3) and happy in partial shade. Needs a male kolomikta such as Pasha.",
+   "one_liner": "The very hardy arctic kiwi with small, flavorful August fruit",
+   "refs": [
+    "https://onegreenworld.com/product/broadmore-arctic-beauty-kiwi/",
+    "https://restoringeden.co/product/arctic-kiwi-broadmore/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "frost",
+   "name": "Frost",
+   "aliases": [
+    "Frost Arctic Beauty"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": "green",
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Early arctic kiwi with very sweet, bright green fruit.",
+   "description": "A female Actinidia kolomikta sold as Frost™ Arctic Beauty. Medium to large, bright green, very sweet fruit is early-ripening, in early to mid August in Oregon. Very cold-hardy (to about -40F, zone 3) and shade tolerant, with leaves variegated white and pink. Needs a male kolomikta such as Pasha.",
+   "one_liner": "The early, very sweet arctic kiwi for cold, partly shaded spots",
+   "refs": [
+    "https://onegreenworld.com/product/frost/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "kokuwa",
+   "name": "Kokuwa",
+   "aliases": [],
+   "sex": "self",
+   "species": "arguta",
+   "color": "green",
+   "tags": [
+    "Self-fertile"
+   ],
+   "summary": "Japanese kiwiberry that can fruit on its own.",
+   "description": "A Japanese kiwiberry that is self-fertile, though one grower calls it only partly so and says a nearby male increases yield and fruit size. Small, smooth-skinned green fruit is sweet with a slight tang. Sources differ on ripening, from September to late October. Vigorous vine, rated hardy to about -25C (-13F).",
+   "one_liner": "The self-fertile Japanese one that isn't Issai",
+   "refs": [
+    "https://www.kiwiri.de/en/products/kiwibeere-kokuwa",
+    "https://promessedefleurs.ie/fruit-trees/berries/kiwi-bush/hardy-kiwi-kokuwa-self-fertile-actinidia-arguta.html",
+    "https://www.rhs.org.uk/plants/357725/actinidia-arguta-kokuwa-s-p-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "super-issai",
+   "name": "Super Issai",
+   "aliases": [],
+   "sex": "self",
+   "species": "arguta",
+   "color": "green",
+   "tags": [
+    "Self-fertile"
+   ],
+   "summary": "Self-fertile kiwiberry related to Issai, ripening a little earlier.",
+   "description": "A self-fertile relative of 'Issai' that crops without a pollinator, though a male nearby improves the yield. Very sweet, light green, smooth-skinned fruit ripens slightly earlier than 'Issai', from about mid-September in Europe. The vine is somewhat less vigorous than other kiwiberries and can fruit in its second year.",
+   "one_liner": "The self-fertile one that ripens a little ahead of Issai",
+   "refs": [
+    "https://www.luberaedibles.com/en/products/super-issai-japsai",
+    "https://gaertnerbuch.luberaedibles.com/en/kiwiberry-die-kiwibeeren-jungpflanzen-der-neuesten-generation-p189",
+    "https://promessedefleurs.ie/fruit-trees/berries/kiwi-bush/kiwi-super-issai-actinidia-arguta-self-fertile.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "super-jumbo",
+   "name": "Super Jumbo",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": "green",
+   "tags": [
+    "Female"
+   ],
+   "summary": "European kiwiberry grown for its extra-large, elongated green fruit.",
+   "description": "A female kiwiberry sold in Europe, described by the Swiss nursery Lubera as having the largest fruit of its hardy kiwis. The green, hairless, elongated fruit is juicy and sweet with a little acidity, ripening from about early October. Vigorous, high-yielding and very cold-hardy. Needs a male.",
+   "one_liner": "The extra-large green one for October picking",
+   "refs": [
+    "https://gaertnerbuch.luberaedibles.com/en/kiwiberry-die-kiwibeeren-jungpflanzen-der-neuesten-generation-p189",
+    "https://www.promessedefleurs.ie/fruit-trees/berries/kiwi-bush/hardy-super-jumbo-female-actinidia-arguta.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "fresh-jumbo",
+   "name": "Fresh Jumbo",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": "green",
+   "tags": [
+    "Female"
+   ],
+   "summary": "European kiwiberry with clusters of medium-large, apple-shaped fruit.",
+   "description": "A female kiwiberry sold in Europe. Medium-large, flattened, apple-shaped green fruit hangs in clusters, with balanced sugar and acid and smooth edible skin, ripening around early October. Fast-growing, but less vigorous than the other Jumbo types, with regular heavy crops. Needs a male.",
+   "one_liner": "The apple-shaped one with regular, heavy crops",
+   "refs": [
+    "https://gaertnerbuch.luberaedibles.com/en/kiwiberry-die-kiwibeeren-jungpflanzen-der-neuesten-generation-p189",
+    "https://promessedefleurs.ie/fruit-trees/fruit-trees-a-to-z/actinidia-arguta-fresh-jumbo.html",
+    "https://www.naturadb.de/pflanzen/actinida-arguta-fresh-jumbo/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "red-jumbo",
+   "name": "Red Jumbo",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": "red",
+   "tags": [
+    "Female"
+   ],
+   "summary": "Early German kiwiberry that is red inside and out.",
+   "description": "A female kiwiberry bred by Werner Merkel in Chemnitz, Germany, using red-fruited Actinidia relatives. Oblong fruit of about 8-12 g has red skin and red flesh, with a sweet, lightly tart flavor. Early-ripening, from late August or September in Germany, on a vigorous vine rated hardy to about -25C (-13F). Needs a male.",
+   "one_liner": "The early one that's red inside and out",
+   "refs": [
+    "https://www.kiwiri.de/en/products/kiwibeere-red-jumbo",
+    "https://gaertnerbuch.luberaedibles.com/en/kiwiberry-die-kiwibeeren-jungpflanzen-der-neuesten-generation-p189",
+    "https://promessedefleurs.ie/fruit-trees/fruit-trees-a-to-z/hardy-red-jumbo-female-actinidia-arguta.html"
+   ],
+   "breeder": {
+    "name": "Werner Merkel (Chemnitz, Germany)",
+    "kind": "breeder",
+    "source": "https://www.kiwiri.de/en/products/kiwibeere-red-jumbo"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "pink-jumbo",
+   "name": "Pink Jumbo",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": "red",
+   "tags": [
+    "Female"
+   ],
+   "summary": "Large kiwiberry with pink-red skin and light green flesh.",
+   "description": "A female kiwiberry sold in Europe, described by Lubera as a chance find. Large fruit of about 10 g has pink to red skin over light green flesh and tastes sweet with slight acidity. It ripens from about mid-September, ahead of the green-skinned types, on a vigorous, productive vine. Needs a male.",
+   "one_liner": "The large pink-skinned one with green flesh",
+   "refs": [
+    "https://gaertnerbuch.luberaedibles.com/en/kiwiberry-die-kiwibeeren-jungpflanzen-der-neuesten-generation-p189",
+    "https://www.promessedefleurs.ie/fruit-trees/fruit-trees-a-to-z/actinidia-arguta-pink-jumbo.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hortgem-toru",
+   "name": "Hortgem Toru",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": "green",
+   "tags": [
+    "Female"
+   ],
+   "summary": "Early New Zealand kiwiberry with small, sweet, egg-shaped fruit.",
+   "description": "Bred in New Zealand by HortResearch from a cross made in 1987 and selected in 1998. Small, egg-shaped, hairless green fruit averages about 12 g and is sweet and aromatic. Early-ripening, about three weeks ahead of 'Hortgem Tahi', but it stores only 3-4 weeks chilled. Strong vine. Needs a male.",
+   "one_liner": "The early New Zealand one, about three weeks ahead of Tahi",
+   "refs": [
+    "https://patents.google.com/patent/USPP14212"
+   ],
+   "breeder": {
+    "name": "Horticulture and Food Research Institute of New Zealand (HortResearch, now Plant & Food Research)",
+    "kind": "university",
+    "source": "https://patents.google.com/patent/USPP14212"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "autumn-sense",
+   "name": "Autumn Sense",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Korean kiwiberry bred for larger fruit, heavier crops and an earlier season.",
+   "description": "Bred by South Korea's National Institute of Forest Science. Fruit averaged about 20 g in one study and about 12 g in another on differently pruned vines, reaching about 19.5% sugar when ripe. The institute reports larger fruit, higher yields and an earlier season than other cultivars; it was picked in mid to late September in Korea.",
+   "one_liner": "The large, heavy-cropping one from Korea's forest institute",
+   "refs": [
+    "https://informahealthcare.com/doi/full/10.1080/21580103.2022.2027275",
+    "https://koreascience.or.kr/article/JAKO201617338764747.view"
+   ],
+   "breeder": {
+    "name": "National Institute of Forest Science (South Korea)",
+    "kind": "university",
+    "source": "https://informahealthcare.com/doi/full/10.1080/21580103.2022.2027275"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "saehan",
+   "name": "Saehan",
+   "aliases": [
+    "Sae-Han"
+   ],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Korean kiwiberry with large fruit, registered in 2013.",
+   "description": "A Korean kiwiberry from the National Institute of Forest Science breeding program, registered as a new variety in 2013. Fruit weighed about 18 g in a storage study and reached 16-19% sugar after two weeks off the vine. It was ready around mid to late September in Korea, about two weeks later than its sister cultivars 'Daesung' and 'Chilbo'.",
+   "one_liner": "The large-fruited Korean one that sweetens after picking",
+   "refs": [
+    "https://koreascience.kr/article/JAKO201525850297386.page?lang=ko",
+    "https://koreascience.kr/article/JAKO201431057577437.page",
+    "https://informahealthcare.com/doi/full/10.1080/21580103.2022.2027275"
+   ],
+   "breeder": {
+    "name": "National Institute of Forest Science (South Korea)",
+    "kind": "university",
+    "source": "https://informahealthcare.com/doi/full/10.1080/21580103.2022.2027275"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "daebo",
+   "name": "Daebo",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Korean kiwiberry with very large fruit for the species.",
+   "description": "A Korean kiwiberry whose fruit averaged about 29 g in a comparison of 12 native cultivars, roughly two and a half times the average of the others. It also had the lowest sugar of the group (about 8.7%). In a storage study it was picked 115-120 days after bloom, about two weeks later than 'Cheongsan'.",
+   "one_liner": "The giant of the Korean kiwiberries, milder in sugar",
+   "refs": [
+    "https://mdpi.com/1422-0067/25/3/1505",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360781/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "krasunia",
+   "name": "Krasunia",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Low-acid Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry selected from hybrid material at the National Botanical Garden in Kyiv. Fruit of about 13 g was among the lowest in acidity of the garden's cultivars, with yields of about 9-12 kg per plant. The garden describes it as highly winter-hardy. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The low-acid, winter-hardy one from Kyiv",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "nadiya",
+   "name": "Nadiya",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "Winter-hardy Ukrainian kiwiberry, a Purpurnaya Sadovaya seedling.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from 'Purpurnaya Sadovaya' x A. arguta. Fruit is about 9-10 g and longer than wide, with yields of about 15-20 kg per plant. The garden lists it among its highly winter-hardy cultivars with high fruit quality. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The winter-hardy Kyiv kiwiberry with longer fruit",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "zagadkova",
+   "name": "Zagadkova",
+   "aliases": [],
+   "sex": "female",
+   "species": "arguta",
+   "color": null,
+   "tags": [
+    "Female"
+   ],
+   "summary": "High-yielding Ukrainian kiwiberry from the Kyiv botanical garden.",
+   "description": "A Ukrainian kiwiberry bred at the National Botanical Garden in Kyiv from 'Sentiabrskaya' x A. arguta var. purpurea. It was one of the garden's highest-yielding cultivars (about 15-20 kg per plant), with fruit of about 9-12 g ripening mid-season. Its sugar varied a lot by year and was the lowest measured in one season. Needs a male; 'Don-Juan' is the garden's pollinator.",
+   "one_liner": "The heavy-cropping mid-season one from Kyiv",
+   "refs": [
+    "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   ],
+   "breeder": {
+    "name": "M. M. Gryshko National Botanical Garden, National Academy of Sciences of Ukraine (Kyiv)",
+    "kind": "university",
+    "source": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-bcecb05e-e91e-48bc-b01a-cdfb4703f891/c/4.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-17"
   }
  ],
  "listings": [
