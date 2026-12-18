@@ -1,20 +1,19 @@
 {
  "fruit": "persimmon",
- "updated": "2026-12-06",
+ "updated": "2026-12-18",
  "scope": "Named, grafted persimmons for zone 6b: American persimmon (Diospyros virginiana) cultivars, American × Asian hybrids, and Asian (D. kaki) cultivars only when a seller rates them hardy to zone 6. Most Asian types (Fuyu, Jiro, Hachiya, Giombo, Tamopan and similar) are rated zone 7+ and are left out; so are ungrafted seedlings.",
  "last_run": {
-  "date": "2026-12-06",
-  "summary": "Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco. Russian Beauty recorded as another name for Rosseyanka.",
+  "date": "2026-12-18",
+  "summary": "Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher.",
   "gaps": [
-   "Pieper, Kansas, Golden Gem, Fehrman, Runkwitz, Glidewell, Table Grove are named in sources but without descriptions; not added.",
-   "Sheng skipped: sources rate it only to 0F (zone 7).",
-   "England's Orchard page (nuttrees.net) could not be fetched."
+   "Claypool on file may be England's 'Claypool (H-120)', but H-63a is also sold as Claypool; no alias added.",
+   "KYT (Kentucky Thanksgiving), Novinka, Novost, Twin, DEC Money Maker/King Crimson/Wannabe, Sugar Bear, Urbana: named in sources but too little description to add.",
+   "England's Orchard and One Green World pages could not be opened directly tonight."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco",
-   "Russian Beauty recorded as another name for Rosseyanka"
+   "Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher"
   ]
  },
  "history_log": [
@@ -51,7 +50,8 @@
   "Nov 18: New listings at Madison Citrus Nursery: Prok (unconfirmed), Sosnovskaya (unconfirmed), Zhima Khurma (NB-02) (unconfirmed), Saijo (unconfirmed), Journey ($44.99), Kasandra ($59.99); New listings at Roots to Fruits Nursery: Rosseyanka (unconfirmed), Prok (unconfirmed), Meader (unconfirmed), Early Golden (unconfirmed), Deer Candy (unconfirmed); Checked six more sellers (Northwoods, Nutcracker, Fedco, Willis Orchard, Ison's, TN Nursery) and none had in-scope named stock; Added six Madison Citrus listings (Prok, Sosnovskaya, Zhima Khurma, Saijo, Journey, Kasandra) and five Roots to Fruits listings (Rosseyanka, Prok, Meader, Early Golden, Deer Candy) for varieties already on file",
   "Nov 19: Sold out at Restoring Eden: Meader",
   "Nov 24: Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam; Lehman Delight noted as another name for 100-46",
-  "Dec 6: Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco; Russian Beauty recorded as another name for Rosseyanka"
+  "Dec 6: Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco; Russian Beauty recorded as another name for Rosseyanka",
+  "Dec 18: Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher"
  ],
  "sources": {
   "directories": [
@@ -236,7 +236,10 @@
    "Stark Bro's: 'Tanenashi' ($79.99) and 'Ichi-Ki-Kei-Jiro' ($199.99) persimmons listed, not on file",
    "Future Forest Plants: Keener, Buhrman, Lambert, SFES, Kitch, Beardstown, Zirochka, Kuro Kuma, Giboshi persimmons listed",
    "Peaceful Heritage: Keener and Lehman's Delight persimmon scionwood listed (scion only)",
-   "Edible Landscaping: Tecumseh, Miss Kim, Tam Kam persimmons listed"
+   "Edible Landscaping: Tecumseh, Miss Kim, Tam Kam persimmons listed",
+   "Perfect Plants: 'Ichi Ki Kei Jiro' in stock, not on file",
+   "Stark Bro's: 'Ichi-Ki-Kei-Jiro' and 'Maekawa Jiro' (out of stock) listed, not on file",
+   "England's Orchard: catalogue lists Jenny's Early, Jon's Pride, Chinebuli, Sestronka (NB-21), Mt. Goverla Rogers, not on file"
   ]
  },
  "nurseries": [
@@ -2469,6 +2472,219 @@
    "notes": [],
    "fruit": "persimmon",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "ichi-ki-kei-jiro",
+   "name": "Ichi-Ki-Kei-Jiro",
+   "aliases": [
+    "IKKJ",
+    "Ichi Ki Kei Jiro"
+   ],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Non-astringent, self-fertile Asian persimmon that sellers rate to zone 6.",
+   "description": "A non-astringent Asian persimmon in the Jiro group, sold by Stark Bro's and Perfect Plants as hardy in zones 6–9. Its medium to large, flattened orange fruit can be eaten crisp and is seedless when unpollinated; it is early-ripening (September–October) on a small, self-fertile tree of about 8–10 feet. Growers report it surviving around -9°F in a sheltered spot but dying back in exposed zone 6 winters.",
+   "one_liner": "The crisp, non-astringent Asian one rated to zone 6",
+   "refs": [
+    "https://www.starkbros.com/products/fruit-trees/persimmon-trees/ichi-ki-kei-jiro-asian-persimmon",
+    "https://myperfectplants.com/products/ichi-kikei-jiro-persimmon-tree",
+    "https://growingfruit.org/t/ichi-non-astringent-persimmon/9181"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "maekawa-jiro",
+   "name": "Maekawa Jiro",
+   "aliases": [],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Large, seedless, crisp Asian persimmon on a naturally small tree, rated zones 6–10.",
+   "description": "An Asian persimmon of the Jiro type that Stark Bro's rates hardy in zones 6–10. It bears large, conical, seedless fruit that is sweet and crunchy when picked orange and firm, ripening in September about a week before Ichi-Ki-Kei-Jiro. The tree is naturally small (12–15 feet) and self-fertile, though it sets more and larger fruit with another Jiro nearby.",
+   "one_liner": "The big seedless crunchy one on a naturally small tree",
+   "refs": [
+    "https://starkbros.com/products/fruit-trees/persimmon-trees/maekawa-jiro-asian-persimmon"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Out of stock at Stark Bro's when checked."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "chinebuli",
+   "name": "Chinebuli",
+   "aliases": [],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Non-astringent Asian persimmon from Bulgaria, listed for zones 6–9.",
+   "description": "A non-astringent Asian persimmon that England's Orchard lists as coming from Bulgaria and rates for zones 6–9. The medium-sized fruit is sweet and crunchy while still hard and ripens mid-season, on a smallish tree with attractive foliage. England's reported only minor damage at about -16°F, but a zone 5 grower lost a tree at -12°F, and some growers suspect it may be another name for a Japanese Jiro-type.",
+   "one_liner": "The hardy non-astringent one from Bulgaria you can eat crisp",
+   "refs": [
+    "https://growingfruit.org/t/chinebuli-hardy-non-astringent-persimmon/48578",
+    "https://growingfruit.org/t/question-the-history-of-a-persimmon-or-know-some-history-post-it-here/64856/3"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Origin and identity are uncertain; possibly a synonym of a Japanese Jiro-type."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "sestronka",
+   "name": "Sestronka (NB-21)",
+   "aliases": [
+    "NB-21",
+    "Sestronka"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Large, reddish, thin-skinned hybrid from Jerry Lehman's Nikita's Gift line.",
+   "description": "A hybrid persimmon from Jerry Lehman's program, bred and embryo-rescued in Japan from the Nikita's Gift (Nikitskaya Bordovaya) line. It bears very large, reddish, thin-skinned astringent fruit on a small tree that is not very vigorous. Growers report it as no hardier than pure Asian persimmon.",
+   "one_liner": "The very large red hybrid on a small tree",
+   "refs": [
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883/234",
+    "https://growingfruit.org/t/nikita-botanical-gardens-hybrid-persimmons-history-and-where-we-are-now/59865"
+   ],
+   "breeder": {
+    "name": "Jerry Lehman",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "mount-goverla",
+   "name": "Mount Goverla",
+   "aliases": [
+    "Gora Goverla",
+    "Mt. Goverla"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Ukrainian hybrid from the Nikitskaya Bordovaya x Asian crosses, rated to zone 6a.",
+   "description": "One of the Ukrainian 'Gora' (Mount) hybrids from Nikitskaya Bordovaya crossed with Asian persimmon, less cold-hardy than Nikitskaya Bordovaya and estimated hardy to about -8°F (zone 6a). It is a female tree with large, clear-fleshed astringent fruit that must be soft to eat, on a spreading tree. It has been used in Ukrainian breeding work.",
+   "one_liner": "The Ukrainian Mount hybrid with large clear-fleshed fruit",
+   "refs": [
+    "https://growingfruit.org/t/question-the-history-of-a-persimmon-or-know-some-history-post-it-here/64856/3",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=3",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=9"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Some nurseries sell it as 'Mount Goverla Rogers'; other sources treat Gora Rogers as a separate selection."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "bozhii-dar",
+   "name": "Bozhii Dar",
+   "aliases": [
+    "God's Gift",
+    "Bozhy Dar"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Ukrainian Nikitskaya Bordovaya x Asian hybrid reported hardier than its parent.",
+   "description": "A Ukrainian hybrid from Nikitskaya Bordovaya (Nikita's Gift) crossed with Asian persimmon, reported to be hardier than Nikitskaya Bordovaya. Its fruit and ripening are not well documented in English sources yet.",
+   "one_liner": "The Bozhii Dar selection we're still learning about",
+   "refs": [
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=9",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=3"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "jennys-early",
+   "name": "Jenny's Early",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Early, large, sweet American persimmon that sets fruit without a pollinator.",
+   "description": "A pure American persimmon offered by England's Orchard. It is early-ripening with large, sweet fruit, on a smallish, precocious and productive tree that is less vigorous than most. It sets fruit without a pollinator.",
+   "one_liner": "The early one that fruits without a pollinator",
+   "refs": [
+    "https://growingfruit.org/t/whos-growing-improved-american-persimmons-suggestions-welcome/54573/197",
+    "https://growingfruit.org/t/question-the-history-of-a-persimmon-or-know-some-history-post-it-here/64856/3"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "jons-pride",
+   "name": "Jon's Pride",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Very late American persimmon ripening into December, with a vanilla-like flavor.",
+   "description": "An American persimmon offered by England's Orchard. Medium to large fruit with a thick, vanilla-like flavor is very late-ripening, into December, and drops over three to four weeks. The tree is upright, vigorous and precocious.",
+   "one_liner": "The very late one with vanilla flavor that hangs into December",
+   "refs": [
+    "https://growingfruit.org/t/whos-growing-improved-american-persimmons-suggestions-welcome/54573/197",
+    "https://growingfruit.org/t/question-the-history-of-a-persimmon-or-know-some-history-post-it-here/64856/3"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "pipher",
+   "name": "Pipher",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Cold-hardy older American persimmon, the seed parent of Prok.",
+   "description": "An older American persimmon and the mother of Prok. It forms a large tree with yellowish fruit slightly over 2 inches across, late-ripening from mid-October into December, and is described as cold-hardy.",
+   "one_liner": "The cold-hardy late heirloom that gave us Prok",
+   "refs": [
+    "https://growingfruit.org/t/whos-growing-improved-american-persimmons-suggestions-welcome/54573?page=24"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-18"
   }
  ],
  "listings": [
