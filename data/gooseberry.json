@@ -1,19 +1,19 @@
 {
  "fruit": "gooseberry",
- "updated": "2026-12-07",
+ "updated": "2026-12-19",
  "scope": "Named gooseberry cultivars for zone 6b: American (Ribes hirtellum-type), European (R. uva-crispa) and American × European hybrids, plus gooseberry × currant hybrids (jostaberry and similar). Plain currants and unnamed species plants are left out. NJ allows gooseberries into Hunterdon County; only a few Sussex, Passaic and Morris County townships are closed to them.",
  "last_run": {
-  "date": "2026-12-07",
-  "summary": "Catalog deep dive added 15 gooseberries: English heirlooms (Pax, Lancashire Lad, Keepsake, Crown Bob, Early Sulphur, Golden Drop, Lord Derby, Howard's Lancer, May Duke, London), Fredonia, and Russian cultivars Kolobok, Ural Emerald, Senator and Russian Yellow.",
+  "date": "2026-12-19",
+  "summary": "Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula.",
   "gaps": [
-   "Several English heirlooms (Howard's Lancer, May Duke) have only one documenting source, a UK nursery catalogue.",
-   "Russian cultivars rely on a single Russian-agronomy portal; more Russian varieties (Grushenka, Malachite, Komandor) not yet researched.",
-   "No US seller found tonight for the new varieties; UK-only listings seen."
+   "Old American cultivars (Columbus, Chautauqua, Mountain) not researched tonight; Hedrick's Small Fruits of New York PDF too large to read.",
+   "Further UK heritage names seen at Chris Bowers (Hedgehog, Green Gem, White Eagle, White Lion, Silvia, Lady Delamene) left for a later run.",
+   "Maiherzog is likely May Duke but no source states it; not added as alias."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 gooseberries: English heirlooms (Pax, Lancashire Lad, Keepsake, Crown Bob, Early Sulphur, Golden Drop, Lord Derby, Howard's Lancer, May Duke, London), Fredonia, and Russian cultivars Kolobok, Ural Emerald, Senator and Russian Yellow"
+   "Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula"
   ]
  },
  "history_log": [
@@ -49,7 +49,8 @@
   "Nov 9: Back in stock at Raintree Nursery: Invicta $19.99; Sold out at Secret Orchard Nursery: Jostaberry (Josta)",
   "Nov 19: Price changes at Restoring Eden: Hinnonmaki Red $14.99 → $22.99",
   "Nov 25: Catalog deep dive added 15 gooseberry cultivars: Houghton, Downing, Clark, Hinnonmaki Green, Achilles, Careless, Langley Gage, Greenfinch, Martlet, Xenia, Rokula, Rolonda, Jogranda, Rikö, Krasnoslavyansky",
-  "Dec 7: Catalog deep dive added 15 gooseberries: English heirlooms (Pax, Lancashire Lad, Keepsake, Crown Bob, Early Sulphur, Golden Drop, Lord Derby, Howard's Lancer, May Duke, London), Fredonia, and Russian cultivars Kolobok, Ural Emerald, Senator and Russian Yellow"
+  "Dec 7: Catalog deep dive added 15 gooseberries: English heirlooms (Pax, Lancashire Lad, Keepsake, Crown Bob, Early Sulphur, Golden Drop, Lord Derby, Howard's Lancer, May Duke, London), Fredonia, and Russian cultivars Kolobok, Ural Emerald, Senator and Russian Yellow",
+  "Dec 19: Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula"
  ],
  "sources": {
   "directories": [
@@ -901,7 +902,8 @@
     "Few thorns"
    ],
    "aliases": [
-    "Tixia®"
+    "Tixia®",
+    "Rafzicta"
    ],
    "summary": "Swiss nearly thornless red; upright bush that's easy to pick.",
    "description": "A Swiss gooseberry (about 1990) from Invicta × a mildew-resistant selection. Large red berries on semi-thornless, upright shoots that make picking easy; mildew resistant.",
@@ -1205,7 +1207,8 @@
     "European"
    ],
    "aliases": [
-    "Whinhams Industry"
+    "Whinhams Industry",
+    "Rote Triumph"
    ],
    "summary": "English heirloom dark red dessert berry; RHS AGM.",
    "description": "A British heirloom with large, sweet, dark red berries for dessert or cooking. Vigorous and upright, tolerant of part shade and clay, but susceptible to American gooseberry mildew; late season.",
@@ -1635,7 +1638,9 @@
   {
    "id": "rokula",
    "name": "Rokula",
-   "aliases": [],
+   "aliases": [
+    "Rocula"
+   ],
    "summary": "German early red gooseberry; large, excellent-flavored berries; mildew-resistant.",
    "description": "Bred in Germany by Rudolf Bauer from Mauks Frühe Rote and a mildew-resistant gooseberry. The large, round red berries have excellent flavor but can split in rain. The bushy, slightly drooping plant has few spines, is disease-resistant to American gooseberry mildew, and is early-ripening, at the end of June.",
    "one_liner": "The early red with few spines and mildew resistance",
@@ -2125,6 +2130,372 @@
    ],
    "fruit": "gooseberry",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "malachite",
+   "name": "Malachite",
+   "aliases": [
+    "Malakhit",
+    "Malahit",
+    "Mucurines"
+   ],
+   "summary": "Large green Russian gooseberry; mildew-resistant, self-fertile and very cold-hardy.",
+   "description": "A Russian gooseberry bred by K.D. Sergeeva at the Michurin institute (VNIIS) from Black Negus x Phoenix and registered in 1959. It bears large green berries of about 4.5–6 g with a sweet-sour flavor, ripening mid-season, on a vigorous, spreading and quite thorny bush. It is very cold-hardy, highly resistant to American powdery mildew and self-fertile.",
+   "one_liner": "The hardy mildew-resistant green from Russia",
+   "refs": [
+    "https://agronom.info/en/p/agrus-malahit-4696.html",
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf",
+    "https://www.frankpmatthews.com/catalogue/soft-fruit/gooseberry/mucurines/"
+   ],
+   "breeder": {
+    "name": "K.D. Sergeeva, Michurin All-Russian Research Institute of Horticulture",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [
+    "The German Bundessortenamt list gives 'Malahit' as a synonym of Mucurines, the name it is sold under in Europe."
+   ],
+   "type": "hybrid",
+   "color": "green",
+   "tags": [
+    "Hybrid"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "komandor",
+   "name": "Komandor",
+   "aliases": [
+    "Vladil",
+    "Commander"
+   ],
+   "summary": "Nearly thornless dark red-black Russian gooseberry; winter-hardy and mildew-resistant.",
+   "description": "Bred by V.S. Ilyin at the South Ural research institute in Chelyabinsk from Chelyabinsk Green x African and registered in Russia in 1995. Its medium berries of 2.5–4.5 g are dark red to nearly black with a sweet-sour flavor, ripening medium-early. Most shoots are thornless, and the bush is winter-hardy and resistant to powdery mildew; it is partly self-fertile.",
+   "one_liner": "The nearly thornless dark one from the Urals",
+   "refs": [
+    "https://agronom.info/en/p/agrus-vladil-komandor-4686.html"
+   ],
+   "breeder": {
+    "name": "V.S. Ilyin, South Ural Research Institute of Fruit, Vegetable and Potato Growing",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "color": "black",
+   "tags": [
+    "Hybrid",
+    "Few thorns"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "remarka",
+   "name": "Remarka",
+   "aliases": [],
+   "summary": "Very early dark red German gooseberry with low mildew susceptibility.",
+   "description": "A German gooseberry bred by R. Bauer at the Max Planck Institute in Cologne in 1955 from Sta 38.63.1 x Mauks Frühe Rote. It is very early-ripening, with medium to large, round, smooth dark red berries of sweetish, aromatic flavor that tend to split. The bush has medium thorns and good resistance to powdery mildew, though it is fairly susceptible to leaf-fall disease.",
+   "one_liner": "The very early red that opens the season",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf",
+    "https://www.gartenjournal.net/stachelbeeren-sorten"
+   ],
+   "breeder": {
+    "name": "R. Bauer, Max Planck Institute, Cologne",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "redeva",
+   "name": "Redeva",
+   "aliases": [
+    "Rote Eva"
+   ],
+   "summary": "Late dark red German gooseberry; mildew-resistant with few thorns.",
+   "description": "A German gooseberry bred by W. Grafmüller of Lahr from an open-pollinated seedling of Eridana. It bears medium to large dark red berries with a slightly sour, aromatic flavor, ripening very late. The bush has few, single thorns and is resistant to powdery mildew.",
+   "one_liner": "The late mildew-resistant red from Germany",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf"
+   ],
+   "breeder": {
+    "name": "W. Grafmüller, Lahr",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "rixanta",
+   "name": "Rixanta",
+   "aliases": [],
+   "summary": "Yellow German gooseberry with currant-species ancestry and low mildew susceptibility.",
+   "description": "Bred by R. Bauer in Cologne from (Keepsake x (Goldkugel x Ribes divaricatum)) x Mauks Frühe Rote. Its yellow berries are medium to large and round to egg-shaped, with a sour, moderately aromatic flavor, ripening mid- to late June in Germany. The bush has medium single thorns and is disease-resistant, with very low to low mildew susceptibility.",
+   "one_liner": "The mildew-resistant yellow from the Cologne program",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf"
+   ],
+   "breeder": {
+    "name": "R. Bauer, Cologne",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "color": "yellow",
+   "tags": [
+    "Hybrid"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "risulfa",
+   "name": "Risulfa",
+   "aliases": [],
+   "summary": "Early yellow German gooseberry with low mildew susceptibility.",
+   "description": "Bred by R. Bauer in Cologne from Sta 38.58.1 x Früheste Gelbe and on the market since 1970. It bears medium yellow berries with a slightly sour, aromatic flavor, early-ripening in the first half of June in Germany. The bush has strong single thorns and very low to low susceptibility to powdery mildew.",
+   "one_liner": "The early mildew-resistant yellow",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf"
+   ],
+   "breeder": {
+    "name": "R. Bauer, Cologne",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "yellow",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "larell",
+   "name": "Larell",
+   "aliases": [],
+   "summary": "Thornless, late red gooseberry; mildew-resistant and cold-hardy.",
+   "description": "A gooseberry found in Canada around 1950 and registered in Germany by F. Lell of Lauffen. It bears medium red berries with a slightly sour to sweet, moderately aromatic flavor, ripening very late. The upright bush is thornless, resistant to powdery mildew and cold-hardy to about -28 °C.",
+   "one_liner": "The thornless late red that resists mildew",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf",
+    "https://www.naturadb.de/pflanzen/ribes-uva-crispa-larell/"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "peggy",
+   "name": "Peggy",
+   "aliases": [],
+   "summary": "Very late dark red German gooseberry with very few thorns and low mildew susceptibility.",
+   "description": "A German gooseberry raised by W. Grafmüller of Lahr from a seedling of Eridana, protected since 2000. It bears medium dark red to blackish-red berries with a slightly sour, aromatic flavor, ripening very late. The bush has very few thorns and very low to low susceptibility to powdery mildew.",
+   "one_liner": "The nearly thornless late dark red",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf"
+   ],
+   "breeder": {
+    "name": "W. Grafmüller, Lahr",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "reflamba",
+   "name": "Reflamba",
+   "aliases": [],
+   "summary": "Large, late green Swiss-protected gooseberry with low mildew susceptibility.",
+   "description": "A gooseberry protected by the Häberli fruit and berry center in Switzerland. It bears large, long-oval deep green berries with a sour, moderately aromatic flavor, ripening very late and hanging well on the bush. It flowers late, grows vigorously with medium to large thorns, and has low susceptibility to powdery mildew.",
+   "one_liner": "The late green that hangs well on the bush",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf",
+    "https://www.gartenjournal.net/stachelbeeren-sorten"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "green",
+   "tags": [
+    "European"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "honings-frueheste",
+   "name": "Hönings Früheste",
+   "aliases": [
+    "Honings Fruheste",
+    "Hoenings Frueheste"
+   ],
+   "summary": "Historic early golden-yellow German gooseberry with excellent flavor.",
+   "description": "A historic German gooseberry variety. It is early-ripening, with golden-yellow berries of excellent flavor and reliable yields. The source notes it is sensitive to frost.",
+   "one_liner": "The early golden heirloom from Germany",
+   "refs": [
+    "https://www.gartenjournal.net/stachelbeeren-sorten"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "yellow",
+   "tags": [
+    "European"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "broom-girl",
+   "name": "Broom Girl",
+   "aliases": [],
+   "summary": "Early English gooseberry with very large yellow to olive-green berries.",
+   "description": "An old English gooseberry grown for exhibition. It is early-ripening, with very large oval berries that are yellow to almost olive green. The bush is vigorous and crops heavily.",
+   "one_liner": "The early giant yellow for the show bench",
+   "refs": [
+    "https://www.chrisbowers.co.uk/category/gooseberries/"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "yellow",
+   "tags": [
+    "European"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "jubilee",
+   "name": "Jubilee",
+   "aliases": [],
+   "summary": "Large pale green gooseberry ripening to gold; RHS Award of Garden Merit.",
+   "description": "A gooseberry from East Malling Research with large, long, smooth pale green berries that ripen to gold and suit both cooking and dessert. It crops heavily from June to mid-July, slightly early, on a vigorous, moderately upright, thorny bush. It may be susceptible to powdery mildew.",
+   "one_liner": "The award-winning heavy cropper that ripens to gold",
+   "refs": [
+    "https://www.rhs.org.uk/plants/201081/ribes-uva-crispa-jubilee-cd/details",
+    "https://www.chrisbowers.co.uk/category/gooseberries/page/2/"
+   ],
+   "awards": [
+    "RHS Award of Garden Merit"
+   ],
+   "notes": [],
+   "type": "european",
+   "color": "yellow",
+   "tags": [
+    "European"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "lady-sun",
+   "name": "Lady Sun",
+   "aliases": [
+    "Easycrisp Lady Sun"
+   ],
+   "summary": "Almost thornless, self-fertile yellow dessert gooseberry.",
+   "description": "A yellow gooseberry sold in the Easycrisp series. It bears large, sweet, aromatic berries for dessert or cooking, ripening in July, on an upright bushy plant of 1–1.5 m. It is almost thornless and self-fertile, but may be susceptible to powdery mildew.",
+   "one_liner": "The almost thornless sweet yellow",
+   "refs": [
+    "https://www.rhs.org.uk/plants/306024/ribes-uva-crispa-easycrisp-lady-sun-d/details"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "yellow",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "early-green-haire",
+   "name": "Early Green Haire",
+   "aliases": [
+    "Grüne Deutsche"
+   ],
+   "summary": "Old English green gooseberry, very sweet and aromatic.",
+   "description": "An old gooseberry found in England around 1830, of unknown parentage. It bears small to medium green berries with a very sweet, aromatic flavor, ripening mid- to late season. The bush has medium thorns, often in twos or threes, and is moderately susceptible to powdery mildew.",
+   "one_liner": "The very sweet green heirloom from the 1830s",
+   "refs": [
+    "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_strauchbeerenobst_2002.pdf"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "green",
+   "tags": [
+    "European"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "gunner",
+   "name": "Gunner",
+   "aliases": [],
+   "summary": "Late mid-season English gooseberry with very large mid-green berries.",
+   "description": "An English dessert and exhibition gooseberry. It ripens mid- to late season, with very large mid-green berries borne prolifically. The bush is large and somewhat spreading.",
+   "one_liner": "The late giant green for dessert and showing",
+   "refs": [
+    "https://www.chrisbowers.co.uk/category/gooseberries/"
+   ],
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "green",
+   "tags": [
+    "European"
+   ],
+   "breeder": null,
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-19"
   }
  ],
  "listings": [
