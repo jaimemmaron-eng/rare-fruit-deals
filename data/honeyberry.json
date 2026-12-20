@@ -1,18 +1,19 @@
 {
  "fruit": "honeyberry",
- "updated": "2026-12-08",
+ "updated": "2026-12-20",
  "scope": "Named honeyberry / haskap (Lonicera caerulea) cultivars, shippable to Annandale, NJ (zone 6b/7a). Nearly all need a second variety that blooms at the same time, so each variety is tagged early or late bloomer where sellers agree. In zone 6–7, late bloomers (the Boreal series and the Japanese types from Maxine Thompson) usually do better; early bloomers like Tundra and Indigo Gem can open too soon and get caught by late freezes. Names overlap: Berry Blue = Czech #17 = Berry Smart Blue; Yezberry Solo = Kapu; Yezberry Maxie = Kuchi.",
  "last_run": {
-  "date": "2026-12-08",
-  "summary": "Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella.",
+  "date": "2026-12-20",
+  "summary": "Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan.",
   "gaps": [
-   "agroatlas.ru and tutifruti.sk could not be opened tonight",
-   "Still to research: Lebedushka, Volkhova, Moskovskaya 23, Chulymskaya, Viola, Gerda, Bakcharskaya, Volshebnitsa, Chelyabinka, Brązowa, Czarna, Lawina, Ruth, Larisa"
+   "Bloom timing (early/late) not documented for any of tonight's additions; left null.",
+   "Several Russian entries rely on agronom.info, a register-style catalogue with some inconsistencies; Berel and Gerda skipped because its breeder data conflicted with other sources.",
+   "Not yet added, need better sources: Kalinka, Sinoglazka, Myberry Sweet, Ivushka, Kapel, Berel, Gerda, Rassvet, Lavina, Svitank."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella"
+   "Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan"
   ]
  },
  "history_log": [
@@ -40,7 +41,8 @@
   "Nov 9: Back in stock at Stark Bro's Nurseries: Boreal Blizzard $21.99, Borealis $21.99; Back in stock at Weaver Family Farms Nursery: Aurora $39.99; Price changes at One Green World: Tundra $21.95 → $24.95, Honey Bee $21.95 → $24.95, Cinderella $21.95 → $24.95",
   "Nov 19: Back in stock at Restoring Eden: Blue Moon $24.99",
   "Nov 26: Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora; Added Kaido as an alias of Yezberry Honey Bunch",
-  "Dec 8: Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella"
+  "Dec 8: Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella",
+  "Dec 20: Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan"
  ],
  "sources": {
   "directories": [
@@ -80,7 +82,8 @@
    "Berries Unlimited: Blue Cloud and WildTreasure product pages not yet read (category page only, Nov 7).",
    "Grimm's Gardens and Nature Hills: all honeyberry pages out of stock Nov 7; recheck prices when back (Nature Hills prices not shown).",
    "Plant Addicts: other honeyberry varieties on https://plantaddicts.com/edible-plants/fruit-producing-plants/honeyberry/ not yet read.",
-   "Honeyberry USA: 'Czech #17 (Berry Smart Blue)' honeyberry listed $25, not on file"
+   "Honeyberry USA: 'Czech #17 (Berry Smart Blue)' honeyberry listed $25, not on file",
+   "Promesse de Fleurs (IE/EU): 'Fialka' and 'Kalinka' listed, not on file; EU seller, likely no US shipping"
   ]
  },
  "nurseries": [
@@ -2191,6 +2194,343 @@
    "tags": [],
    "fruit": "honeyberry",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "polar-jewel",
+   "name": "Polar Jewel",
+   "aliases": [],
+   "summary": "Very hardy haskap with sweet, oblong navy-blue berries.",
+   "description": "A haskap sold in Canada as a pollinator for Tundra and Borealis. It bears sweet, fleshy, oblong navy-blue berries that ripen early, in June. The bush grows about 1.5 to 2 m tall, is very cold-hardy (rated to zone 2 or 3), and crops best with a second variety nearby.",
+   "one_liner": "The very hardy pollinator for Tundra and Borealis",
+   "refs": [
+    "https://www.nvknurseries.com/plant/Haskap-Polar-Jewel",
+    "https://qscaping.com/20000011/Plant/28971/Polar_Jewel_Honeyberry"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "pavlovskaya",
+   "name": "Pavlovskaya",
+   "aliases": [],
+   "summary": "Russian mid-season honeyberry from the Pavlovsk station that holds its berries.",
+   "description": "A Russian variety from the Vavilov Institute (VIR), registered in 2000. Its dark-blue, elongated berries average about 1.2 g and are sour-sweet with slight bitterness, ripening mid-season in late June and holding on the bush with little drop. The compact bush grows about 1.5 m tall, is reported to be little troubled by disease, and is self-sterile, so it needs a partner such as Blue Bird or Tomichka.",
+   "one_liner": "The mid-season Russian one that keeps its berries on the bush",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-pavlovskaya-70082.html",
+    "https://agroatlas.ru/en/content/cultural/Lonicera_K/index.html"
+   ],
+   "breeder": {
+    "name": "N.I. Vavilov All-Russian Institute of Plant Genetic Resources (VIR)",
+    "kind": "university",
+    "short": "VIR"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "fialka",
+   "name": "Fialka",
+   "aliases": [],
+   "summary": "Russian honeyberry with tangy, elongated berries on a small bush.",
+   "description": "A Russian variety developed in the 1980s and listed among the most popular Russian honeysuckles. Its elongated berries of about 1 g are tangy, fruity and sweet, on a slow-growing bush about 1.3 m tall. It is very cold-hardy and only weakly self-fertile, so plant two varieties together.",
+   "one_liner": "The compact Russian one for small gardens",
+   "refs": [
+    "https://www.promessedefleurs.ie/fruit-trees/fruit-trees-a-to-z/lonicera-caerulea-var-kamtschatica-kamtschatica-fialka.html",
+    "https://agroatlas.ru/en/content/cultural/Lonicera_K/index.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "strezhevchanka",
+   "name": "Strezhevchanka",
+   "aliases": [],
+   "summary": "Large-berried early Siberian honeyberry from Bakchar, registered 2017.",
+   "description": "A Siberian variety from the Bakchar station in the Tomsk region, registered in Russia in 2017. Its large berries of about 1.8 to 2.7 g are sweet with a slight sourness and ripen early, borne at the shoot tips for easy picking. The vigorous, spreading bush reaches about 1.8 m, is very cold-hardy and reported disease-resistant, and is self-sterile, so it needs another variety for pollination.",
+   "one_liner": "The big-berried early Siberian one that's easy to pick",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-strezhevchanka-70083.html"
+   ],
+   "breeder": {
+    "name": "Bakcharskoe (Bakchar northern horticulture station), Tomsk region",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "bakcharskaya-yubileynaya",
+   "name": "Bakcharskaya Yubileynaya",
+   "aliases": [
+    "Bakcharskaya Anniversary",
+    "Bakchar Jubilee"
+   ],
+   "summary": "Early Siberian honeyberry with well-rated, elongated berries.",
+   "description": "A Siberian variety from the Bakchar station, registered in 2013; the name means Bakchar Jubilee. Its elongated dark-purple berries of about 1.4 to 1.8 g are sour-sweet with a hint of bitterness, ripen early and hang in compact clusters without shedding. The dense bush grows about 1.5 m tall, is very cold-hardy, and crops best with pollinators such as Vostorg or Bakcharsky Velikan.",
+   "one_liner": "The early Siberian one that doesn't drop its berries",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-bakcharskaya-anniversary-70128.html"
+   ],
+   "breeder": {
+    "name": "Bakcharskoe (Bakchar northern horticulture station), Tomsk region",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "altair",
+   "name": "Altair",
+   "aliases": [],
+   "summary": "Very cold-hardy Russian honeyberry with sweet, firm berries.",
+   "description": "A Russian variety from the Vavilov Institute (VIR), registered in 2002. It bears sweet, firm berries on a compact bush about 1.2 to 1.5 m tall that is easy to harvest. Its main strength is winter hardiness, reported to about -45 °C.",
+   "one_liner": "The compact, very hardy Russian one with sweet berries",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-altair-70181.html"
+   ],
+   "breeder": {
+    "name": "N.I. Vavilov All-Russian Institute of Plant Genetic Resources (VIR)",
+    "kind": "university",
+    "short": "VIR"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "lazurit",
+   "name": "Lazurit",
+   "aliases": [],
+   "summary": "Early South Ural honeyberry rated well for taste.",
+   "description": "A variety from the South-Ural fruit research institute in Chelyabinsk. In trials its berries averaged about 0.9 g (up to 1.6 g), scored 4.5 of 5 for taste with a sour note, and ripened early, in mid-June. It was the highest-yielding of the institute's varieties in that trial.",
+   "one_liner": "The early South Ural one with the best yields in its trial",
+   "refs": [
+    "https://www.asau.ru/files/vestnik/2019/5/036-039.pdf"
+   ],
+   "breeder": {
+    "name": "South-Ural Research Institute of Fruit, Vegetable and Potato Growing",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "lenita",
+   "name": "Lenita",
+   "aliases": [],
+   "summary": "Early South Ural honeyberry with sour-sweet berries that hold well.",
+   "description": "A variety from the South-Ural fruit research institute in Chelyabinsk. In trials its berries averaged about 0.8 g, were sour-sweet and well rated for taste, and ripened early, in mid-June, with little dropping from the bush.",
+   "one_liner": "The early South Ural one that holds its berries",
+   "refs": [
+    "https://www.asau.ru/files/vestnik/2019/5/036-039.pdf"
+   ],
+   "breeder": {
+    "name": "South-Ural Research Institute of Fruit, Vegetable and Potato Growing",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "izyuminka",
+   "name": "Izyuminka",
+   "aliases": [
+    "Izuminka"
+   ],
+   "summary": "Early South Ural honeyberry with sweet-sour berries.",
+   "description": "A variety from the South-Ural fruit research institute in Chelyabinsk; the name means little raisin. In trials its berries averaged about 0.9 g (up to 1.4 g), were sweet-sour and well rated for taste, and ripened early, in mid-June, though they drop more readily than some.",
+   "one_liner": "The Izyuminka selection we're still learning about",
+   "refs": [
+    "https://www.asau.ru/files/vestnik/2019/5/036-039.pdf"
+   ],
+   "breeder": {
+    "name": "South-Ural Research Institute of Fruit, Vegetable and Potato Growing",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "volshebnitsa",
+   "name": "Volshebnitsa",
+   "aliases": [],
+   "summary": "Early South Ural honeyberry whose berries don't drop.",
+   "description": "A variety from the South-Ural fruit research institute in Chelyabinsk; the name means sorceress. In trials its berries averaged about 0.8 g (up to 1.5 g), were sweet-sour, and ripened early, in mid-June, with no dropping from the bush recorded.",
+   "one_liner": "The early South Ural one whose berries stay on the bush",
+   "refs": [
+    "https://www.asau.ru/files/vestnik/2019/5/036-039.pdf"
+   ],
+   "breeder": {
+    "name": "South-Ural Research Institute of Fruit, Vegetable and Potato Growing",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "bazhovskaya",
+   "name": "Bazhovskaya",
+   "aliases": [],
+   "summary": "Early South Ural honeyberry with small, sour berries.",
+   "description": "A variety from the South-Ural fruit research institute in Chelyabinsk. In trials it gave good yields of small berries, about 0.7 g, with a sour taste, ripening early in mid-June.",
+   "one_liner": "The early, productive South Ural one for sour-fruit fans",
+   "refs": [
+    "https://www.asau.ru/files/vestnik/2019/5/036-039.pdf"
+   ],
+   "breeder": {
+    "name": "South-Ural Research Institute of Fruit, Vegetable and Potato Growing",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "gzhelka",
+   "name": "Gzhelka",
+   "aliases": [],
+   "summary": "Moscow-bred honeyberry with sweet-sour berries and no bitterness.",
+   "description": "A Russian variety from the Moscow region, bred at the Central Botanic Garden. Its medium berries, about 2.5 cm long and 1 g, are sweet-sour with no bitterness and drop little. The bush grows up to about 1.7 m and yields up to about 2 kg.",
+   "one_liner": "The Moscow-bred one with no bitter aftertaste",
+   "refs": [
+    "https://isentsov.blogspot.com/2015/06"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "viliga",
+   "name": "Viliga",
+   "aliases": [],
+   "summary": "Moscow-bred honeyberry with long, sweet-sour berries on a tall bush.",
+   "description": "A Russian variety from the Moscow region, bred at the Central Botanic Garden. It bears big berries about 3 cm long and 1.2 g, sweet-sour and slightly astringent with thin skin, on a tall bush of 2 m or more yielding about 2.4 kg.",
+   "one_liner": "The tall Moscow-bred one with long berries",
+   "refs": [
+    "https://isentsov.blogspot.com/2015/06"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "lanjingling",
+   "name": "Lanjingling",
+   "aliases": [],
+   "summary": "Chinese haskap with large, firm berries and little bitterness.",
+   "description": "One of the first two blue honeysuckle varieties registered nationally in China, released by Northeast Agricultural University. It has large, relatively firm berries with negligible bitterness.",
+   "one_liner": "The large, firm Chinese one with almost no bitterness",
+   "refs": [
+    "https://agris.fao.org/search/en/records/65df87d290674e46e653e00f"
+   ],
+   "breeder": {
+    "name": "Northeast Agricultural University (China)",
+    "kind": "university",
+    "short": "NEAU"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "wulan",
+   "name": "Wulan",
+   "aliases": [],
+   "summary": "High-yielding Chinese haskap with aromatic, well-flavored berries.",
+   "description": "One of the first two blue honeysuckle varieties registered nationally in China, released by Northeast Agricultural University. It is high-yielding, with berries of excellent flavor and strong aroma.",
+   "one_liner": "The high-yielding Chinese one with strong aroma",
+   "refs": [
+    "https://agris.fao.org/search/en/records/65df87d290674e46e653e00f"
+   ],
+   "breeder": {
+    "name": "Northeast Agricultural University (China)",
+    "kind": "university",
+    "short": "NEAU"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2026-12-20"
   }
  ],
  "listings": [
