@@ -1,22 +1,19 @@
 {
  "fruit": "cornelian",
- "updated": "2026-12-09",
+ "updated": "2026-12-21",
  "scope": "Named cornelian cherry (Cornus mas) cultivars grown for fruit, shippable to Annandale, NJ (zone 6b/7a; the species is hardy to zone 4). Unnamed seedlings and ornamental leaf-color forms (Variegata, Tricolor, Aurea, Golden Glory, Saffron Sentinel) are left out. US sellers mostly use trademark names for the Ukrainian cultivars (Pioneer = Lukianivskyi, Sunrise = Marina, Red Star = Vydubetskyi, Yellow = Yantarnyi), so the same tree shows up under both names. Plant two different cultivars for a good crop.",
  "last_run": {
-  "date": "2026-12-09",
-  "summary": "Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum. Schumener and Pancharevo from Bulgaria. Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines. Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan.",
+  "date": "2026-12-21",
+  "summary": "Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz.",
   "gaps": [
-   "Further named cultivars seen but not added for lack of description or clear identity: Bulgarien/Bulgarico (possibly one cultivar under two spellings), Pancharevsky, Matador, Cornmas, Öszi Tüz, Ntoulia 1 and 2, Vytivka Svitlany, Bo 2034, Ak-Zogal, Armudi-Zogal.",
-   "harvester.nas.gov.ua (Ukrainian paper on a new ultra-early cultivar) was blocked by bot protection; cultivar name not confirmed.",
-   "No US nursery found selling any of tonight's additions."
+   "harvester.nas.gov.ua blocked by bot protection (used DOAJ record instead)",
+   "Named but undescribed cultivars skipped: Ak-Zogal, Armudi-Zogal (Azerbaijan), Mriia Shaidarovoi, Sokolyne, Kozerog, Bolgarskyi (Ukraine), Ruzyňský, Ekotišnovský (Czech), Czarny (Poland), Bo 2034 / Bo 20345 (Slovakia)",
+   "Bulgarico vs 'Bulgarien' and Pancharevsky vs Pancharevo identities unconfirmed"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum",
-   "Schumener and Pancharevo from Bulgaria",
-   "Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines",
-   "Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan"
+   "Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz"
   ]
  },
  "history_log": [
@@ -45,7 +42,8 @@
   "Nov 16: no changes at the 1 nurseries checked",
   "Nov 19: no changes at the 1 nurseries checked",
   "Nov 27: Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file",
-  "Dec 9: Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum; Schumener and Pancharevo from Bulgaria; Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines; Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan"
+  "Dec 9: Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum; Schumener and Pancharevo from Bulgaria; Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines; Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan",
+  "Dec 21: Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz"
  ],
  "sources": {
   "directories": [
@@ -1442,6 +1440,317 @@
    "notes": [],
    "fruit": "cornelian",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "matador",
+   "name": "Matador",
+   "aliases": [],
+   "summary": "Early French selection with large round red fruit.",
+   "description": "An early-maturing selection from Pépinières Minier in Angers, France, introduced to the trade in 2007. Its large, round, red fruit ripens from late August into September, and it grows as a spreading shrub or small tree of 3–5 m; a Polish nursery catalogue describes it as very frost-tolerant and tolerant of urban air pollution.",
+   "one_liner": "The early French one with large round fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-h-m/",
+    "https://e-katalogroslin.pl/pdf/8197,deren-jadalny-matador_cornus-mas-matador"
+   ],
+   "breeder": {
+    "name": "Pépinières Minier (Angers, France)",
+    "kind": "breeder",
+    "short": "Minier"
+   },
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Red",
+    "Early"
+   ],
+   "color": "red",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "prikubansky",
+   "name": "Prikubansky",
+   "aliases": [
+    "Prikubanskiy",
+    "Prikubanskii"
+   ],
+   "summary": "Russian mid-season cultivar with dark red, sweet-sour fruit.",
+   "description": "Bred in 2004 at Kuban State Agrarian University in southern Russia and listed in the Russian State Register. Mid-season, with dark red, elongated pear-shaped fruit of about 5–6 g and sweet-sour, juicy flesh; the stone is large. A medium-sized plant with drooping branches, described as winter-hardy in central Russia without cover.",
+   "one_liner": "The Russian register cultivar hardy enough for central Russia",
+   "refs": [
+    "https://azbyka.ru/garden/kizil/",
+    "https://www.sotki.ru/sad_ogorod/article/kizil-yuzhanin-v-sredney-polose-4358?print=1"
+   ],
+   "breeder": {
+    "name": "Kuban State Agrarian University (Russia)",
+    "kind": "university",
+    "short": "Kuban SAU"
+   },
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Dark red"
+   ],
+   "color": "red",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "artemy",
+   "name": "Artemy",
+   "aliases": [
+    "Artemii",
+    "Artemiy"
+   ],
+   "summary": "Late Russian cultivar with large dark red fruit and a small stone.",
+   "description": "A Russian cultivar entered in the State Register in 2017. Late-ripening, with dark red, small-bottle-shaped fruit averaging about 6 g; the flesh is dense and juicy and the very small stone separates easily. Slow-growing, with a round, dense crown.",
+   "one_liner": "The late one with a tiny stone that pulls free",
+   "refs": [
+    "https://azbyka.ru/garden/kizil/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Dark red"
+   ],
+   "color": "red",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "nastya",
+   "name": "Nastya",
+   "aliases": [
+    "Nastia"
+   ],
+   "summary": "Early Russian cultivar with bright red, drop-shaped fruit.",
+   "description": "A Russian cultivar from 2017. Early-ripening, with bright red, drop-shaped fruit averaging about 5 g, juicy flesh and a small stone. Slow-growing, with a medium-dense oval crown.",
+   "one_liner": "The early Russian one with bright red drop-shaped fruit",
+   "refs": [
+    "https://azbyka.ru/garden/kizil/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Red",
+    "Early"
+   ],
+   "color": "red",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "samokhvalovsky",
+   "name": "Samokhvalovsky",
+   "aliases": [
+    "Samokhvalovskiy",
+    "Samokhvalovskii"
+   ],
+   "summary": "Russian mid-season cultivar with large, almost black fruit.",
+   "description": "A Russian cultivar entered in the State Register in 2017. Mid-season, with large, almost black fruit of up to 7.6 g, often pear-shaped, with black, juicy but somewhat firm flesh; the large stone separates poorly. A medium-height tree with a dense oval crown.",
+   "one_liner": "The near-black one with the biggest fruit of the Russian set",
+   "refs": [
+    "https://azbyka.ru/garden/kizil/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Near-black"
+   ],
+   "color": "dark",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "solnechny",
+   "name": "Solnechny",
+   "aliases": [
+    "Solnechnyi",
+    "Solnechnyy"
+   ],
+   "summary": "Early Russian yellow-fruited cultivar.",
+   "description": "A Russian yellow-fruited cultivar entered in the State Register in 2017; the name means “sunny”. Early-ripening, with oval yellow fruit averaging about 4 g, tender juicy flesh and a small stone that separates easily. A low tree with a medium-dense pyramidal crown.",
+   "one_liner": "The early yellow one with tender, juicy fruit",
+   "refs": [
+    "https://azbyka.ru/garden/kizil/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Yellow fruit",
+    "Early"
+   ],
+   "color": "yellow",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "vytivka-svitlany",
+   "name": "Vytivka Svitlany",
+   "aliases": [
+    "Vutivka Svitlanu"
+   ],
+   "summary": "Very early Ukrainian cultivar with red to dark red fruit.",
+   "description": "A Ukrainian cultivar described in 2023 by Antonina Ilyinska and Svitlana Klymenko of the M.M. Gryshko National Botanical Garden in Kyiv, selected from seed. It has a very early ripening time, with red or dark red, oval, somewhat elongated fruit that is juicy, sweet-sour and slightly tart with a delicate aroma.",
+   "one_liner": "The very early Kyiv selection that opens the season",
+   "refs": [
+    "https://doaj.org/article/635ca63baa184dd38dbf88a8659ff1f3",
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-s-z/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Not the same listing as Svitlana (U-26); sources treat it as a separate cultivar."
+   ],
+   "tags": [
+    "Red",
+    "Early"
+   ],
+   "color": "red",
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "bulgarico",
+   "name": "Bulgarico",
+   "aliases": [],
+   "summary": "Bulgarian large-fruited cultivar ripening in late August.",
+   "description": "A Bulgarian cultivar listed by BOKU Vienna's Dirndl research pages for its large, heavy fruit. Early-ripening for a large-fruited type, at the end of August.",
+   "one_liner": "The big Bulgarian one that ripens ahead of Jolico",
+   "refs": [
+    "https://boku.ac.at/fileadmin/data/H03000/H79000/PBU/Dirndl/subsubpage_3_1_Ausgewaehlte_Sorten_von_Cornus_mas_mit_internationalem_Ursprung.pdf",
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Trees and Shrubs Online lists a 'Bulgarien' (large fruit like Jolico but earlier, mid to late August) that is probably the same plant; not confirmed."
+   ],
+   "tags": [
+    "Early"
+   ],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "pancharevsky",
+   "name": "Pancharevsky",
+   "aliases": [
+    "Pancharevskiy",
+    "Pancharivskyi tsylindrychnyi"
+   ],
+   "summary": "Bulgarian 1985 cultivar with cylindrical fruit.",
+   "description": "A Bulgarian cultivar registered in 1985, with cylindrical fruit. Trees and Shrubs Online notes that it is described differently from the similarly named 'Pancharevo'.",
+   "one_liner": "The Pancharevsky selection we're still learning about",
+   "refs": [
+    "https://www.inhort.pl/files/journal_pdf/journal_2004spec2/full2004-6Aspec.pdf",
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "cornmas",
+   "name": "Cornmas",
+   "aliases": [],
+   "summary": "Early-ripening Danish selection.",
+   "description": "A Danish selection noted for early ripening, in mid-August.",
+   "one_liner": "The early Danish one",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [
+    "Early"
+   ],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "pavlusha",
+   "name": "Pavlusha",
+   "aliases": [],
+   "summary": "New large-fruited cultivar from the Nikitsky Botanical Garden, Crimea.",
+   "description": "A recent cultivar bred at the Nikitsky Botanical Garden in Crimea. Its large fruit is described as having high taste and commercial quality, and it is recommended for commercial orchards in southern regions.",
+   "one_liner": "The large-fruited Nikitsky selection for warm regions",
+   "refs": [
+    "https://boolt.elpub.ru/jour/article/jats/185"
+   ],
+   "breeder": {
+    "name": "Nikitsky Botanical Garden (Crimea)",
+    "kind": "university",
+    "short": "Nikitsky"
+   },
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "ntoulia-1",
+   "name": "Ntoulia 1",
+   "aliases": [],
+   "summary": "Greek selection from northern Greece.",
+   "description": "A Greek selection made in 2011 from seed in northern Greece. Upright in habit but not vigorous.",
+   "one_liner": "The Ntoulia 1 selection we're still learning about",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "ntoulia-2",
+   "name": "Ntoulia 2",
+   "aliases": [],
+   "summary": "Greek selection with smaller, phenol-rich fruit.",
+   "description": "A Greek selection made in 2011 from the same seed batch as 'Ntoulia 1'. Upright and less prolific, with smaller fruit that is higher in antioxidants and phenols.",
+   "one_liner": "The small-fruited Greek one richest in antioxidants",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "oszi-tuz",
+   "name": "Őszi Tűz",
+   "aliases": [
+    "Öszi Tüz",
+    "Oszi Tuz",
+    "Autumn Fire"
+   ],
+   "summary": "Hungarian cultivar registered in 2002.",
+   "description": "A Hungarian cultivar registered in 2002; the name means “Autumn Fire”.",
+   "one_liner": "The Őszi Tűz selection we're still learning about",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-n-r/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2026-12-21"
   }
  ],
  "listings": [
