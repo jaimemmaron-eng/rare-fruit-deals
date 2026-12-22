@@ -1,19 +1,20 @@
 {
  "fruit": "asianpear",
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "scope": "Named Asian pear cultivars (Pyrus pyrifolia, P. bretschneideri and Asian-type hybrids such as Juicy Jewel) shippable to Annandale, NJ (zone 6b/7a). Trees grafted on callery pear (Pyrus calleryana, invasive in NJ) are left out, and so are Asian × European crosses sold as such (Maxie) and multi-variety combo trees. Most Asian pears need a second variety that blooms at the same time; known bad pairs are Nijisseiki × Kikusui, Shinsui × Kikusui, Hosui × Niitaka and Kosui × Shinsui, and Niitaka can't pollinate others.",
  "last_run": {
-  "date": "2026-12-10",
-  "summary": "Catalog deep dive added 14 Asian pears: Korean Mansoo, Wonhwang, Sweet Cost and Shingo. Japanese Kanta, Natsushizuku, Oushuu, Hokushin, Hougetsu, Yasato and Ishiiwase. And Pennsylvania-selected Asio 1 (Asaju), Asio 4 (SuSan) and Asio 5.",
+  "date": "2026-12-22",
+  "summary": "Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae. Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui.",
   "gaps": [
-   "Manpungbae skipped: only fruit weight and sugar found, no skin type; Seigyoku still undescribed (Burnt Ridge scionwood only); Huangguan, Dangshan Su, Hanareum and Shinil still need a readable English source; Ishiiwase origin and ripening time not yet sourced."
+   "Skin type not documented for Hatsumaru and Narumi in sources opened",
+   "Hwa Hong, Bong Ri, Shinsei, Narumi and Yeongsan Bae rest on a single source each",
+   "Chinese cultivars (Cuiguan, Korla Fragrant, Dangshan Su) not researched tonight"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 14 Asian pears: Korean Mansoo, Wonhwang, Sweet Cost and Shingo",
-   "Japanese Kanta, Natsushizuku, Oushuu, Hokushin, Hougetsu, Yasato and Ishiiwase",
-   "And Pennsylvania-selected Asio 1 (Asaju), Asio 4 (SuSan) and Asio 5"
+   "Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae",
+   "Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui"
   ]
  },
  "history_log": [
@@ -41,7 +42,8 @@
   "Nov 16: Sold out at One Green World: Yoinashi",
   "Nov 19: no changes at the 1 nurseries checked",
   "Nov 28: Catalog deep dive added 14 Asian pears: Japanese Akizuki, Nansui, Gold Nijisseiki, Okusankichi, Yakumo, Kumoi, Choju, Shuurei, Syuugyoku and Shinsetsu, and Korean Whangkeumbae, Chuwhangbae, Hwasan and Gamcheonbae",
-  "Dec 10: Catalog deep dive added 14 Asian pears: Korean Mansoo, Wonhwang, Sweet Cost and Shingo; Japanese Kanta, Natsushizuku, Oushuu, Hokushin, Hougetsu, Yasato and Ishiiwase; And Pennsylvania-selected Asio 1 (Asaju), Asio 4 (SuSan) and Asio 5"
+  "Dec 10: Catalog deep dive added 14 Asian pears: Korean Mansoo, Wonhwang, Sweet Cost and Shingo; Japanese Kanta, Natsushizuku, Oushuu, Hokushin, Hougetsu, Yasato and Ishiiwase; And Pennsylvania-selected Asio 1 (Asaju), Asio 4 (SuSan) and Asio 5",
+  "Dec 22: Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae; Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui"
  ],
  "sources": {
   "directories": [
@@ -705,7 +707,10 @@
     "Japanese",
     "Russet"
    ],
-   "aliases": [],
+   "aliases": [
+    "Haeng Soo",
+    "Haengsu"
+   ],
    "summary": "Small to medium, very juicy and sweet; early.",
    "description": "A Japanese release from 1959 (Kikusui × Wasekozo). Small to medium, golden-tan, very juicy, high-sugar low-acid fruit ripening mid-August; keeps about 2 months. Susceptible to fire blight. Pollinize with Hosui, Chojuro or Nijisseiki (not Shinsui).",
    "breeder": null,
@@ -726,7 +731,10 @@
     "Japanese",
     "Russet"
    ],
-   "aliases": [],
+   "aliases": [
+    "Shin Soo",
+    "Sinsu"
+   ],
    "summary": "Very early, sweet and crisp; short storage.",
    "description": "A Japanese release from 1965 (Kikusui × Kimizukawase). Small to medium golden-brown russet, crisp and sweet, among the first to ripen; short shelf life. Pollinize with Nijisseiki or Chojuro; not Kosui or Kikusui.",
    "breeder": null,
@@ -1928,6 +1936,286 @@
    "poor_pollinizer": true,
    "fruit": "asianpear",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "chikusui",
+   "name": "Chikusui",
+   "aliases": [],
+   "summary": "Early, very sweet russet Japanese pear with strong black spot resistance.",
+   "description": "Bred at Japan's Fruit Tree Research Station from a 1970 cross of Hosui and Hakko and named in 1988. The early-ripening fruit (about 250-300 g, similar to Kosui) has orange-brown russet skin, very juicy flesh, high sugar and low acid, ripening about a month before Hosui. The tree has medium vigor, is strongly disease-resistant to black spot, needs a pollinizer such as Kosui or Shinsui, and keeps only about a week at room temperature.",
+   "one_liner": "The early, sweet russet that shrugs off black spot",
+   "refs": [
+    "https://patents.google.com/patent/USPP7758",
+    "https://www.jstage.jst.go.jp/article/jsbbs/66/1/66_46/_html/-char/en"
+   ],
+   "breeder": {
+    "name": "Fruit Tree Research Station, MAFF (Japan)",
+    "kind": "university",
+    "short": "NIFTS Japan"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese",
+    "Russet"
+   ],
+   "skin": "russet",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "hakko",
+   "name": "Hakko",
+   "aliases": [],
+   "summary": "Early, juicy green-skinned Japanese pear from Yakumo x Kosui.",
+   "description": "A Japanese pear from a cross of Yakumo and Kosui, released in the early 1970s and later a parent of Chikusui. The medium-large, round to flattened fruit has yellowish-green skin that marks easily and sweet, juicy flesh with excellent texture. It is early-ripening (about with Kosui), blooms mid to late season, is susceptible to fire blight, and has poor to medium storage life.",
+   "one_liner": "The early green-skinned pear that ripens with Kosui",
+   "refs": [
+    "https://dpird-web.matrix.squiz.cloud/agriculture/horticulture/pomes/other/nashi/hakko",
+    "https://www.jstage.jst.go.jp/article/jsbbs/66/1/66_46/_html/-char/en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese",
+    "Smooth skin"
+   ],
+   "skin": "smooth",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "shinsei",
+   "name": "Shinsei",
+   "aliases": [],
+   "summary": "Mid-late, high-sugar Japanese pear with partly russeted skin.",
+   "description": "A patented Japanese pear from 1984, bred from Suisei x Shinko. The medium, oblate-conic fruit has partly russeted skin like Kosui, high sugar and low acid, and good to excellent eating quality. It blooms very early, needs a pollinizer such as Ya Li, ripens mid to late season after Hosui, and stores well.",
+   "one_liner": "The late-season sweet russet that stores well",
+   "refs": [
+    "https://dpird-web.matrix.squiz.cloud/agriculture/horticulture/pomes/other/nashi/shinsei"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese",
+    "Russet"
+   ],
+   "skin": "russet",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "hwa-hong",
+   "name": "Hwa Hong",
+   "aliases": [
+    "Hwahong"
+   ],
+   "summary": "Large, smooth-skinned Korean pear from Nijisseiki x Ya Li.",
+   "description": "Bred in Korea in 1941 from a cross of the Japanese Nijisseiki and the Chinese Ya Li. The large, pointed pear-shaped fruit has thin, smooth greenish-yellow skin and sweet, tender, juicy white flesh. The tree is vigorous, spreading and heavy-bearing with a high chilling need; it is not self-fertile, ripens mid-season near Niitaka, and has medium storage life.",
+   "one_liner": "The big smooth-skinned Korean pear with Ya Li in its blood",
+   "refs": [
+    "https://dpird-web.matrix.squiz.cloud/agriculture/horticulture/pomes/other/nashi/hwa-hong"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "korean",
+   "tags": [
+    "Korean",
+    "Smooth skin"
+   ],
+   "skin": "smooth",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "bong-ri",
+   "name": "Bong Ri",
+   "aliases": [
+    "Bongri"
+   ],
+   "summary": "Late, very aromatic russet Korean pear from Nijisseiki x Ya Li.",
+   "description": "A Korean pear from 1941, crossing the Japanese Nijisseiki with the Chinese Ya Li. The ovate to pear-shaped fruit has thick, tough brown russet skin and sweet, very aromatic white flesh that is somewhat coarse. The vigorous, upright, productive tree has a high chilling need, blooms early with abundant pollen, and ripens late, before Okusankichi.",
+   "one_liner": "The late, very aromatic Korean russet",
+   "refs": [
+    "https://dpird-web.matrix.squiz.cloud/agriculture/horticulture/pomes/other/nashi/bongri"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "korean",
+   "tags": [
+    "Korean",
+    "Russet"
+   ],
+   "skin": "russet",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "hatsumaru",
+   "name": "Hatsumaru",
+   "aliases": [],
+   "summary": "Very early Japanese pear that ripens weeks before Kosui.",
+   "description": "Released by Japan's NARO in 2014 from a 1993 cross of Chikusui and Tsukuba 43. It is very early-ripening, about a week before Chikusui and three weeks before Kosui, with medium fruit (about 300 g) and somewhat lower sugar. It is disease-resistant to black spot and needs a compatible pollinizer.",
+   "one_liner": "The very early pear that ripens before almost all others",
+   "refs": [
+    "https://www.jstage.jst.go.jp/article/naroj/2020/4/2020_41/_article/-char/en",
+    "https://www.jstage.jst.go.jp/article/jsbbs/66/1/66_46/_html/-char/en"
+   ],
+   "breeder": {
+    "name": "National Institute of Fruit Tree Science, NARO (Japan)",
+    "kind": "university",
+    "short": "NIFTS Japan"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese"
+   ],
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "rinka",
+   "name": "Rinka",
+   "aliases": [],
+   "summary": "Early russet Japanese pear, larger than Kosui, resistant to black spot.",
+   "description": "Released by Japan's National Institute of Fruit Tree Science in 2013 from a cross of a Hosui x Osa-Nijisseiki seedling with Akiakari. The early-ripening russet fruit is large (about 450 g, bigger than Kosui), with sugar a little below Kosui, and ripens a couple of days after it. It is disease-resistant to black spot, sets fewer fruitlets per cluster, and needs a compatible pollinizer.",
+   "one_liner": "The early russet that's bigger than Kosui and needs less thinning",
+   "refs": [
+    "https://www.jstage.jst.go.jp/article/naroj/2020/3/2020_1/_article/-char/en",
+    "https://www.jstage.jst.go.jp/article/jsbbs/66/1/66_46/_html/-char/en"
+   ],
+   "breeder": {
+    "name": "National Institute of Fruit Tree Science, NARO (Japan)",
+    "kind": "university",
+    "short": "NIFTS Japan"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese",
+    "Russet"
+   ],
+   "skin": "russet",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "narumi",
+   "name": "Narumi",
+   "aliases": [
+    "Nashi Tsukuba 57"
+   ],
+   "summary": "Self-fertile Japanese pear ripening with Hosui, with larger fruit.",
+   "description": "Released by Japan's NARO in 2015 (trial name Nashi Tsukuba 57) from a cross of two Hosui-derived seedlings. It is self-fertile, ripens mid-season with Hosui, and bears large fruit (about 530 g) with sugar and firmness similar to Hosui. It is disease-resistant to black spot but susceptible to scab.",
+   "one_liner": "The self-fertile one that ripens with Hosui",
+   "refs": [
+    "https://www.jstage.jst.go.jp/article/naroj/2021/7/2021_29/_article/-char/en"
+   ],
+   "breeder": {
+    "name": "National Institute of Fruit Tree Science, NARO (Japan)",
+    "kind": "university",
+    "short": "NIFTS Japan"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese"
+   ],
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "osa-nijisseiki",
+   "name": "Osa Nijisseiki",
+   "aliases": [
+    "Osanijisseiki",
+    "Osa-Nijisseiki"
+   ],
+   "summary": "Self-fertile natural mutant of Nijisseiki from Tottori.",
+   "description": "A natural mutant of Nijisseiki found in Tottori Prefecture, Japan, and the first self-fertile Japanese pear cultivar. Its fruit and tree match Nijisseiki, with green smooth skin, but like its parent it is susceptible to black spot. It has been widely used as a breeding parent for self-fertile pears.",
+   "one_liner": "The self-fertile Twentieth Century, if you only have room for one tree",
+   "refs": [
+    "https://www.jstage.jst.go.jp/article/jjshs1/82/3/82_222/_html/-char/en",
+    "https://patents.google.com/patent/USPP11656"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese",
+    "Smooth skin"
+   ],
+   "skin": "smooth",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "osa-gold",
+   "name": "Osa Gold",
+   "aliases": [],
+   "summary": "Self-fertile Nijisseiki-type pear with better black spot resistance.",
+   "description": "Selected in 1991 from a gamma-ray mutant of Osa Nijisseiki by Japan's Institute of Radiation Breeding with the Tottori Horticultural Experiment Station. It is self-fertile, with medium resistance to black spot, and bears medium fruit (about 300 g) with yellowish-green skin and soft, juicy flesh of medium sweetness. It ripens mid-September in Japan.",
+   "one_liner": "The self-fertile Twentieth Century type with better black spot resistance",
+   "refs": [
+    "https://patents.google.com/patent/USPP11656",
+    "https://www.jstage.jst.go.jp/article/jsbbs/66/1/66_46/_html/-char/en"
+   ],
+   "breeder": {
+    "name": "Institute of Radiation Breeding, NIAR (Japan)",
+    "kind": "university",
+    "short": "IRB Japan"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese",
+    "Smooth skin"
+   ],
+   "skin": "smooth",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "yeongsan-bae",
+   "name": "Yeongsan Bae",
+   "aliases": [
+    "Yeongsanbae",
+    "Wonkyo-Na-05"
+   ],
+   "summary": "Large, very sweet Korean pear ripening with Niitaka.",
+   "description": "Selected in Korea by the Horticultural Experiment Station from seedlings of Niitaka sown in 1970. The large, round fruit (about 540 g) has yellowish-brown skin and very high sugar, and ripens late in the season around the same time as Niitaka. It is disease-resistant to black spot and fairly resistant to scab, but the flesh often develops water core in storage, so it is best eaten soon after harvest.",
+   "one_liner": "The big, very sweet Korean pear to eat right off the tree",
+   "refs": [
+    "https://agris.fao.org/search/en/records/647750f9bc45d9ecdbc0818c"
+   ],
+   "breeder": {
+    "name": "Horticultural Experiment Station, RDA (Korea)",
+    "kind": "university",
+    "short": "RDA Korea"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "korean",
+   "tags": [
+    "Korean",
+    "Russet"
+   ],
+   "skin": "russet",
+   "fruit": "asianpear",
+   "first_seen": "2026-12-22"
   }
  ],
  "listings": [
