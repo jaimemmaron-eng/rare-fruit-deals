@@ -1,19 +1,19 @@
 {
  "fruit": "grape",
- "updated": "2026-12-11",
+ "updated": "2026-12-23",
  "scope": "Named cold-hardy grape cultivars for fresh eating, juice, jelly and wine, shippable to Annandale, NJ (zone 6b/7a): American (Vitis labrusca and relatives) and cold-hardy American-European hybrids that survive zone 5-6 winters. Muscadines (zone 7b+), ungrafted European wine grapes (V. vinifera) and unnamed generic vines are left out. Own-rooted vines are the norm here; grafted vines are noted.",
  "last_run": {
-  "date": "2026-12-11",
-  "summary": "Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early.",
+  "date": "2026-12-23",
+  "summary": "Added 15 grapes: Baco Noir, De Chaunac, Suffolk Red, Remaily Seedless, Joy, and heirlooms Campbell Early, Brighton, Agawam, Clinton, Herbert, Lindley, Salem, Wilder, Pocklington and Winchell.",
   "gaps": [
-   "Sheridan skipped: sources disagree on berry color (Cornell blue, wein.plus red)",
-   "Other old Cornell releases (Ontario, Portland, Schuyler, Melody, Suffolk Red, Remaily Seedless and more) need a description source before adding",
-   "Cornell grape blog page from refs needed a search to open"
+   "Cornell table-grape bulletin (hort.cornell.edu) not fetched: permission request timed out",
+   "Vandal-Cliche, Sheridan, Ontario, Portland, Alwood, Goethe, Martha, Merrimac, Moyer, Eumelan left for a later run (no description opened or cap reached)",
+   "Gutenberg text not downloadable from the shell; read through WebFetch"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early"
+   "Added 15 grapes: Baco Noir, De Chaunac, Suffolk Red, Remaily Seedless, Joy, and heirlooms Campbell Early, Brighton, Agawam, Clinton, Herbert, Lindley, Salem, Wilder, Pocklington and Winchell"
   ]
  },
  "history_log": [
@@ -34,7 +34,8 @@
   "Nov 9: no changes at the 12 nurseries checked",
   "Nov 10: New listings at Double A Vineyards: Corot Noir ($12.75), Noiret ($12.75), Cayuga White ($12.75); New listings at TN Nursery: Concord ($19), Catawba ($19), Fredonia ($19), Niagara ($19); New listings at McKay Nursery: Concord ($28.99); New listings at Maya Gardens: Steuben (sold out), Concord (sold out), Niagara (sold out); Found three new sellers: TN Nursery (Concord, Catawba, Fredonia, Niagara), McKay Nursery (Concord) and Maya Gardens (Steuben, Concord, Niagara, all sold out); Added Corot Noir, Noiret and Cayuga White from Double A Vineyards; Bower & Branch and Fruition Seeds had nothing in scope",
   "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren; Reworded five grape descriptions so the site's trait tags match the sources",
-  "Dec 11: Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early"
+  "Dec 11: Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early",
+  "Dec 23: Added 15 grapes: Baco Noir, De Chaunac, Suffolk Red, Remaily Seedless, Joy, and heirlooms Campbell Early, Brighton, Agawam, Clinton, Herbert, Lindley, Salem, Wilder, Pocklington and Winchell"
  ],
  "sources": {
   "directories": [],
@@ -68,7 +69,9 @@
    "Double A Vineyards / Grafted Grapevine Nursery: named as licensees for Arandell, Aromella and Valvin Muscat (Cornell), not on file",
    "Stark Bro's: 'Buffalo' grape page in search results, not on file",
    "Raintree: 'Buffalo' grape page in search results, not on file",
-   "Double A Vineyards: licensed 'Everest Seedless' (Cornell, 2018), check for listing"
+   "Double A Vineyards: licensed 'Everest Seedless' (Cornell, 2018), check for listing",
+   "Double A Vineyards: 'Baco Noir' and 'DeChaunac' listed (ship spring 2027), not on file",
+   "One Green World: 'Remaily' white grape listed (out of stock), not on file"
   ]
  },
  "nurseries": [
@@ -2515,6 +2518,465 @@
    ],
    "fruit": "grape",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "baco-noir",
+   "name": "Baco Noir",
+   "aliases": [],
+   "summary": "Early red wine hybrid, high in acid and deeply colored.",
+   "description": "A French-American hybrid bred by François Baco from Folle Blanche crossed with a riparia grape, made in 1902. Its small blue-black berries ripen early and make deeply colored, fruity, high-acid red wine. The vine is very vigorous and resists both mildews but is prone to black rot.",
+   "one_liner": "The early red wine grape with deep color and bright acidity",
+   "refs": [
+    "https://glossary.wein-plus.eu/baco-noir",
+    "https://doubleavineyards.com/products/baco-noir",
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Grape-Varieties-for-Connecticut"
+   ],
+   "breeder": {
+    "name": "François Baco, Bélus, France (1902 cross)",
+    "kind": "breeder",
+    "short": "François Baco"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": 6,
+   "tags": [
+    "Wine grape",
+    "Red wine",
+    "French-American hybrid",
+    "Early",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "de-chaunac",
+   "name": "De Chaunac",
+   "aliases": [
+    "Seibel 9549"
+   ],
+   "summary": "Vigorous, productive French-American red wine grape.",
+   "description": "A French-American hybrid from Albert Seibel, also known as Seibel 9549, named for Ontario wine pioneer Adhémar de Chaunac and long grown across the Northeast and Ontario. It bears large, loose clusters of blue-black grapes for red wine that resist bunch rot, ripening early to mid-season. The vine is very vigorous and productive, with fair resistance to the mildews; clusters usually need thinning.",
+   "one_liner": "The vigorous, productive red wine grape of the old Northeast vineyards",
+   "refs": [
+    "https://en.wikipedia.org/wiki/De_Chaunac",
+    "https://doubleavineyards.com/products/dechaunac"
+   ],
+   "breeder": {
+    "name": "Albert Seibel, France",
+    "kind": "breeder",
+    "short": "Albert Seibel"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": 5,
+   "tags": [
+    "Wine grape",
+    "Red wine",
+    "French-American hybrid",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "suffolk-red",
+   "name": "Suffolk Red",
+   "aliases": [
+    "Suffolk Red Seedless"
+   ],
+   "summary": "Large red seedless table grape from Cornell.",
+   "description": "A seedless red table grape released by Cornell's Geneva station in 1972 from Fredonia crossed with Russian Seedless. It bears loose clusters of large, firm, pink to bright red berries with sweet, mildly spicy flavor and a soft, melting texture, ripening early to mid-season. The vine is only moderately hardy and best suited to milder sites.",
+   "one_liner": "The big red seedless grape with a soft, sweet bite",
+   "refs": [
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Grape-Varieties-for-Connecticut",
+    "https://blogs.cornell.edu/grapes/?p=498",
+    "https://winegrowers.info/varieties/vine-varieties/Suffolk%20red%20seedless.htm"
+   ],
+   "breeder": {
+    "name": "Cornell University, NY State Agricultural Experiment Station (1972)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "type": "table",
+   "seedless": true,
+   "hardy_to": null,
+   "tags": [
+    "Seedless",
+    "Table grape",
+    "Red grape"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "remaily-seedless",
+   "name": "Remaily Seedless",
+   "aliases": [
+    "Remaily"
+   ],
+   "summary": "Late white seedless table grape with large berries.",
+   "description": "A white seedless table grape released by Cornell's Geneva station in 1980 and named for station staff member George Remaily. It bears extra-large clusters of large, light green, oval, seedless berries with good texture and flavor that resist cracking, ripening late, from about September. The vine is self-fertile; one nursery rates it hardy to about 0°F.",
+   "one_liner": "The late white seedless that keeps fresh grapes coming into fall",
+   "refs": [
+    "https://onegreenworld.com/product/remaily-white-grape/",
+    "https://www.starkbros.com/products/berry-plants/grape-vines/remaily-grape",
+    "https://blogs.cornell.edu/grapes/?p=498"
+   ],
+   "breeder": {
+    "name": "Cornell University, NY State Agricultural Experiment Station (1980)",
+    "kind": "university",
+    "short": "Cornell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "table",
+   "seedless": true,
+   "hardy_to": null,
+   "tags": [
+    "Seedless",
+    "Table grape",
+    "Green grape",
+    "Late",
+    "Self-fertile",
+    "Crack resistant"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "joy",
+   "name": "Joy",
+   "aliases": [],
+   "summary": "Blue seedless Arkansas table grape with fruity flavor.",
+   "description": "A blue seedless table grape from the University of Arkansas program, released in 2012. Its small to medium berries have an exceptional fruity flavor and very good resistance to cracking, ripening in mid-August between Jupiter and Neptune. Cold hardiness is not fully evaluated and is likely a little less than Jupiter, about like Neptune.",
+   "one_liner": "The fruity blue seedless that shrugs off cracking",
+   "refs": [
+    "https://www.uaex.uada.edu/farm-ranch/crops-commercial-horticulture/docs/joy.pdf",
+    "https://grapes.extension.org/arkansas-table-grape-cultivars"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "table",
+   "seedless": true,
+   "hardy_to": null,
+   "tags": [
+    "Seedless",
+    "Table grape",
+    "Crack resistant"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "campbell-early",
+   "name": "Campbell Early",
+   "aliases": [],
+   "summary": "Early, non-foxy blue-black heirloom that keeps well.",
+   "description": "An heirloom raised by George W. Campbell of Delaware, Ohio, from a Moore Early seedling, first fruiting in 1892. It bears large clusters of large, dark purplish-black berries of good quality and free of foxiness, ripening early, nearly two weeks before Concord, and the fruit keeps and ships well. The vine is vigorous, very hardy and self-fertile, though not always productive.",
+   "one_liner": "The early non-foxy heirloom that keeps and ships well",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "George W. Campbell, Delaware, Ohio",
+    "kind": "breeder",
+    "short": "G. W. Campbell"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Early",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "brighton",
+   "name": "Brighton",
+   "aliases": [],
+   "summary": "Light red, high-quality heirloom that needs a pollinator.",
+   "description": "An heirloom raised by Jacob Moore of Brighton, New York, from Diana Hamburg pollinated by Concord, first fruiting in 1870. It bears large, heavily shouldered clusters of large light red berries with sweet, aromatic, very good flavor, ripening mid-season, but the fruit loses quality within days and does not keep. The vine is vigorous, hardy and productive but strongly self-sterile, so it needs another grape nearby.",
+   "one_liner": "The sweet red heirloom to eat off the vine, with a pollinator nearby",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "Jacob Moore, Brighton, New York",
+    "kind": "breeder",
+    "short": "Jacob Moore"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "type": "table",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Needs pollinator",
+    "Red grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "agawam",
+   "name": "Agawam",
+   "aliases": [],
+   "summary": "Large dark red Rogers hybrid that keeps until midwinter.",
+   "description": "One of E. S. Rogers' hybrids from Salem, Massachusetts, named in 1861. It bears medium to large loose clusters of large, dark purplish-red berries with a rich, sweet, aromatic and somewhat foxy flavor under a thick skin, ripening mid-season and keeping until midwinter. The vine is vigorous, hardy and productive and nearly self-fertile, but susceptible to mildew.",
+   "one_liner": "The big aromatic red heirloom that keeps until midwinter",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "E. S. Rogers, Salem, Massachusetts",
+    "kind": "breeder",
+    "short": "E. S. Rogers"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Red grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "clinton",
+   "name": "Clinton",
+   "aliases": [
+    "Worthington"
+   ],
+   "summary": "Old small black wine grape, tough and phylloxera-immune.",
+   "description": "An old American grape known by 1815 and long grown for its toughness. It bears small, slender clusters of small, sour, purplish-black berries, used mainly for wine and juice, which color early but ripen late. The vine is vigorous, hardy, healthy, productive and self-fertile, and immune to phylloxera.",
+   "one_liner": "The tough old wine and juice grape that grows almost anywhere",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "wine",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Wine grape",
+    "Self-fertile",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "herbert",
+   "name": "Herbert",
+   "aliases": [],
+   "summary": "Large black Rogers hybrid of very good quality.",
+   "description": "One of E. S. Rogers' hybrids, named in 1869. It bears large clusters of large, dull black berries with juicy, tender, fine-grained flesh of very good quality, ripening mid-season and keeping well. The vine is vigorous, hardy and fruitful but self-sterile, so it must be planted near other grapes.",
+   "one_liner": "The fine-flavored black heirloom that needs a partner vine",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "E. S. Rogers, Salem, Massachusetts",
+    "kind": "breeder",
+    "short": "E. S. Rogers"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "table",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Needs pollinator",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "lindley",
+   "name": "Lindley",
+   "aliases": [],
+   "summary": "Dark red Rogers hybrid with rich aromatic flavor.",
+   "description": "One of E. S. Rogers' hybrids, named in 1869 for the botanist John Lindley. It bears long, loose clusters of large dark red berries with a rich, aromatic flavor rated good to best, ripening mid-season and keeping and shipping well. The vine is vigorous and usually hardy but self-sterile, susceptible to mildew and uneven in bearing.",
+   "one_liner": "The richly aromatic red heirloom for grape lovers with room for two vines",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "E. S. Rogers, Salem, Massachusetts",
+    "kind": "breeder",
+    "short": "E. S. Rogers"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "type": "table",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Needs pollinator",
+    "Red grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "salem",
+   "name": "Salem",
+   "aliases": [],
+   "summary": "Early dark red Rogers hybrid that keeps and ships well.",
+   "description": "One of E. S. Rogers' hybrids, named Salem in 1867. It bears large, compact, heavily shouldered clusters of large dark red berries with a vinous, sprightly flavor rated good to very good, ripening early and keeping and shipping well. The vine is vigorous and hardy but varies in productiveness, is susceptible to mildew and has self-sterile flowers.",
+   "one_liner": "The early red heirloom that holds up after picking",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "E. S. Rogers, Salem, Massachusetts",
+    "kind": "breeder",
+    "short": "E. S. Rogers"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Early",
+    "Needs pollinator",
+    "Red grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "wilder",
+   "name": "Wilder",
+   "aliases": [],
+   "summary": "Large black Rogers hybrid, the most reliable of the group.",
+   "description": "One of E. S. Rogers' hybrids from Salem, Massachusetts, first described in 1858. It bears loose clusters of large, purplish-black berries with juicy, tender flesh of good quality, ripening early mid-season and keeping and shipping well. The vine is vigorous, hardy and productive, called the most reliable of the Rogers hybrids, but is self-sterile and susceptible to mildew.",
+   "one_liner": "The dependable black heirloom of the Rogers hybrids",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "E. S. Rogers, Salem, Massachusetts",
+    "kind": "breeder",
+    "short": "E. S. Rogers"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "black",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Needs pollinator",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "pocklington",
+   "name": "Pocklington",
+   "aliases": [],
+   "summary": "Amber-green Concord seedling that keeps well.",
+   "description": "A seedling of Concord raised by John Pocklington of Sandy Hill, New York, around 1870. It bears large, compact clusters of large yellowish-green berries with an amber tinge and sweet, rich, slightly foxy flavor, ripening late mid-season and keeping and shipping well. The vine is hardy and self-fertile but a little less vigorous and productive than Concord.",
+   "one_liner": "The golden Concord seedling that keeps well",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "John Pocklington, Sandy Hill, New York",
+    "kind": "breeder",
+    "short": "John Pocklington"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "multi",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Self-fertile",
+    "Green grape",
+    "Concord type",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "winchell",
+   "name": "Winchell",
+   "aliases": [],
+   "summary": "Early small green grape of very good to best quality.",
+   "description": "An old Vermont grape raised by James Milton Clough of Stamford around 1850. It bears long, compact clusters of small, light green, sweet berries rated very good to best, ripening early and keeping and shipping well. The vine is vigorous, hardy, healthy, very productive and self-fertile.",
+   "one_liner": "The early sweet green heirloom from Vermont",
+   "refs": [
+    "https://gutenberg.org/cache/epub/29659/pg29659-images.html"
+   ],
+   "breeder": {
+    "name": "James Milton Clough, Stamford, Vermont",
+    "kind": "breeder",
+    "short": "J. M. Clough"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "type": "table",
+   "seedless": false,
+   "hardy_to": null,
+   "tags": [
+    "Heritage",
+    "Early",
+    "Self-fertile",
+    "Green grape",
+    "Seeded"
+   ],
+   "fruit": "grape",
+   "first_seen": "2026-12-23"
   }
  ],
  "listings": [
