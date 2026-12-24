@@ -1,18 +1,18 @@
 {
  "fruit": "chestnut",
- "updated": "2026-12-12",
+ "updated": "2026-12-24",
  "scope": "Named chestnut cultivars for zone 6b/7a sold as grafted, layered, tissue-culture or self-rooted trees, which come true to name: Chinese, Japanese, European, European × Japanese and complex hybrids, plus the Dunstan line, which is sold only as seedlings and tagged so. Seedlings grown from a named cultivar, unnamed seedlings, horse chestnut (Aesculus) and water chestnut are left out. Prices are for one grafted tree, the 2–4 ft size where a seller offers it. Every chestnut needs a second, pollen-producing tree nearby; pollen-sterile types are tagged.",
  "last_run": {
-  "date": "2026-12-12",
-  "summary": "Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl.",
+  "date": "2026-12-24",
+  "summary": "Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol.",
   "gaps": [
-   "Auburn's AURORA repository (AU Cropper/Leader bulletin) behind a bot check; AU Super, AU Premier and other patented AU cultivars not added (no description opened)",
-   "Regis Montis, Serr, Yixian Good Flavor, Yixian Orange, Sweet Surprise and De Coppi Marrone documented in the TACF list; left for a later run"
+   "Myoka, Fowler and Montesol rest on one source (UC Cooperative Extension variety list); Laguépie, Marlhac and Vignols descriptions are thin (FAO catalogue scores without legend).",
+   "Candidates left for later: Long Street, Serr, Regis Montis, Yixian Good Flavor, Royalmark, Pandora (TACF 2021 list), Kuling, Mahogany, Kelsey, Ishizuchi, Rihei, Bisalta #3, Rochester, Scott."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl"
+   "Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol"
   ]
  },
  "history_log": [
@@ -25,7 +25,8 @@
   "Nov 9: no changes at the 5 nurseries checked",
   "Nov 11: New listings at Spencer Creek Nursery: Colossal (sold out), Bouche de Bétizac (sold out), Gillet (sold out), Layeroka (sold out), Marron Comballe (sold out), Marrone di Val di Susa (sold out), Marrone di Chiusa Pesio (sold out), Marsol (sold out); Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts; Eight are tracked, all out of stock until new orders open; EBB Farms had only seedlings; Nolin River and England's Orchard still block automated reading; New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock)",
   "Nov 30: Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane",
-  "Dec 12: Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl"
+  "Dec 12: Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl",
+  "Dec 24: Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol"
  ],
  "sources": {
   "directories": [
@@ -1463,6 +1464,351 @@
    ],
    "fruit": "chestnut",
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ginyose",
+   "name": "Ginyose",
+   "aliases": [
+    "Ginki"
+   ],
+   "summary": "Large-nut Japanese chestnut rated one of the best of its type.",
+   "description": "A Japanese chestnut (Castanea crenata) from Osaka Prefecture, Japan. UC Cooperative Extension calls it one of the best Japanese types, with large nuts and resistance to the chestnut gall wasp.",
+   "one_liner": "The large-nut Japanese classic that shrugs off gall wasp",
+   "refs": [
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2010-06/18994.pdf",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "porotan",
+   "name": "Porotan",
+   "aliases": [],
+   "summary": "Japanese chestnut bred so the bitter inner skin peels off easily.",
+   "description": "A Japanese chestnut released in 2006 by Japan's national fruit tree research institute (NIFTS, now NARO), from a cross involving Kunimi, Moriwase, Kairyoutoyotama and Tanzawa. Unlike most Japanese chestnuts, its roasted nuts have an easy-peeling inner skin (pellicle), a trait controlled by a single recessive gene.",
+   "one_liner": "The Japanese chestnut whose inner skin finally peels easily",
+   "refs": [
+    "https://www.jstage.jst.go.jp/article/hortj/86/4/86_OKD-030/_html/-char/en",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": {
+    "name": "NIFTS / NARO (Japan)",
+    "kind": "university",
+    "short": "NARO"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "japanese",
+   "tags": [
+    "Japanese"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "bouche-rouge",
+   "name": "Bouche Rouge",
+   "aliases": [
+    "Marron de Vesseaux",
+    "Grosse Bouche"
+   ],
+   "summary": "Ardèche chestnut with bright red, very good-tasting nuts that store well.",
+   "description": "A European chestnut from the Ardèche in southern France, also known as Marron de Vesseaux. Its medium to large, bright red nuts have very good flavor and store well, and it ranks among the best chestnuts on the French market. It grows best at lower elevations, and high humidity harms its foliage.",
+   "one_liner": "The French market favorite with handsome red nuts that store well",
+   "refs": [
+    "https://en.wikipedia.org/wiki/Bouche_rouge",
+    "https://www.fao.org/4/AD235E/ad235e0c.htm",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "marron-de-lyon",
+   "name": "Marron de Lyon",
+   "aliases": [
+    "Lyon",
+    "Dorée de Lyon",
+    "Doree de Lyon"
+   ],
+   "summary": "Old French chestnut with large, round nuts.",
+   "description": "An old European chestnut from France, also called Lyon or Dorée de Lyon. A 1900s American horticultural cyclopedia describes its nuts as large and round, of fair quality, and less productive than Comballe.",
+   "one_liner": "The old French Lyon chestnut with big round nuts",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/Cyclopedia-2/Chestnut-Part-4.html",
+    "https://www.fao.org/4/AD235E/ad235e0c.htm",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "laguepie",
+   "name": "Laguépie",
+   "aliases": [
+    "Laguepie",
+    "Marron de Laguépie",
+    "Marron Guépie",
+    "Rousse"
+   ],
+   "summary": "Traditional European chestnut from southern France.",
+   "description": "A European chestnut (Castanea sativa) from southern France, also known as Marron de Laguépie, Marron Guépie, Rousse or Grosse Rousse. It is listed in the FAO's catalogue of French chestnut cultivars and is a parent of the hybrid Marlhac.",
+   "one_liner": "The Laguépie selection we're still learning about",
+   "refs": [
+    "https://www.fao.org/4/AD235E/ad235e0c.htm",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "marlhac",
+   "name": "Marlhac",
+   "aliases": [],
+   "summary": "French Euro-Japanese hybrid of Laguépie, noted as a rootstock.",
+   "description": "A French hybrid of the European chestnut Laguépie and Japanese chestnut (Castanea crenata). The FAO's catalogue of French cultivars notes its use as a rootstock.",
+   "one_liner": "The French Laguépie x Japanese hybrid used as a rootstock",
+   "refs": [
+    "https://www.fao.org/4/AD235E/ad235e0c.htm",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "eurojapanese",
+   "tags": [
+    "Euro-Japanese hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "vignols",
+   "name": "Vignols",
+   "aliases": [],
+   "summary": "French Euro-Japanese hybrid with an easy-peeling inner skin.",
+   "description": "A French open-pollinated hybrid of Japanese and European chestnut. The FAO's catalogue of French cultivars rates its pellicle (inner skin) adhesion at the lowest level, meaning it peels easily.",
+   "one_liner": "The Vignols selection we're still learning about",
+   "refs": [
+    "https://www.fao.org/4/AD235E/ad235e0c.htm",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "eurojapanese",
+   "tags": [
+    "Euro-Japanese hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "paragon",
+   "name": "Paragon",
+   "aliases": [
+    "Great American",
+    "Sober Paragon",
+    "Sobers Paragon"
+   ],
+   "summary": "Historic Pennsylvania chestnut, once the most planted in the U.S.",
+   "description": "A historic chestnut from Germantown, Philadelphia, probably a European chestnut crossed with American chestnut, also sold as Great American and Sober Paragon. It bears large nuts, usually three to a very large bur, ripening around mid-October in New Jersey, on a hardy, vigorous, spreading and very productive tree that is subject to leaf blight. An early-1900s cyclopedia called it the most widely planted and most successful chestnut in the United States.",
+   "one_liner": "The historic Pennsylvania chestnut once planted everywhere",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/Cyclopedia-2/Chestnut-Part-4.html",
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Chestnut-Importations-into-the-US",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "ridgely",
+   "name": "Ridgely",
+   "aliases": [
+    "Du Pont",
+    "DuPont"
+   ],
+   "summary": "Historic Delaware chestnut with very good medium to large nuts.",
+   "description": "A historic European-type chestnut from Dover, Delaware, also called Du Pont. It bears medium to large, dark nuts of very good quality on a vigorous, spreading, hardy and very productive tree with narrow leaves that stayed free of leaf blight.",
+   "one_liner": "The productive Delaware heirloom with very good dark nuts",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/Cyclopedia-2/Chestnut-Part-4.html",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "numbo",
+   "name": "Numbo",
+   "aliases": [],
+   "summary": "Historic Pennsylvania chestnut with large, striped nuts.",
+   "description": "A historic European chestnut from Morrisville, Pennsylvania. It bears large, bright brown striped nuts of good quality, two or three to a bur, on a compact, drooping tree whose bearing was described as uncertain. In 1903 it was the main cultivar in several New Jersey and Pennsylvania orchards.",
+   "one_liner": "The old New Jersey and Pennsylvania orchard chestnut",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/Cyclopedia-2/Chestnut-Part-4.html",
+    "https://portal.ct.gov/CAES/Fact-Sheets/Plant-Pathology/Chestnut-Importations-into-the-US",
+    "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Biographies/Anagnostakis/CULTIVARS-OF-CHESTNUT.pdf?la=en"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "myoka",
+   "name": "Myoka",
+   "aliases": [],
+   "summary": "Chinese x European hybrid that makes good pollen.",
+   "description": "A hybrid of Chinese and European chestnut. Its medium nuts tend to stay in the bur but peel easily; the tree is a good pollen producer and blight-resistant. It is a parent of Skookum.",
+   "one_liner": "The blight-resistant pollen producer with easy-peeling nuts",
+   "refs": [
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2010-06/18994.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid",
+    "Pollen producer",
+    "Blight resistant"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "skookum",
+   "name": "Skookum",
+   "aliases": [],
+   "summary": "Vigorous Layeroka x Myoka hybrid with medium, sweet nuts.",
+   "description": "A Chinese x European hybrid chestnut from a cross of Layeroka and Myoka. It makes a vigorous tree with medium-sized, sweet nuts.",
+   "one_liner": "The vigorous Layeroka x Myoka cross with sweet nuts",
+   "refs": [
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2010-06/18994.pdf",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "hybrid",
+   "tags": [
+    "Complex hybrid"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "marrone-di-marradi",
+   "name": "Marrone di Marradi",
+   "aliases": [
+    "Marrone di Maradi"
+   ],
+   "summary": "Large, high-quality Italian marrone from the hills east of Florence.",
+   "description": "A European chestnut of the prized marrone type, grown around Marradi in Italy, east of Florence. It bears large, high-quality nuts.",
+   "one_liner": "The big, high-quality Italian marrone from near Florence",
+   "refs": [
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2010-06/18994.pdf",
+    "https://tacf.org/wp-content/uploads/2021/02/CHESTNUT-CULTIVARS-DISCUSSION-February-19-2021-Final-version.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "fowler",
+   "name": "Fowler",
+   "aliases": [],
+   "summary": "Chance-seedling European chestnut with marrone-type nuts.",
+   "description": "A European chestnut that arose as a chance seedling. UC Cooperative Extension describes its nuts as excellent in quality and size, a marrone type with a dark shell and a papery inner skin that peels easily.",
+   "one_liner": "The chance seedling with big, easy-peeling marrone nuts",
+   "refs": [
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2010-06/18994.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "montesol",
+   "name": "Montesol",
+   "aliases": [],
+   "summary": "European seedling selection with abundant, very large nuts.",
+   "description": "A European chestnut grown from a seedling selection. UC Cooperative Extension reports an abundance of very large nuts of good quality.",
+   "one_liner": "The heavy-bearing seedling with very large nuts",
+   "refs": [
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2010-06/18994.pdf"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "tags": [
+    "European"
+   ],
+   "fruit": "chestnut",
+   "first_seen": "2026-12-24"
   }
  ],
  "listings": [
