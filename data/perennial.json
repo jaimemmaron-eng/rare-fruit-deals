@@ -1,28 +1,29 @@
 {
  "fruit": "perennial",
- "updated": "2026-12-13",
+ "updated": "2026-12-25",
  "scope": "Perennial vegetables that overwinter in the ground in zone 6b/7a (Annandale, NJ) and are sold by mail: asparagus, rhubarb, horseradish, sunchokes, perennial onions and leeks, skirret, groundnut, crosnes, sea kale, Good King Henry, sorrels, Turkish rocket, perennial kale, sochan, lovage, Caucasian mountain spinach, nettles, fuki, ostrich fern and similar crops. Every form is tracked: live plants, crowns, tubers, root cuttings and seed packets. Named cultivars are listed separately from the plain species, and seed packets are listed separately from plants. Left out: crops that don't survive a zone 6 winter outdoors (yacon, oca, mashua, tree collards, globe artichoke), ordinary annual vegetables, and culinary herbs.",
  "last_run": {
-  "date": "2026-12-13",
-  "summary": "Catalog deep dive added seven rhubarbs (Fulton's Strawberry Surprise, Raspberry Red, Stockbridge Arrow, Reed's Early Superb, Hawke's Champagne, Riverside Giant, Sunrise), three asparagus (Gijnlim, Backlim, Guelph Galaxy), Lily White sea kale (plants and seed), Green Mountain Multiplier potato onion and Catawissa and Brown Catawissa walking onions.",
+  "date": "2026-12-25",
+  "summary": "Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb. Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed). I'itoi onion and SESE Purple potato onion.",
   "gaps": [
-   "Lily White sea kale: only Canadian and UK sellers seen; Annapolis Seeds no longer ships to the US",
-   "Guelph Evolution asparagus skipped (breeders' rights surrendered 2018, no seller seen)",
-   "Ruby rhubarb skipped (single compiled source)",
-   "Bohemian horseradish skipped (a group of types rather than one cultivar)",
-   "Wikipedia list of rhubarb cultivars could not be opened"
+   "Wikipedia's rhubarb cultivar list could not be opened",
+   "Profusion sorrel, Moritz walking onion and German sunchoke cultivars (Gute Gelbe, Rote Zonenkugel, Waldspindel) not added: no usable variety description opened, or no sign of US mail-order availability",
+   "Baker Creek's Amanda Hershberger multiplier onion page failed to load"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added seven rhubarbs (Fulton's Strawberry Surprise, Raspberry Red, Stockbridge Arrow, Reed's Early Superb, Hawke's Champagne, Riverside Giant, Sunrise), three asparagus (Gijnlim, Backlim, Guelph Galaxy), Lily White sea kale (plants and seed), Green Mountain Multiplier potato onion and Catawissa and Brown Catawissa walking onions"
+   "Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb",
+   "Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed)",
+   "I'itoi onion and SESE Purple potato onion"
   ]
  },
  "history_log": [
   "Nov 13: New listings at One Green World: Sea kale ($13.95), Colewort (sold out), Skirret (sold out), Sunchoke ($12.95), Victoria rhubarb (sold out), Purple Passion asparagus ($19.95), Sweet Purple asparagus (sold out), Mary Washington asparagus (sold out) and 8 more; New listings at Planting Justice: Horseradish ($8), Red Welsh onion ($9), Welsh onion ($8), Stinging nettle ($8), McCullar's White walking onion ($10), Han Chung garlic chives ($10), Good King Henry (sold out), Perennial leek (sold out) and 20 more; New listings at Strictly Medicinal Seeds: Skirret ($13.60), Good King Henry (sold out), French sorrel (sold out), Walking onion ($9.90), Bear's garlic (sold out), Garlic chives ($13.60), Lovage ($13.60), Asparagus ($13.60) and 14 more; New listings at Experimental Farm Network: Turkish rocket seeds (sold out), Skirret seeds (sold out), Good King Henry seeds (sold out), Homesteader's Kaleidoscopic Perennial kale seeds ($5), The Next Homesteader's Kaleidoscopic Perennial kale seeds ($5.25), Welsh onion seeds ($4), Nodding onion seeds ($4), Garlic chives seeds ($3.75) and 8 more; New listings at Truelove Seeds: Skirret seeds ($5), Stinging nettle seeds ($5); New listings at Prairie Moon Nursery: Sochan seeds ($3.50); New listings at Sow True Seed: Sochan seeds (sold out); New listings at Cultivariable: Skirret seeds (sold out); New listings at Baker Creek Heirloom Seeds: Mary Washington asparagus seeds ($3.25), Conover's Colossal asparagus seeds ($4), Précoce d'Argenteuil asparagus seeds ($4), Green de Belleville sorrel seeds ($3.50), Red-veined sorrel seeds ($3.50); New listings at Territorial Seed Company: Sea kale ($24.95), Kosmic Kale ($8.65), Walking onion ($19.95), Sunchoke ($24.95), Crimson Red rhubarb ($20.95), Millennium asparagus ($44.95), Purple Passion asparagus ($44.95), Walker Deluxe asparagus ($44.95) and 7 more; New listings at Edible Acres: Sochan (sold out), Sea kale (sold out), Good King Henry (sold out), Horseradish (sold out), Garden sorrel (sold out), Groundnut (sold out), Crosnes (sold out), Turkish rocket (sold out) and 2 more; New listings at Fedco Seeds: Garden sorrel seeds (closed for the season), Turkish rocket seeds (closed for the season), Good King Henry seeds (sold out), Sea kale seeds (sold out), Caucasian mountain spinach seeds (sold out), Skirret seeds (sold out); New listings at Fedco Trees: Millennium asparagus (unconfirmed); New listings at Plant Detectives: Sochan ($19.99); New listings at Johnny's Selected Seeds: Mary Washington asparagus ($53), Tallems asparagus ($53.35), Millennium asparagus ($55.25); New listings at Grow Organic: Purple Passion asparagus (sold out), Atlas asparagus (sold out), Mary Washington asparagus (sold out), Crimson Red rhubarb (sold out), Horseradish (sold out), Sunchoke (sold out); New listings at Raintree Nursery: Purple Passion asparagus (sold out), Millennium asparagus (sold out); Added three new sellers, Johnny's Selected Seeds (Mary Washington, Tallems and Millennium asparagus crowns), Grow Organic (Purple Passion, Atlas and Mary Washington asparagus, Crimson Red rhubarb, horseradish cuttings, sunchoke tubers) and Raintree Nursery (Purple Passion and Millennium asparagus); Grow Organic and Raintree are sold out until spring pre-order",
   "Nov 19: Catalog deep dive on perennial vegetables added six asparagus (Jersey Giant, Jersey Supreme, Apollo, Viking, Pacific Purple, Pacific 2000), five rhubarbs (Canada Red, Valentine, MacDonald, Cherry Red, Timperley Early) and four sunchokes (Dwarf Sunray, Jack's Copperclad, Beaver Valley Purple, Clearwater)",
   "Dec 1: Added 15 named perennial vegetables: Glaskin's Perpetual rhubarb (plants and seed), Holstein Bloodred, Sutton's Seedless and German Wine rhubarb; French Mammoth White, Columbia, Golden Nugget, Smooth Garnet, Skorospelka and Sugar Ball sunchokes; Big Top and Maliner Kren horseradish; And Guelph Eclipse and Guelph Equinox asparagus; 'Guelph Millennium' added as an alias of Millennium asparagus",
-  "Dec 13: Catalog deep dive added seven rhubarbs (Fulton's Strawberry Surprise, Raspberry Red, Stockbridge Arrow, Reed's Early Superb, Hawke's Champagne, Riverside Giant, Sunrise), three asparagus (Gijnlim, Backlim, Guelph Galaxy), Lily White sea kale (plants and seed), Green Mountain Multiplier potato onion and Catawissa and Brown Catawissa walking onions"
+  "Dec 13: Catalog deep dive added seven rhubarbs (Fulton's Strawberry Surprise, Raspberry Red, Stockbridge Arrow, Reed's Early Superb, Hawke's Champagne, Riverside Giant, Sunrise), three asparagus (Gijnlim, Backlim, Guelph Galaxy), Lily White sea kale (plants and seed), Green Mountain Multiplier potato onion and Catawissa and Brown Catawissa walking onions",
+  "Dec 25: Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb; Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed); I'itoi onion and SESE Purple potato onion"
  ],
  "sources": {
   "directories": [
@@ -63,7 +64,10 @@
    "Nourse Farms: Big Top horseradish now a variety on file (big-top-horseradish); page shows $3.86 with minimum order quantities",
    "Planting Justice: 'Brown Catawissa Walking Onion' listed (4-inch pot, sold out, pre-order), not on file",
    "Experimental Farm Network: 'Andy's Green Mountain Multiplier Onion' seed packet listed, not on file",
-   "Baker Creek: 'Red Catawissa walking onion' bulbils product page found in search, not on file"
+   "Baker Creek: 'Red Catawissa walking onion' bulbils product page found in search, not on file",
+   "Johnny's Selected Seeds: 'Cawood Delight' rhubarb crowns (pre-order) and 'Erasmus' asparagus seed listed, not on file",
+   "Stark Bro's: 'Starkrimson' rhubarb 2-pack listed, not on file",
+   "Planting Justice: 'I'itoi' multiplier onion and 'SESE Purple' potato onion listed (4-inch/4x6 pots, sold out, pre-order), not on file"
   ],
   "dead": []
  },
@@ -3178,6 +3182,340 @@
    "notes": [],
    "fruit": "perennial",
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "cawood-delight-rhubarb",
+   "name": "Cawood Delight rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "named": true,
+   "sold": "plant",
+   "kind": "stalk",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Cawood Delite"
+   ],
+   "summary": "Deep red, extra-thick-stalked rhubarb for cold climates.",
+   "description": "A rhubarb with very thick, dark red stalks, slightly thicker than most. It is a less vigorous grower than MacDonald, reaching about 2–3 feet, and is very cold-hardy (zones 3–7) but struggles in prolonged heat. Harvest lightly in the second year, then for 6–8 weeks a season.",
+   "one_liner": "The deep red, thick-stalked one for cold northern gardens",
+   "refs": [
+    "https://www.johnnyseeds.com/fruits/rhubarb/rhubarb-crowns/cawood-delight-rhubarb-crowns-5389.html",
+    "https://www.chicagobotanic.org/plant-information/plant-finder/rheum-rhabarbarum-cawood-delight-cawood-delight-rhubarb",
+    "https://gardenfocused.co.uk/vegetable/rhubarb/varieties.php"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "starkrimson-rhubarb",
+   "name": "Starkrimson rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "named": true,
+   "sold": "plant",
+   "kind": "stalk",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Stark Bro's exclusive red rhubarb, red through the flesh.",
+   "description": "A Stark Bro's exclusive rhubarb whose stalks are deep red from base to tip, with the colour running through the flesh. The flavour is described as sweeter than standard rhubarb, so cooked recipes need less sugar. Plants reach about 2–3 feet and are listed for zones 4–9.",
+   "one_liner": "The red-through-the-flesh one that needs less sugar",
+   "refs": [
+    "https://starkbros.com/products/garden-plants/rhubarb-plants/starkrimson-rhubarb"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "cherry-wine-rhubarb",
+   "name": "Cherry Wine rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "named": true,
+   "sold": "plant",
+   "kind": "stalk",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Bright red rhubarb that sends up few flower stalks.",
+   "description": "A rhubarb with bright red stalks and moderate vigour, listed by Utah State University extension among varieties for home gardens. It produces few flower stalks, so less time goes into cutting them out.",
+   "one_liner": "The bright red one that rarely bolts to flower",
+   "refs": [
+    "https://extension.usu.edu/yardandgarden/research/rhubarb-in-the-garden.php"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "strawberry-rhubarb",
+   "name": "Strawberry rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "named": true,
+   "sold": "plant",
+   "kind": "stalk",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Light to very red rhubarb that sends up few flower stalks.",
+   "description": "An older rhubarb with red stalks, described as light red by Utah State University extension and very red by UK growers. It is a moderate grower that produces few flower stalks and reliably gives a good crop.",
+   "one_liner": "The reliable red one that rarely flowers",
+   "refs": [
+    "https://extension.usu.edu/yardandgarden/research/rhubarb-in-the-garden.php",
+    "https://gardenfocused.co.uk/vegetable/rhubarb/varieties.php"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "grandads-favourite-rhubarb",
+   "name": "Grandad's Favourite rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "named": true,
+   "sold": "plant",
+   "kind": "stalk",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [
+    "Grandad's Favorite"
+   ],
+   "summary": "First-early, vigorous UK rhubarb with thick, fairly sweet stems.",
+   "description": "A British first-early rhubarb, vigorous and high-yielding, with thick, fairly sweet stems of good colour and a good stem-to-leaf ratio, suitable for showing. Stems are green and red. Rated hardy in severe UK winters (RHS H5).",
+   "one_liner": "The early, heavy-cropping one with thick, fairly sweet stems",
+   "refs": [
+    "https://www.rhs.org.uk/plants/224841/rheum-x-hybridum-grandads-favourite/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "livingstone-rhubarb",
+   "name": "Livingstone rhubarb",
+   "crop": "rhubarb",
+   "crop_name": "Rhubarb",
+   "latin": "Rheum × hybridum",
+   "named": true,
+   "sold": "plant",
+   "kind": "stalk",
+   "tags": [
+    "Rhubarb",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Compact red rhubarb with no summer dormancy, cropped in autumn.",
+   "description": "A compact rhubarb, about 50 cm tall, with bright red stems. Unlike other rhubarbs it has no summer dormant period, so its main crop comes in early to late autumn, with summer picking possible too. Rated hardy in severe UK winters (RHS H5).",
+   "one_liner": "The compact one that crops in autumn",
+   "refs": [
+    "https://www.rhs.org.uk/plants/140198/rheum-x-hybridum-livingstonepbr/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "jersey-gem-asparagus",
+   "name": "Jersey Gem asparagus",
+   "crop": "asparagus",
+   "crop_name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "named": true,
+   "sold": "plant",
+   "kind": "shoot",
+   "tags": [
+    "Asparagus",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "High-yielding all-male hybrid from Rutgers.",
+   "description": "An all-male hybrid patented by Rutgers in 1989, bred by J. Howard Ellison and John Kinelski, so it sets no seed and no volunteer seedlings. It ranked at or near the top for yield in Oklahoma, Michigan and other trials and is tolerant of or resistant to rust (disease-resistant).",
+   "one_liner": "The all-male Rutgers hybrid that topped yield trials",
+   "refs": [
+    "https://patents.google.com/patent/USPP6970"
+   ],
+   "breeder": {
+    "name": "Rutgers University",
+    "kind": "university",
+    "short": "Rutgers"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "jersey-centennial-asparagus",
+   "name": "Jersey Centennial asparagus",
+   "crop": "asparagus",
+   "crop_name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "named": true,
+   "sold": "plant",
+   "kind": "shoot",
+   "tags": [
+    "Asparagus",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Early Rutgers hybrid with rust resistance and Fusarium tolerance.",
+   "description": "A clonal hybrid patented in 1983 by Rutgers breeder J. Howard Ellison, with yellowish-green spears. In long-term tests it outyielded Mary Washington by about 38%, with strong early jumbo yields. It is disease-resistant to rust, tolerates Fusarium crown and root rot, and grew well in both New Jersey and Michigan.",
+   "one_liner": "The rust-resistant Rutgers hybrid that outyields Mary Washington",
+   "refs": [
+    "https://patents.google.com/patent/USPP4998"
+   ],
+   "breeder": {
+    "name": "J. Howard Ellison",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "erasmus-asparagus",
+   "name": "Erasmus asparagus",
+   "crop": "asparagus",
+   "crop_name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "named": true,
+   "sold": "plant",
+   "kind": "shoot",
+   "tags": [
+    "Asparagus",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "All-male purple hybrid asparagus with deep purple spears.",
+   "description": "Described as the first all-male purple asparagus, an F1 hybrid with deep purple to maroon spears that fade when cooked. It yields more, and more uniform spears, than Purple Passion and showed better winter survival in Johnny's trials; harvest runs early in the season. It may not do well in the Deep South, where plants don't go fully dormant.",
+   "one_liner": "The all-male purple one with more spears than Purple Passion",
+   "refs": [
+    "https://dobies.co.uk/vegetable-plants/new/asparagus-erasmus-f1_mh14426",
+    "https://www.johnnyseeds.com/vegetables/asparagus/erasmus-f1-asparagus-seed-4643.11.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "purple",
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "erasmus-asparagus-seed",
+   "name": "Erasmus asparagus seeds",
+   "crop": "asparagus",
+   "crop_name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "named": true,
+   "sold": "seed",
+   "kind": "shoot",
+   "tags": [
+    "Asparagus",
+    "Named cultivar",
+    "Seeds"
+   ],
+   "aliases": [],
+   "summary": "Seed of the all-male purple hybrid Erasmus asparagus.",
+   "description": "Hybrid (F1) seed of Erasmus, a purple asparagus whose seedlings are all male. Spears are darker purple than Purple Passion and higher-yielding, with better winter survival in Johnny's trials. Grow-out takes a few years before the first harvest.",
+   "one_liner": "The all-male purple asparagus, from seed",
+   "refs": [
+    "https://www.johnnyseeds.com/vegetables/asparagus/erasmus-f1-asparagus-seed-4643.11.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "purple",
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "iitoi-onion",
+   "name": "I'itoi onion",
+   "crop": "potato-onion",
+   "crop_name": "Potato onion",
+   "latin": "Allium cepa var. aggregatum",
+   "named": true,
+   "sold": "plant",
+   "kind": "allium",
+   "tags": [
+    "Potato onion",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Heat-tolerant multiplier onion long grown by the O'odham people.",
+   "description": "A clumping multiplier onion grown by the O'odham people of the Sonoran Desert since the 1600s, named for I'itoi, the Elder Brother in O'odham tradition. Each small bulb divides into a clump of 8–10 or more, used as mild green onions or as shallots. It handles heat and drought well; one seller lists zones 6–10, but cold hardiness is uncertain.",
+   "one_liner": "The desert heirloom multiplier for green onions and shallots",
+   "refs": [
+    "https://plantingjustice.org/products/iitoi-perennial-onion-multiplier",
+    "https://growinginthegarden.com/how-to-grow-iitoi-onions/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "sese-purple-potato-onion",
+   "name": "SESE Purple potato onion",
+   "crop": "potato-onion",
+   "crop_name": "Potato onion",
+   "latin": "Allium cepa var. aggregatum",
+   "named": true,
+   "sold": "plant",
+   "kind": "allium",
+   "tags": [
+    "Potato onion",
+    "Named cultivar"
+   ],
+   "aliases": [],
+   "summary": "Dark red-purple potato onion selected by Kelly Winterton.",
+   "description": "A dark red-purple selection from Kelly Winterton's seed-grown landrace of the Southern Exposure Seed Exchange potato onion. It gives medium-sized storage onions; leave some bulbs in the ground and they resprout for another crop the next season.",
+   "one_liner": "The purple potato onion that replants itself",
+   "refs": [
+    "https://plantingjustice.org/products/sese-purple-multiplier-potato-onion"
+   ],
+   "breeder": {
+    "name": "Kelly Winterton",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "perennial",
+   "first_seen": "2026-12-25"
   }
  ],
  "listings": [
