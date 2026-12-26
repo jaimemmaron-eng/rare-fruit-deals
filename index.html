@@ -1231,6 +1231,19 @@ body{overflow-x:clip}
 .pbadge.dl{background:var(--ok-bg,#e3f5e8);color:var(--ok,#1c7c3a)}
 .pbadge.pk{background:var(--card2);color:var(--soft);border:1px solid var(--line)}
 .vc-act{align-self:flex-end}
+/* hero ZIP field inside the lead sentence */
+.hx p.lead{display:block;-webkit-line-clamp:unset;overflow:visible}
+.hzip{display:inline-flex;align-items:center;gap:6px;vertical-align:baseline;white-space:nowrap}
+.hzip input{width:5.6ch;font:600 1em var(--mono);color:var(--yel);background:rgba(255,255,255,.06);border:0;border-bottom:2px dashed var(--hot2);border-radius:4px 4px 0 0;padding:1px 4px;text-align:center}
+.hzip input:hover{background:rgba(255,255,255,.1)}
+.hzip input:focus{outline:2px solid var(--hot2);outline-offset:2px;background:rgba(255,255,255,.12);border-bottom-style:solid}
+.hzip input[aria-invalid="true"]{border-bottom-color:#ff8a80}
+.hzip-go{font:700 12px var(--font);border:1px solid var(--hot2);color:var(--hot2);background:transparent;border-radius:999px;padding:4px 10px;cursor:pointer;opacity:.75}
+.hzip.dirty .hzip-go,.hzip-go:hover,.hzip-go:focus-visible{background:var(--hot2);color:#17222c;opacity:1}
+.hzip-msg{margin:6px 0 0;font-size:13px;color:var(--hdr-ink);min-height:0}
+.hzip-msg:empty{display:none}
+.hzip-msg.err{color:#ff8a80}
+@media (max-width:640px){.hzip input{font-size:16px}.hzip-go{font-size:11.5px;padding:4px 8px}}
 /* latest catalog updates: three lines and a link */
 .upd{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .upd-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap;margin-bottom:6px}
@@ -1645,6 +1658,19 @@ function initZipUI() {
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !form.hidden) { open(false); btn.focus(); } });
   document.addEventListener("click", e => { if (!form.hidden && !e.target.closest(".zipwrap")) open(false); });
 }
+
+// hero ZIP field: the same saved setting as the header's "Deliver to" box
+function heroZipGo() {
+  const inp = $("#heroZip"), msg = $("#heroZipMsg"); if (!inp) return;
+  const z = inp.value.trim();
+  if (!validZip(z)) { inp.setAttribute("aria-invalid", "true"); msg.textContent = "Use a 5-digit US ZIP code, like 98101."; msg.className = "hzip-msg err"; inp.focus(); return; }
+  if (z === D.shipTo) { msg.textContent = ""; return; }
+  msg.textContent = "Repricing for " + z + "…"; msg.className = "hzip-msg";
+  store.set("rfd.zip", z); location.reload();
+}
+document.addEventListener("input", e => { if (e.target.id === "heroZip") { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 5); e.target.removeAttribute("aria-invalid"); e.target.closest(".hzip")?.classList.toggle("dirty", e.target.value !== D.shipTo); } });
+document.addEventListener("keydown", e => { if (e.target.id === "heroZip" && e.key === "Enter") { e.preventDefault(); heroZipGo(); } });
+document.addEventListener("click", e => { if (e.target.closest?.("[data-herozip]")) { e.preventDefault(); heroZipGo(); } });
 
 // ---------------------------------------------------------------- state
 // every variety is keyed "<fruit>.<variety id>" so two fruits can never collide
@@ -3234,7 +3260,8 @@ function homeView() {
     <div class="hx-main">
       <p class="kicker"><span class="livedot"></span>Prices checked ${fmtDate(runs.map(x => x.r.date).filter(Boolean).sort().pop()) || "regularly"} · ${nNurs} nurseries</p>
       <h1 id="hero-h">Rare fruit plants, priced to your door.</h1>
-      <p class="lead">Every named variety, every nursery that has it, and what it really costs with shipping to ${esc(D.shipTo)}. <span class="lead-more">Find the one that fits your yard, then grab the best deal.</span></p>
+      <p class="lead">Every named variety, every nursery that has it, and what it really costs with shipping to <span class="hzip"><label class="sr" for="heroZip">Your ZIP code</label><input id="heroZip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" value="${esc(D.shipTo)}" aria-describedby="heroZipMsg"><button type="button" class="hzip-go" data-herozip>Update prices</button></span>. <span class="lead-more">Find the one that fits your yard, then grab the best deal.</span></p>
+      <p class="hzip-msg" id="heroZipMsg" role="status"></p>
       <div class="counters">
         <span><b>${live.length}</b><span>varieties in stock</span></span>
         ${sales ? `<a href="#sales" data-go="sales"><b>${sales}</b><span>on sale now</span></a>` : ""}
