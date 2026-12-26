@@ -1244,6 +1244,20 @@ body{overflow-x:clip}
 .hzip-msg:empty{display:none}
 .hzip-msg.err{color:#ff8a80}
 @media (max-width:640px){.hzip input{font-size:16px}.hzip-go{font-size:11.5px;padding:4px 8px}}
+/* variety page: buy first */
+.px-acts{align-items:center}
+.px-go{display:inline-flex;align-items:center;height:50px;padding:0 20px;border-radius:10px;background:var(--yel);color:#17222c;font:900 16px var(--font);text-decoration:none;white-space:nowrap}
+.px-go:hover{background:#ffe066;text-decoration:none}
+.px-acts:has(.px-go) .wadd.big{background:none;color:#fff;border:2px solid var(--hot2)}
+.px-acts:has(.px-go) .wadd.big[aria-pressed="true"]{background:var(--hot2);color:#17222c}
+.px-all{display:inline-block;margin-top:12px;font-weight:750;font-size:14px;color:var(--hot2)}
+#p-buy{margin-top:22px}
+.moresell{margin-top:10px}
+.moresell>summary{font-weight:800;color:var(--link);cursor:pointer;padding:8px 0}
+.moresell .pf-sellers{margin-top:8px}
+.bb-acts{display:flex;gap:8px;align-items:center}
+.bb-go{display:inline-flex;align-items:center;height:44px;padding:0 14px;border-radius:10px;background:var(--yel);color:#17222c;font:900 15px var(--font);text-decoration:none;white-space:nowrap}
+@media (max-width:640px){.px-go{height:46px;padding:0 14px;font-size:15px;flex:1 1 100%;justify-content:center}}
 /* latest catalog updates: three lines and a link */
 .upd{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .upd-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap;margin-bottom:6px}
@@ -1848,6 +1862,7 @@ function rowHTML(v) {
   </div>`;
 }
 
+const goURL = o => !!o?.url && /^https?:\/\//i.test(o.url);
 function offerHTML(o, best, unit) {
   const meta = [o.n.location, o.n.distance, o.form && o.form !== "unknown" ? FORM_LABEL[o.form] : "", o.sold_as ? `sold as “${o.sold_as}”` : "", o.ships].filter(Boolean).join(" · ");
   const flags = [];
@@ -3389,13 +3404,21 @@ function profileView() {
       <div class="px-buy">
         ${v.inStock ? `<span><small>Lowest delivered · ${esc(b.n.name)}</small><span class="big">${b.lo == null ? "Ask" : `${b.ok ? "" : "~"}${moneyR(b.lo, b.hi)}`}</span>${v.savings >= 3 ? `<span class="sv">${money(Math.round(v.savings))} less than the next seller</span>` : ""}</span>`
           : neverSold(v) ? `<span><small>Not sold by any nursery we check yet</small><span class="big" style="font-size:26px">Watch for it</span><span class="sv">We check new sellers every night</span></span>` : `<span><small>Sold out everywhere right now</small><span class="big">${v.lastSeen ? money(v.lastSeen.price) : "—"}</span><span class="sv">${v.lastSeen ? `last seen at ${esc(v.lastSeen.n.name)}` : "no price seen yet"}</span></span>`}
-        <span class="px-acts">${wagonBtn(v, "big")}${starBtn(v)}${cmpBtn(v)}</span>
+        <span class="px-acts">${goURL(b) ? `<a class="px-go" href="${esc(b.url)}" target="_blank" rel="noopener">Buy at ${esc(b.n.name)} ↗</a>` : ""}${wagonBtn(v, "big")}${starBtn(v)}${cmpBtn(v)}</span>
       </div>
+      ${offers.length > 1 ? `<a class="px-all" href="#p-buy" data-jump="p-buy">Compare all ${offers.length} sellers ↓</a>` : ""}
     </div>
   </section>
   <nav class="jump bleed" aria-label="On this page"><div class="jump-in">
-    <a href="#p-fit" data-jump="p-fit">Right for you?</a><a href="#p-grow" data-jump="p-grow">Growing profile</a>${h && h.changed !== undefined ? `<a href="#p-price" data-jump="p-price">Price history</a>` : ""}<a href="#p-buy" data-jump="p-buy">Where to buy</a>${pr.list.length ? `<a href="#p-pair" data-jump="p-pair">${esc(pr.title)}</a>` : ""}
+    <a href="#p-buy" data-jump="p-buy">Where to buy</a><a href="#p-fit" data-jump="p-fit">Right for you?</a><a href="#p-grow" data-jump="p-grow">Growing profile</a>${h && h.changed !== undefined ? `<a href="#p-price" data-jump="p-price">Price history</a>` : ""}${pr.list.length ? `<a href="#p-pair" data-jump="p-pair">${esc(pr.title)}</a>` : ""}
   </div></nav>
+  <section class="psec" id="p-buy"><h2 class="h2">Where to buy</h2>
+    <p class="lead2">${offers.length ? `${offers.length} seller${offers.length > 1 ? "s have" : " has"} it in stock, cheapest first. Prices include the plant and shipping to ${esc(D.shipTo)}.${tip("delivered")}` : neverSold(v) ? "No nursery we check sells it yet. The nightly search looks for new sellers, and it will show up here when one turns up." : "No nursery we check has it in stock right now."}</p>
+    ${offers.length ? `<div class="pf-sellers">${offers.slice(0, 3).map((o, i) => offerHTML(o, i === 0, unit)).join("")}</div>` : ""}
+    ${offers.length > 3 ? `<details class="fold moresell"><summary>Show all ${offers.length} sellers</summary><div class="pf-sellers">${offers.slice(3).map(o => offerHTML(o, false, unit)).join("")}</div></details>` : ""}
+    ${notes.length ? `<details class="fold"><summary>Notes on sizes and sellers (${notes.length})</summary><ul>${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>` : ""}
+    ${v.out.length ? `<details class="fold"${v.inStock ? "" : " open"}><summary>${v.inStock ? "Sold out at" : "Listed (sold out) at"} ${v.out.length} other seller${v.out.length > 1 ? "s" : ""}</summary><div class="oos oosbox">${outs}</div></details>` : ""}
+  </section>
   <section class="psec" id="p-fit"><h2 class="h2">Is ${esc(v.name)} right for you?</h2>
     <div class="fit"><div class="yes"><b>Great if you…</b><ul>${f.good.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
     ${f.bad.length ? `<div class="no"><b>Think twice if…</b><ul>${f.bad.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : `<div class="none"><b>Downsides?</b><ul><li>None reported yet. We'll add any as we learn more.</li></ul></div>`}</div>
@@ -3427,12 +3450,6 @@ function profileView() {
     ${alertHTML(v)}
     <div class="ph-foot"><span>${S.starred.has(v.key) ? "★ You're watching this one. It's called out at the top of the home page when it's back or cheaper." : "Tap Watch to keep an eye on this one."}</span><button data-hist="${v.key}">Full price tracker →</button></div>
   </div></section>` : ""}
-  <section class="psec" id="p-buy"><h2 class="h2">Where to buy</h2>
-    <p class="lead2">${offers.length ? `${offers.length} seller${offers.length > 1 ? "s have" : " has"} it in stock, cheapest first. Prices include the plant and shipping to ${esc(D.shipTo)}.${tip("delivered")}` : neverSold(v) ? "No nursery we check sells it yet. The nightly search looks for new sellers, and it will show up here when one turns up." : "No nursery we check has it in stock right now."}</p>
-    ${offers.length ? `<div class="pf-sellers">${offers.map((o, i) => offerHTML(o, i === 0, unit)).join("")}</div>` : ""}
-    ${notes.length ? `<details class="fold"><summary>Notes on sizes and sellers (${notes.length})</summary><ul>${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>` : ""}
-    ${v.out.length ? `<details class="fold"${v.inStock ? "" : " open"}><summary>${v.inStock ? "Sold out at" : "Listed (sold out) at"} ${v.out.length} other seller${v.out.length > 1 ? "s" : ""}</summary><div class="oos oosbox">${outs}</div></details>` : ""}
-  </section>
   ${pr.list.length ? `<section class="psec" id="p-pair"><h2 class="h2">${esc(pr.title)}</h2><p class="lead2">${esc(pr.sub)}</p><div class="pairs">${pr.list.map(fpick).join("")}</div></section>` : ""}
   <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p></div>`;
 }
@@ -3471,7 +3488,7 @@ function updateTray() {
   if (pv && pv.inStock) {
     const b = pv.best;
     t.className = "buybar"; t.hidden = false;
-    t.innerHTML = `<div class="buybar-in"><span><small>${esc(pv.name)} · ${esc(b.n.name)}</small><b>${b.lo == null ? "Ask" : `${b.ok ? "" : "~"}${moneyR(b.lo, b.hi)}`}</b></span>${wagonBtn(pv, "big")}</div>`;
+    t.innerHTML = `<div class="buybar-in"><span><small>${esc(pv.name)} · ${esc(b.n.name)}</small><b>${b.lo == null ? "Ask" : `${b.ok ? "" : "~"}${moneyR(b.lo, b.hi)}`}</b></span><span class="bb-acts">${goURL(b) ? `<a class="bb-go" href="${esc(b.url)}" target="_blank" rel="noopener" aria-label="Buy at ${esc(b.n.name)}">Buy ↗</a>` : ""}${wagonBtn(pv, "big")}</span></div>`;
     return;
   }
   t.className = show ? "tray" : ""; t.hidden = !show;
