@@ -1,19 +1,19 @@
 {
  "fruit": "pawpaw",
- "updated": "2026-12-14",
+ "updated": "2026-12-26",
  "scope": "Named, grafted pawpaw (Asimina triloba) cultivars only; generic seedlings and unnamed “select” grades are left out.",
  "last_run": {
-  "date": "2026-12-14",
-  "summary": "Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr. Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo.",
+  "date": "2026-12-26",
+  "summary": "Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite.",
   "gaps": [
-   "Recent names (Bertria, Big Ben, Gran Blanc, Cawood, Lehman Mammoth, Canary 166-66) found only on one seed-seller list (pawpawseeds.com); not added pending a second source.",
-   "Belle, Jonathan, Lady D, Marla and Sibley appear on KSU's 2009 nursery table with no description; not added."
+   "Belle, Jonathan, Lady D, Marla and Sibley appear by name only in KSU's 2009 cultivar list with no description; not added.",
+   "Several more lost names (Kercheval, Lawvere, Mudge, Hengst, Early Cluster, Schriber, Duck, Early Gold) have no documented details; not added.",
+   "OSU fact sheet page (cfaes.osu.edu) could not be opened."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr",
-   "Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo"
+   "Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite"
   ]
  },
  "history_log": [
@@ -58,7 +58,8 @@
   "Nov 14: New listings at Green Mammoth Nursery: Allegheny (sold out), Potomac (sold out), Wabash (sold out), Tallahatchie (sold out), Rappahannock (sold out), KSU Chappell (sold out), KSU Dunnigan (sold out), KSU Pomper's Choice (sold out) and 18 more; New listings at Perry Paw Paws: Sweet Alice (sold out); New listings at West Farm Nursery: Lehman's Delight (275-48) (closed for the season); No new sellers with named pawpaws; Valley View Woodlands, Lily Patch Farm, Napa Orchard and Pawpawschule had nothing usable in scope; Cleared the parked leads: Green Mammoth's full 2027 grafted list, West Farm's Lehman's Delight and Perry Paw Paws' Sweet Alice are now on file; The Bob Wells, Edible Landscaping, Elmore Roots and Mehrabyan items are generic seedlings",
   "Nov 19: no changes at the 1 nurseries checked",
   "Dec 2: Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel; Wansevwan added as Shenandoah's cultivar name",
-  "Dec 14: Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr; Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo"
+  "Dec 14: Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr; Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo",
+  "Dec 26: Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite"
  ],
  "sources": {
   "directories": [
@@ -2777,6 +2778,309 @@
    "notes": [],
    "fruit": "pawpaw",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "shannondale",
+   "name": "Shannondale",
+   "aliases": [],
+   "summary": "Late-ripening historic cultivar recorded by Zimmerman in 1938.",
+   "description": "A historic pawpaw cultivar recorded in G.A. Zimmerman's 1938 and 1941 surveys, dating from around 1930. It was noted as late to very late ripening; its origin and fruit were not described. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The very late heirloom from the 1930s, now considered lost",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "tiedke",
+   "name": "Tiedke",
+   "aliases": [],
+   "summary": "Late-ripening wild selection recorded by Zimmerman in 1938.",
+   "description": "A pawpaw selected from the wild and recorded in G.A. Zimmerman's 1938 and 1941 surveys, dating from around 1930. It was noted as late to very late ripening; fruit details were not documented. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The very late wild selection from the 1930s, now considered lost",
+   "refs": [
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "propst-early",
+   "name": "Propst Early",
+   "aliases": [],
+   "summary": "Early-ripening wild selection listed in 1917.",
+   "description": "A wild pawpaw selection named on a 1917 list of pawpaw varieties, dating from around 1900. It was listed as early-ripening; its origin and fruit were not otherwise described. It appears on lists of lost pawpaw cultivars and is not known to be available.",
+   "one_liner": "The early-ripening heirloom from 1917, now considered lost",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "cheatwood",
+   "name": "Cheatwood",
+   "aliases": [],
+   "summary": "Wild selection from Gallia County, Ohio, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Gallia County, Ohio by J. Cheatwood, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Cheatwood selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "J. Cheatwood",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "cheely",
+   "name": "Cheely",
+   "aliases": [
+    "Cheeley"
+   ],
+   "summary": "Wild selection from Iuka, Illinois, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Iuka, Illinois by J. Cheely, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Cheely selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "J. Cheely",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "endicott",
+   "name": "Endicott",
+   "aliases": [],
+   "summary": "Wild selection from Villa Ridge, Illinois, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Villa Ridge, Illinois by G. Endicott, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Endicott selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "G. Endicott",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "early-best",
+   "name": "Early Best",
+   "aliases": [],
+   "summary": "Wild selection from Indiana, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Indiana by W.C. Stout, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Early Best selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "W.C. Stout",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "oswald",
+   "name": "Oswald",
+   "aliases": [],
+   "summary": "Wild selection from Hagerstown, Maryland, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Hagerstown, Maryland by E. Oswald, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Oswald selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "E. Oswald",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "roach",
+   "name": "Roach",
+   "aliases": [],
+   "summary": "Wild selection from DeKalb, Missouri, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in DeKalb, Missouri by J.C. Roach, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Roach selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "J.C. Roach",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "scott",
+   "name": "Scott",
+   "aliases": [],
+   "summary": "Wild selection from West Virginia, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in West Virginia by C.S. Scott, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Scott selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "C.S. Scott",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "arkansas-beauty",
+   "name": "Arkansas Beauty",
+   "aliases": [],
+   "summary": "Wild selection from Arkansas, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Arkansas, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Arkansas Beauty selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "hann",
+   "name": "Hann",
+   "aliases": [
+    "Hahn"
+   ],
+   "summary": "Wild selection from Arkansas, listed in 1917.",
+   "description": "A pawpaw selected from a wild tree in Arkansas, named on a 1917 list of pawpaw varieties and dating from around 1900. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Hann selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://kysu.edu/academics/college-acs/school-of-ace/pawpaw/table-3-pawpaw-cultivars.php"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "holtwood",
+   "name": "Holtwood",
+   "aliases": [],
+   "summary": "Wild selection by W. Hoopes, dating from the late 1930s.",
+   "description": "A pawpaw selected from the wild by W. Hoopes, recorded by Vines in 1960 and dated to around 1938. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Holtwood selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "W. Hoopes",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "long-john",
+   "name": "Long John",
+   "aliases": [],
+   "summary": "Selection by B. Buckman recorded by Zimmerman in 1938.",
+   "description": "A pawpaw selected by B. Buckman, who also selected 'Buckman', recorded in G.A. Zimmerman's 1938 survey and dated to around 1930. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Long John selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": {
+    "name": "B. Buckman",
+    "kind": "breeder"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "coxs-favorite",
+   "name": "Cox's Favorite",
+   "aliases": [
+    "Cox Favorite"
+   ],
+   "summary": "Wild selection listed in 1917.",
+   "description": "A pawpaw selected from the wild and named on a 1917 list of pawpaw varieties, dating from around 1900; its place of origin was not recorded. Fruit details were not documented, and it appears on lists of lost pawpaw cultivars; it is not known to be available.",
+   "one_liner": "The Cox's Favorite selection we're still learning about",
+   "refs": [
+    "https://growables.org/information/TropicalFruit/PawpawNewCropPurdue.htm",
+    "https://www.sas.upenn.edu/~dailey/Pawpaw_Missing.htm",
+    "https://recentlyextinctspecies.com/cultivars/pawpaw-cultivars-extinct-and-rediscovered"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "pawpaw",
+   "first_seen": "2026-12-26"
   }
  ],
  "listings": [
