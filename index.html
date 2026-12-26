@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Rare Fruit Deals</title>
+<title>FruitHound</title>
 <link rel="icon" href="img/brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
@@ -1182,9 +1182,9 @@ body{overflow-x:clip}
 
 <header class="top">
   <div class="bar">
-    <div class="brand" data-go="home" role="link" tabindex="0" aria-label="Rare Fruit Deals home">
-      <img class="logo" src="img/brand/fruit-hound-128.png" width="40" height="40" alt="Fruit Hound">
-      <b>Rare Fruit <span>Deals</span></b>
+    <div class="brand" data-go="home" role="link" tabindex="0" aria-label="FruitHound home">
+      <img class="logo" src="img/brand/fruit-hound-128.png" width="40" height="40" alt="FruitHound">
+      <b>Fruit<span>Hound</span></b>
     </div>
     <label class="search"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       <input id="q" type="search" placeholder="Search plants or nurseries" aria-label="Search plant varieties, breeders or nurseries" autocomplete="off"></label>
@@ -2785,7 +2785,7 @@ function aboutView() {
   const live = D.all.filter(v => v.inStock).length;
   const runs = fs.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
   return `<div class="wg-head"><div><h1>How it works</h1>
-    <p>Rare Fruit Deals finds who has a specific named variety in stock and what it costs delivered. Nothing is sold here: you buy from the nursery.</p></div></div>
+    <p>FruitHound finds who has a specific named variety in stock and what it costs delivered. Nothing is sold here: you buy from the nursery.</p></div></div>
   <div class="about">
     <div class="box"><h3>Three steps</h3><ol>
       <li><b>Pick a fruit or vegetable</b> or search for a variety. Each row shows the lowest delivered price we found.</li>
@@ -3378,10 +3378,10 @@ function render() {
   navState(); updateTray();
   const app = $("#app"), host = $("#seedsHost");
   host.hidden = S.view !== "seeds"; app.hidden = S.view === "seeds";
-  document.title = ({ wagon: "Wagon · ", prices: "Price tracker · ", sales: "Sales · ", seeds: "Seeds · ", about: "How it works · " }[S.view] || "") + "Rare Fruit Deals";
+  document.title = ({ wagon: "Wagon · ", prices: "Price tracker · ", sales: "Sales · ", seeds: "Seeds · ", about: "How it works · " }[S.view] || "") + "FruitHound";
   if (S.view === "seeds") { seedsView(); return; }
-  if (S.view === "variety") { const v = D.byKey[S.vkey]; document.title = (v ? `${v.name} ${v.F.name.toLowerCase()} · ` : "") + "Rare Fruit Deals"; app.innerHTML = profileView(); return; }
-  if (S.view === "compare") { document.title = "Compare · Rare Fruit Deals"; app.innerHTML = compareView(); return; }
+  if (S.view === "variety") { const v = D.byKey[S.vkey]; document.title = (v ? `${v.name} ${v.F.name.toLowerCase()} · ` : "") + "FruitHound"; app.innerHTML = profileView(); return; }
+  if (S.view === "compare") { document.title = "Compare · FruitHound"; app.innerHTML = compareView(); return; }
   if (S.view === "wagon") { app.innerHTML = wagonView(); return; }
   if (S.view === "prices") { app.innerHTML = pricesView(); drawCharts(); return; }
   if (S.view === "sales") { app.innerHTML = salesView(); return; }

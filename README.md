@@ -1,4 +1,4 @@
-# Rare Fruit Deals
+# FruitHound
 
 Price comparison for rare named fruit plants and perennial vegetables: every seller, with the delivered price.
 
