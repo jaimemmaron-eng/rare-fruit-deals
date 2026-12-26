@@ -1,10 +1,13 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>FruitHound</title>
+<title>FruitHound — Compare Rare Fruit Tree &amp; Berry Prices (Delivered)</title>
+<link rel="canonical" href="https://fruithound.com/">
 <link rel="icon" href="img/brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <meta name="rfd-data-base" content="data/">
-<meta name="description" content="Rare named fruit plants and perennial vegetables from every seller, with the total cost delivered to your door, checked regularly.">
+<meta name="description" content="Compare delivered prices for rare fruit trees, berries and perennial vegetables across 160+ nurseries. Every price includes shipping to your ZIP code.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="FruitHound"><meta property="og:title" content="FruitHound — Compare Rare Fruit Tree &amp; Berry Prices (Delivered)">
+<meta property="og:description" content="Delivered prices for rare fruit plants across 160+ nurseries, with shipping to your ZIP included."><meta property="og:url" content="https://fruithound.com/"><meta property="og:image" content="https://fruithound.com/img/brand/fruit-hound-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;600&display=swap">
@@ -1178,6 +1181,72 @@ body{overflow-x:clip}
 @media (max-width:640px){.px-art img.fart{width:150px;height:150px;padding:16px}}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ================= homepage redesign (Dec 2026) ================= */
+/* header: wagon sits in the top bar on wider screens; the top bar stays put, the nav row is slimmer and scrolls away */
+.wg-top{display:none;align-items:center;gap:7px;background:none;border:1px solid var(--hdr-line);border-radius:8px;color:var(--hdr-ink);padding:6px 12px;font-weight:750;font-size:14px;cursor:pointer;white-space:nowrap;min-height:38px;position:relative}
+.wg-top svg{width:22px;height:18px;color:var(--deal)}
+.wg-top:hover{background:var(--hdr2);border-color:var(--hdr-dim)}
+.wg-top[aria-current="page"]{border-color:var(--deal);color:#fff}
+.wg-top .ct{min-width:20px;height:20px;border-radius:999px;background:var(--deal);color:var(--deal-ink);font-size:11.5px;font-weight:800;display:inline-grid;place-items:center;padding:0 6px;font-variant-numeric:tabular-nums}
+.wg-top .ct[data-n="0"]{display:none}
+@media (prefers-reduced-motion:no-preference){.wg-top.bump .ct{animation:bump .4s ease-out}}
+@media (min-width:761px){
+  :root{--nav-h:58px}
+  .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:31;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+  .bar{padding:8px 16px}
+  .wg-top{display:inline-flex}
+  .mainnav{position:static;box-shadow:none}
+  .mainnav-in{padding:3px 16px}
+  .nv{min-height:34px;padding:5px 11px;font-size:13.5px}
+  .nv.wg{display:none}
+}
+/* ticker: under the hero, smaller, faded edges, paused on hover or focus, still for reduced motion */
+.ticker.bleed{border-top:0;border-bottom:1px solid var(--hdr-line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker .tk-run{font-size:11.5px;padding:5px 0}
+.ticker:hover .tk-run,.ticker:focus-within .tk-run{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.ticker{overflow-x:auto;scrollbar-width:none}.ticker::-webkit-scrollbar{display:none}.ticker .tk-run{animation:none;padding-inline:16px}.ticker .tk-run>span[aria-hidden]{display:none!important}}
+/* hero: counters and a compact two-column intent grid */
+.hx{padding-top:34px;padding-bottom:36px}
+.counters{gap:22px 30px}
+.hx-needs{flex:1 1 400px;padding:16px}
+.hx-needs .h2{font-size:20px;margin-bottom:10px}
+.hx-needs .needs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible;flex-wrap:wrap;margin:0;padding:0}
+.hx-needs .need{display:flex;justify-content:space-between;gap:8px;border-radius:10px;border:1px solid var(--hdr-line);background:rgba(255,255,255,.03);padding:8px 10px 8px 12px;min-height:42px;font-size:13.5px;font-weight:700;text-align:left;line-height:1.2;transition:background .12s,border-color .12s}
+.hx-needs .need:hover,.hx-needs .need:focus-visible{background:rgba(255,255,255,.08);border-color:var(--hot2)}
+.hx-needs .need i{background:rgba(255,122,46,.16);color:#ffb185;font-size:12px;padding:2px 8px;min-width:0;flex:none}
+/* category tiles: name, then count and starting delivered price on their own lines */
+.ctile small{flex-direction:column;justify-content:flex-start;gap:1px}
+.ctile small em{font-size:13px;white-space:nowrap}
+/* deal cards: delivered vs pickup badge, buttons pinned to the bottom edge */
+.vc-nm{margin:0;font-size:19px}
+.vc-foot{margin-top:auto;align-items:flex-end}
+.vc-hit{flex:1 0 auto;padding-bottom:10px}
+.vc-how{display:flex!important;align-items:center;gap:6px;margin-top:3px;flex-wrap:wrap}
+.pbadge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;border-radius:4px;padding:2px 6px;line-height:1.3}
+.pbadge.dl{background:var(--ok-bg,#e3f5e8);color:var(--ok,#1c7c3a)}
+.pbadge.pk{background:var(--card2);color:var(--soft);border:1px solid var(--line)}
+.vc-act{align-self:flex-end}
+/* latest catalog updates: three lines and a link */
+.upd{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.upd-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap;margin-bottom:6px}
+.upd-head .h2{font-size:17px;margin:0}
+.upd-head a{font-size:13.5px;font-weight:700}
+.upd ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.upd li{display:grid;grid-template-columns:52px auto minmax(0,1fr);gap:10px;align-items:baseline;font-size:13.5px;min-width:0}
+.upd time{font:600 12px var(--mono);color:var(--soft)}
+.upd li b{font-weight:800;white-space:nowrap}
+.upd li span{color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:560px){.upd li{grid-template-columns:44px minmax(0,1fr)}.upd li span{grid-column:2;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+.updday{margin-top:22px}
+.updday .h2{font-size:17px;margin:0 0 6px}
+.updrow{margin:0 0 8px;font-size:14px;line-height:1.5;max-width:90ch;color:var(--ink)}
+.updrow b{font-weight:800;margin-right:4px}
+@media (max-width:640px){
+  .hx{padding-top:18px;padding-bottom:20px}
+  .hx-needs{padding:12px}
+  .hx-needs .need{min-height:40px;font-size:13px;padding:7px 8px 7px 10px}
+}
 </style>
 
 <header class="top">
@@ -1194,6 +1263,7 @@ body{overflow-x:clip}
         <div class="row"><input id="zipIn" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="ZIP code"><button class="btn" type="submit">Update</button></div>
         <p id="zipMsg">Every price on the site includes shipping to this ZIP code. It's saved in this browser.</p>
       </form></div>
+    <button class="wg-top" id="wagonTop" data-go="wagon" aria-label="Wagon"><svg viewBox="0 0 30 23" fill="none" aria-hidden="true"><path d="M2.5 6.5h18.5l-2.2 9.2H4.7z" fill="currentColor"/><path d="M21 6.5l6.5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="7.5" cy="19" r="3" fill="currentColor"/><circle cx="16.5" cy="19" r="3" fill="currentColor"/></svg><span class="lbl">Wagon</span><span class="ct" data-n="0">0</span></button>
   </div>
 </header>
 <nav class="mainnav" aria-label="Site"><div class="mainnav-in">
@@ -1203,7 +1273,6 @@ body{overflow-x:clip}
   <button class="nv" id="aboutBtn" data-go="about"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M9.6 9.3a2.5 2.5 0 114 2c-.9.7-1.6 1.2-1.6 2.4M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">How it works</span></button>
   <button class="nv wg" id="wagonBtn" data-go="wagon" aria-label="Wagon"><svg viewBox="0 0 30 23" fill="none" aria-hidden="true"><path d="M2.5 6.5h18.5l-2.2 9.2H4.7z" fill="currentColor"/><path d="M21 6.5l6.5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="7.5" cy="19" r="3" fill="currentColor"/><circle cx="16.5" cy="19" r="3" fill="currentColor"/></svg><span class="lbl">Wagon</span><span class="ct" data-n="0">0</span></button>
 </div></nav>
-<div class="ticker" id="ticker" aria-label="Latest price moves" hidden></div>
 <div class="fruitbar" id="fruitbar" hidden><label class="catpick"><span>Category</span><select id="catsel" aria-label="Category"></select></label><div class="tabs-in" id="tabs" role="tablist" aria-label="Categories"></div></div>
 
 <main id="app"><div class="loading">Loading prices…</div></main>
@@ -1814,12 +1883,14 @@ S.view = "board"; S.plan = store.get("rfd.wagon.plan", "cheapest"); S.pickup = s
 const inWagon = k => W.items.some(i => i.key === k);
 const wagonCount = () => W.items.reduce((s, i) => s + (i.qty || 1), 0);
 function updateWagonBtn(bump) {
-  const b = $("#wagonBtn"); if (!b) return;
-  const n = wagonCount(), ct = b.querySelector(".ct");
-  ct.textContent = n; ct.dataset.n = n;
-  b.setAttribute("aria-label", `Wagon, ${n} plant${n === 1 ? "" : "s"}`);
-  if (S.view === "wagon") b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
-  if (bump) { b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump"); }
+  const n = wagonCount();
+  for (const b of document.querySelectorAll("#wagonBtn,#wagonTop")) {
+    const ct = b.querySelector(".ct");
+    ct.textContent = n; ct.dataset.n = n;
+    b.setAttribute("aria-label", `Wagon, ${n} plant${n === 1 ? "" : "s"}`);
+    if (S.view === "wagon") b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    if (bump) { b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump"); }
+  }
 }
 function saveWagon(bump) { store.set("rfd.wagon", W.items); updateWagonBtn(bump); }
 function wagonToggle(k) {
@@ -2604,6 +2675,41 @@ function statusHTML(runs) {
   </details>`;
 }
 
+const HOME_TITLE = "FruitHound — Compare Rare Fruit Tree & Berry Prices (Delivered)";
+// one short line from a run summary: drop the cultivar list after the colon, cap the length
+function updLine(txt) {
+  let t = String(txt || "").trim(); const c = t.indexOf(": "); if (c > 20) t = t.slice(0, c);
+  t = t.replace(/[.;]\s.*$/, "").replace(/\.$/, "");
+  return t.length > 110 ? t.slice(0, 107).replace(/\s+\S*$/, "") + "…" : t;
+}
+function updatesStrip(runs) {
+  const recent = runs.filter(x => x.r.date && x.r.summary).sort((a, b) => b.r.date.localeCompare(a.r.date) || a.f.plural.localeCompare(b.f.plural)).slice(0, 3);
+  if (!recent.length) return statusHTML(runs);
+  return `<section class="upd" aria-labelledby="upd-h">
+    <div class="upd-head"><h2 class="h2" id="upd-h">Latest catalog updates</h2><a href="#updates" data-go="updates">View all updates →</a></div>
+    <ul>${recent.map(({ f, r }) => `<li><time datetime="${esc(r.date)}">${fmtDate(r.date)}</time><b>${esc(f.plural)}</b><span>${esc(updLine(r.summary))}</span></li>`).join("")}</ul>
+  </section>`;
+}
+// history_log lines start "Dec 14: ..."; place each in the year that keeps it on or before the latest check
+function updatesView() {
+  const fs = D.fruits.filter(f => D.meta[f.id]);
+  const latest = fs.map(f => D.meta[f.id].fd.last_run?.date).filter(Boolean).sort().pop() || new Date().toISOString().slice(0, 10);
+  const [ly, lm, ld] = latest.split("-").map(Number), items = [];
+  for (const f of fs) for (const line of D.meta[f.id].fd.history_log || []) {
+    const m = /^([A-Z][a-z]{2}) (\d{1,2}):\s*(.*)$/s.exec(line); if (!m) continue;
+    const mi = MON.indexOf(m[1]); if (mi < 0) continue;
+    const y = (mi + 1) * 100 + +m[2] > lm * 100 + ld ? ly - 1 : ly;
+    items.push({ f, iso: `${y}-${String(mi + 1).padStart(2, "0")}-${m[2].padStart(2, "0")}`, txt: m[3] });
+  }
+  items.sort((a, b) => b.iso.localeCompare(a.iso) || a.f.plural.localeCompare(b.f.plural));
+  const byDay = []; for (const it of items) { const g = byDay[byDay.length - 1]; if (g && g.iso === it.iso) g.list.push(it); else byDay.push({ iso: it.iso, list: [it] }); }
+  const runs = fs.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
+  return `<div class="wg-head"><div><h1>Catalog updates</h1><p>Every change to the catalog, newest first: new varieties, new sellers and corrections. Prices and stock are re-checked every few days.</p></div><a href="#" data-go="home">← All plants</a></div>
+  ${statusHTML(runs)}
+  ${byDay.length ? byDay.map(g => `<section class="updday" aria-labelledby="d-${g.iso}"><h2 class="h2" id="d-${g.iso}">${fmtDate(g.iso)}${g.iso.slice(0, 4) !== String(ly) ? `, ${g.iso.slice(0, 4)}` : ""}</h2>
+    ${g.list.map(it => `<p class="updrow"><b>${esc(it.f.plural)}</b> ${esc(it.txt)}</p>`).join("")}</section>`).join("") : `<div class="empty">No catalog changes recorded yet.</div>`}`;
+}
+
 function frontpage(live, n) {
   const sorted = [...live].filter(v => v.best.mid != null && !v.best.suspect).sort(SORTS.deal);
   if (S.fruit !== "all") return sorted.slice(0, n);
@@ -2658,13 +2764,14 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { if (tipFor
 // ---------------------------------------------------------------- navigation, paging, filters
 S.crop = ""; S.vsold = "all"; S.vnamed = "all";
 S.lims = {}; S.limSig = ""; S.filtersOpen = false; S.soldOpen = false; S.soldKey = null; S.allOffers = null; S.intro = store.get("rfd.intro", true);
-const NAV_OF = { variety: "dealsBtn", compare: "dealsBtn", board: "dealsBtn", sales: "salesBtn", seeds: "seedsBtn", wagon: "wagonBtn", prices: "histBtn", about: "aboutBtn" };
+const NAV_OF = { variety: "dealsBtn", compare: "dealsBtn", board: "dealsBtn", sales: "salesBtn", seeds: "seedsBtn", wagon: "wagonBtn", prices: "histBtn", about: "aboutBtn", updates: "aboutBtn" };
 const SUB_OF = {};
 function navState() {
   for (const id of ["dealsBtn", "salesBtn", "seedsBtn", "wagonBtn", "moreBtn", "histBtn", "aboutBtn"]) {
     const b = $("#" + id); if (!b) continue;
     if (NAV_OF[S.view] === id || SUB_OF[S.view] === id) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   }
+  const wt = $("#wagonTop"); if (wt) { if (S.view === "wagon") wt.setAttribute("aria-current", "page"); else wt.removeAttribute("aria-current"); }
   const fb = $("#fruitbar"); if (fb) fb.hidden = !(S.view === "sales" || S.view === "prices" || (S.view === "board" && S.fruit !== "all"));
 }
 function closeMore() { const m = $("#moreMenu"); if (m && !m.hidden) { m.hidden = true; $("#moreBtn").setAttribute("aria-expanded", "false"); } }
@@ -3054,11 +3161,11 @@ function vcard(v) {
   return `<article class="vc">
     <a class="vc-hit" href="#${v.key}" data-open="${v.key}">
       <span class="vc-art">${fruitArt(v, v.inStock)}${cardBadge(v)}${S.fruit === "all" || S.view !== "board" ? `<span class="vc-fr">${esc(v.F.name)}</span>` : ""}</span>
-      <span class="vc-body"><span class="vc-nm">${esc(v.name)}${S.starred.has(v.key) ? ` <span class="starred" title="On your watch list">${ICON.star}</span>` : ""}</span>
+      <span class="vc-body"><h3 class="vc-nm">${esc(v.name)}${S.starred.has(v.key) ? ` <span class="starred" title="On your watch list">${ICON.star}</span>` : ""}</h3>
         <span class="vc-ln">${esc(lineOf(v))}</span>${chipsHTML(v, 3)}</span>
     </a>
     <div class="vc-foot">
-      <span class="vc-pr">${fPrice(v)}${v.inStock ? `<small>${b.pickup ? "pickup only" : "delivered"} · ${n} seller${n > 1 ? "s" : ""}</small>${v.savings >= 3 && !b.suspect ? `<small class="sv">${money(Math.round(v.savings))} less than the next seller</small>` : ""}${b.suspect ? `<small class="warn">check price</small>` : ""}` : `<small>${v.lastSeen ? `last seen ${money(v.lastSeen.price)}` : neverSold(v) ? "no nursery we check sells it yet" : "no price seen yet"}</small>`}</span>
+      <span class="vc-pr">${fPrice(v)}${v.inStock ? `<small class="vc-how"><span class="pbadge ${b.pickup ? "pk" : "dl"}">${b.pickup ? "Pickup only" : "Delivered"}</span>${n} seller${n > 1 ? "s" : ""}</small>${v.savings >= 3 && !b.suspect ? `<small class="sv">${money(Math.round(v.savings))} less than the next seller</small>` : ""}${b.suspect ? `<small class="warn">check price</small>` : ""}` : `<small>${v.lastSeen ? `last seen ${money(v.lastSeen.price)}` : neverSold(v) ? "no nursery we check sells it yet" : "no price seen yet"}</small>`}</span>
       <span class="vc-act">${v.inStock ? wagonBtn(v, "icon") : starBtn(v)}${cmpBtn(v)}</span>
     </div>
   </article>`;
@@ -3099,9 +3206,11 @@ function buildTicker() {
   }
   if (items.length < 4) { el.hidden = true; return; }
   const run = items.slice(0, 24).join("");
-  el.innerHTML = `<div class="tk-run">${run}<span aria-hidden="true" style="display:contents">${run}</span></div>`;
+  // the copy after the first run keeps the loop seamless; screen readers and keyboards only get the first
+  const copy = run.replace(/<a /g, '<a tabindex="-1" ');
+  el.innerHTML = `<div class="tk-run">${run}<span aria-hidden="true" style="display:contents">${copy}</span></div>`;
   el.hidden = false;
-  const setSpeed = () => { const r = el.firstElementChild; if (!r) return; const pxPerSec = innerWidth < 640 ? 24 : 34; r.style.animationDuration = `${Math.max(30, Math.round(r.scrollWidth / 2 / pxPerSec))}s`; };
+  const setSpeed = () => { const r = $("#ticker")?.firstElementChild; if (!r) return; const pxPerSec = innerWidth < 640 ? 24 : 34; r.style.animationDuration = `${Math.max(30, Math.round(r.scrollWidth / 2 / pxPerSec))}s`; };
   requestAnimationFrame(setSpeed);
   if (!buildTicker.bound) { buildTicker.bound = true; let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(setSpeed, 300); }); }
 }
@@ -3123,21 +3232,23 @@ function homeView() {
       <p class="lead">Every named variety, every nursery that has it, and what it really costs with shipping to ${esc(D.shipTo)}. <span class="lead-more">Find the one that fits your yard, then grab the best deal.</span></p>
       <div class="counters">
         <span><b>${live.length}</b><span>varieties in stock</span></span>
-        <a href="#sales" data-go="sales"><b>${sales}</b><span>on sale now</span></a>
-        <span><b>${back}</b><span>back in stock lately</span></span>
+        ${sales ? `<a href="#sales" data-go="sales"><b>${sales}</b><span>on sale now</span></a>` : ""}
+        ${back ? `<span><b>${back}</b><span>back in stock lately</span></span>` : ""}
+        <span><b>${nNurs}</b><span>nurseries tracked</span></span>
       </div>
     </div>
-    <div class="hx-needs" aria-labelledby="need-h">
+    <div class="hx-needs" role="group" aria-labelledby="need-h">
       <h2 class="h2" id="need-h">I want the one that…</h2>
-      <div class="needs">${needs.map(([k, l]) => `<button class="need" data-needgo="${k}"><i>${cnt[k]}</i>${esc(l)}</button>`).join("")}</div>
+      <div class="needs">${needs.map(([k, l]) => `<button class="need" data-needgo="${k}" aria-label="${esc(cap(l))}: ${cnt[k]} in stock"><span>${esc(l)}</span><i aria-hidden="true">${cnt[k]}</i></button>`).join("")}</div>
     </div>
   </section>
+  <div class="ticker bleed" id="ticker" role="region" aria-label="Latest price moves (scrolling, pauses on hover)" hidden></div>
   ${watchedBack.length ? `<p class="watchback" style="margin-top:18px"><b>★ Back in stock from your watch list:</b> ${watchedBack.map(v => `<a href="#${v.key}" data-open="${v.key}">${esc(v.name)}</a>`).join(", ")}</p>` : ""}
   <div class="secthead"><h2 class="h2">Pick a fruit${D.fruits.some(f => f.group_by === "crop" && D.meta[f.id]) ? " or vegetable" : ""}</h2><span class="ct">Prices include shipping to ${esc(D.shipTo)}</span></div>
   <div class="ctiles">${D.fruits.filter(f => D.meta[f.id]).map(f => {
     const l = live.filter(v => v.fruit === f.id), lows = l.map(v => v.best).filter(b => b && b.lo != null && !b.suspect && !b.pickup).map(b => b.lo).sort((a, b) => a - b);
     const rep = [...l].sort(SORTS.deal)[0] || D.all.find(v => v.fruit === f.id);
-    return `<button class="ctile" data-fruit="${f.id}"><span class="art">${rep ? fruitArt(rep) : ""}</span><b>${esc(f.plural)}</b><small><span>${l.length ? `${l.length} in stock` : "sold out for now"}</span>${lows.length ? `<em>from ${money(Math.round(lows[0]))}</em>` : ""}</small></button>`;
+    return `<button class="ctile" data-fruit="${f.id}"><span class="art">${rep ? fruitArt(rep) : ""}</span><b>${esc(f.plural)}</b><small><span>${l.length ? `${l.length} in stock` : "sold out for now"}</span>${lows.length ? `<em>from ${money(Math.round(lows[0]))} delivered</em>` : ""}</small></button>`;
   }).join("")}</div>
   ${top.length ? `<div class="secthead"><h2 class="h2">Hot right now${tip("best")}</h2><a href="#sales" data-go="sales">All ${sales} sales →</a></div><div class="vgrid">${top.map(vcard).join("")}</div>` : ""}
   <div class="how" aria-label="How it works">
@@ -3145,7 +3256,7 @@ function homeView() {
     <div><i>2</i><b>Compare every seller</b><span>Prices already include shipping to your door.</span></div>
     <div><i>3</i><b>Add to your wagon</b><span>It works out the cheapest way to order everything.</span></div>
   </div>
-  ${statusHTML(runs)}
+  ${updatesStrip(runs)}
   <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p><p><a href="#about" data-go="about">How prices and checks work</a></p></div>`;
 }
 
@@ -3345,7 +3456,7 @@ function routeFromHash() {
   if (!D.all.length) return;
   const h = decodeURIComponent(location.hash.slice(1));
   if (!h) { S.view = "board"; S.fruit = "all"; S.vkey = null; }
-  else if (["wagon", "prices", "sales", "about", "compare", "seeds"].includes(h)) S.view = h;
+  else if (["wagon", "prices", "sales", "about", "compare", "seeds", "updates"].includes(h)) S.view = h;
   else if (D.meta[h]) { S.view = "board"; S.fruit = h; }
   else { const key = D.byKey[h] ? h : D.all.find(v => v.id === h)?.key; if (key) { S.view = "variety"; S.vkey = key; S.fruit = D.byKey[key].fruit; } else return; }
   renderTabs(); render(); updateWagonBtn();
@@ -3386,7 +3497,9 @@ function render() {
   if (S.view === "prices") { app.innerHTML = pricesView(); drawCharts(); return; }
   if (S.view === "sales") { app.innerHTML = salesView(); return; }
   if (S.view === "about") { app.innerHTML = aboutView(); return; }
-  app.innerHTML = isHome() ? homeView() : fruitView();
+  if (S.view === "updates") { document.title = "Catalog updates · FruitHound"; app.innerHTML = updatesView(); return; }
+  if (isHome()) { document.title = HOME_TITLE; app.innerHTML = homeView(); buildTicker(); }
+  else app.innerHTML = fruitView();
   const s = $("#sort"); if (s) s.value = SORT_LABEL[S.sort] ? S.sort : "deal";
 }
 // a sold-out variety picked from search or a link: open the sold-out section and scroll to it
@@ -3533,7 +3646,7 @@ async function load() {
     const loaded = live.filter(f => D.meta[f.id]);
     if (loaded.length === 1) S.fruit = loaded[0].id;
     readHash();
-    renderTabs(); render(); buildTicker(); updateWagonBtn(); updateGardenBtn(); salesCount(); if (!initZipUI.done) { initZipUI(); initZipUI.done = true; }
+    renderTabs(); render(); updateWagonBtn(); updateGardenBtn(); salesCount(); if (!initZipUI.done) { initZipUI(); initZipUI.done = true; }
     if (S.open) document.getElementById(S.open)?.scrollIntoView({ block: "start" });
     else if (S.soldKey) document.getElementById(S.soldKey)?.scrollIntoView({ block: "center" });
   } catch (err) {
