@@ -1,0 +1,31 @@
+name: Build static pages
+# Rebuilds plants/, the homepage content, sitemap.xml, robots.txt and llms.txt whenever prices, the catalog or the app change.
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "data/**", "tools/prerender.mjs", "tools/package.json", "tools/package-lock.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prerender
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm --prefix tools ci --no-audit --no-fund
+      - run: node tools/prerender.mjs
+      - name: Commit the rebuilt pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A index.html plants assets sitemap.xml robots.txt llms.txt
+          if git diff --cached --quiet; then echo "No page changes"; exit 0; fi
+          git commit -m "Rebuild static pages"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

@@ -1,0 +1,8 @@
+{
+  "name": "fruithound-tools",
+  "private": true,
+  "type": "module",
+  "description": "Builds the static /plants/ pages, sitemap.xml, robots.txt and llms.txt from index.html and data/.",
+  "scripts": { "prerender": "node prerender.mjs" },
+  "dependencies": { "jsdom": "^24.1.3" }
+}
