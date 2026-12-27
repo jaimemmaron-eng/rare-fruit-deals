@@ -1,20 +1,20 @@
 {
  "fruit": "fig",
- "updated": "2026-12-15",
+ "updated": "2026-12-27",
  "scope": "Named fig (Ficus carica) cultivars that gardeners grow in zone 6b/7a: in the ground with winter protection (most figs die back and regrow from the roots there), or in pots brought into a garage or cellar for winter. Cultivars sellers describe as cold hardy are tagged. Unnamed seedlings and the ornamental climbing fig (Ficus pumila) are left out. Prices are for one plant of the size noted (usually a 1-gallon pot).",
  "last_run": {
-  "date": "2026-12-15",
-  "summary": "Added 15 fig varieties to the catalog: Smith, Florea, Stella, Battaglia Green, Black Madeira, Col de Dame Noir, Col de Dame Blanc, St. Rita, Teramo, White Madeira, LSU Scott's Black, Noire de Caromb, Danny's Delight, Sequoia and Yellow Long Neck. Longue d'Août is now recorded as another name for Nordland.",
+  "date": "2026-12-27",
+  "summary": "Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty. Strawberry Verte is now recorded as another name for Green Ischia.",
   "gaps": [
-   "Not added: LSU Hollier (sources disagree on skin and flesh color), Texas BA-1 (may be the same as Smith), Michurinska-10 (may be the same as Florea).",
-   "Condit's 1955 fig monograph was only partly read; more historic cultivars may be there."
+   "Not added: Calimyrna (needs fig-wasp pollination), White Triana (only forum notes found), Sucre Vert (may be the same as Sucrette), Grise de Tarascon (too little described).",
+   "Violette de Solliès: one source calls Brogiotto Nero a synonym, but Nero on file has pink flesh; not merged.",
+   "Ice Crystal: sources disagree on whether it fruits without the fig wasp."
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 fig varieties to the catalog: Smith, Florea, Stella, Battaglia Green, Black Madeira, Col de Dame Noir, Col de Dame Blanc, St",
-   "Rita, Teramo, White Madeira, LSU Scott's Black, Noire de Caromb, Danny's Delight, Sequoia and Yellow Long Neck",
-   "Longue d'Août is now recorded as another name for Nordland"
+   "Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty",
+   "Strawberry Verte is now recorded as another name for Green Ischia"
   ]
  },
  "history_log": [
@@ -33,7 +33,8 @@
   "Nov 15: New listings at Trees of Antiquity: Lattarula ($39.95), Violette de Bordeaux ($39.95), Brown Turkey ($39.95), Peter's Honey ($39.95), Panache ($39.95), Conadria ($39.95), Green Ischia ($39.95), Black Mission (sold out); New listings at Sooner Plant Farm: Chicago Hardy ($70); New sellers: Trees of Antiquity (Italian Honey, Violette de Bordeaux, Brown Turkey, Peter's Honey, Panache, Conadria, Verte, Black Mission sold out; $39.95 bareroot for 2027) and Sooner Plant Farm (Chicago Hardy jumbo gallon $70); Silver Run Forest Farm, Bower & Branch, Art's Nursery and Louie's Nursery had nothing in scope; New sellers Trees of Antiquity (7 named figs) and Sooner Plant Farm (Chicago Hardy)",
   "Nov 21: Added 15 fig cultivars from Alabama, Texas A&M, LSU and UC sources: Champagne, LSU Tiger, Alma, Kadota, Sal's, Osborn Prolific, Excel, Tena, Flanders, Sierra, Beall, Adriatic, Nero, Mary Lane and Early Violet; Added synonyms to six figs on file",
   "Dec 3: Catalog added 12 figs: Hartford Hardy, Ronde de Bordeaux, Takoma Violet, Grantham's Royal, Gino's Black, Marseilles Black VS, LSU Improved Celeste, Blue Giant, Bournabat, Black Ischia, White Genoa and Ventura; Synonyms added for Mary Lane, Adriatic and Black Spanish",
-  "Dec 15: Added 15 fig varieties to the catalog: Smith, Florea, Stella, Battaglia Green, Black Madeira, Col de Dame Noir, Col de Dame Blanc, St; Rita, Teramo, White Madeira, LSU Scott's Black, Noire de Caromb, Danny's Delight, Sequoia and Yellow Long Neck; Longue d'Août is now recorded as another name for Nordland"
+  "Dec 15: Added 15 fig varieties to the catalog: Smith, Florea, Stella, Battaglia Green, Black Madeira, Col de Dame Noir, Col de Dame Blanc, St; Rita, Teramo, White Madeira, LSU Scott's Black, Noire de Caromb, Danny's Delight, Sequoia and Yellow Long Neck; Longue d'Août is now recorded as another name for Nordland",
+  "Dec 27: Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty; Strawberry Verte is now recorded as another name for Green Ischia"
  ],
  "sources": {
   "directories": [
@@ -79,7 +80,11 @@
    "One Green World: 'Takoma Violet' and 'Grantham's Royal' figs listed ($29.95, 1-gal, fall preorder), not on file",
    "Logee's: 'Hartford Hardy' fig listed ($28, 4-inch pot only)",
    "One Green World: Battaglia Green, Florea, St. Rita, Teramo, Col de Dame Noir, Col de Dame Blanc, White Madeira, Noire de Caromb and Scott's Black listed for fall preorder; no listings on file (Black Madeira and Stella out of stock)",
-   "One Green World: 'Longue d'Août' fig listed; a likely synonym of Nordland"
+   "One Green World: 'Longue d'Août' fig listed; a likely synonym of Nordland",
+   "One Green World: Sucrette, Ice Crystal, Brooklyn White and Maltese Beauty figs listed (out of stock, preorder), not on file",
+   "Trees of Antiquity: 'Black Jack' fig listed ($39.95, add to cart for 2027), not on file",
+   "Peaceful Heritage: 'Malta Black' fig listed (sold out, ships spring 2027), not on file",
+   "One Green World: Strawberry Verte fig listed (out of stock); now an alias of Green Ischia"
   ]
  },
  "nurseries": [
@@ -500,7 +505,8 @@
    "tags": [],
    "aliases": [
     "Verte",
-    "Green Ischia (Verte)"
+    "Green Ischia (Verte)",
+    "Strawberry Verte"
    ],
    "summary": "Green-skinned fig with strawberry-red flesh, from the island of Ischia.",
    "description": "Bears medium figs with green to yellow-green skin and bright strawberry-red, sweet flesh, so birds tend to leave them alone. Productive and moderately hardy; best with winter protection in zone 6b.",
@@ -1828,6 +1834,298 @@
    "color": "yellow",
    "fruit": "fig",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "little-miss-figgy",
+   "name": "Little Miss Figgy",
+   "aliases": [
+    "LMF01"
+   ],
+   "summary": "Dwarf sport of Violette de Bordeaux with large burgundy figs.",
+   "description": "Found in 2010 by Michael Nobles as a branch mutation of Violette de Bordeaux in a container at his South Carolina nursery, and patented in the US. It is a dwarf, compact plant about 3 to 4 feet tall and wide with very short internodes, bearing large, sweet, burgundy figs prolifically along the branches. It can give two crops a year, a breba crop and a main crop, and the RHS notes it tolerates about -15°C.",
+   "one_liner": "The dwarf for a patio pot",
+   "refs": [
+    "https://patents.google.com/patent/USPP27929",
+    "https://www.rhs.org.uk/plants/plants-blogs/plants/october-2021/Ficus-carica-Little-Miss-Figgy"
+   ],
+   "breeder": {
+    "name": "Michael Nobles",
+    "kind": "breeder",
+    "source": "https://patents.google.com/patent/USPP27929"
+   },
+   "awards": [],
+   "notes": [
+    "Finalist (not winner) in RHS Chelsea Plant of the Year."
+   ],
+   "color": "dark",
+   "tags": [
+    "Compact"
+   ],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "black-jack",
+   "name": "Black Jack",
+   "aliases": [],
+   "summary": "Semi-dwarf California fig with large, elongated purple-brown figs.",
+   "description": "A semi-dwarf fig sold widely on the West Coast, bearing large to very large, elongated purplish-brown figs with strawberry-colored flesh and a sweet flavor compared to Black Mission. It is self-fertile and can be kept to about 6 feet with pruning, so it suits small gardens and containers. Sources list it for zones 7 to 11 and describe the harvest as late.",
+   "one_liner": "The semi-dwarf dark fig you can keep pot-sized",
+   "refs": [
+    "https://www.monrovia.com/black-jack-fig.html",
+    "https://www.treesofantiquity.com/collections/all/products/black-jack-tree"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "dark",
+   "tags": [
+    "Compact"
+   ],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "bornholm",
+   "name": "Bornholm",
+   "aliases": [
+    "Bornholm's Diamond",
+    "Bornholms Diamant",
+    "Bornholm's Diamant"
+   ],
+   "summary": "Danish fig from the island of Bornholm, grown for cool climates.",
+   "description": "A Danish fig from the Baltic island of Bornholm, bearing medium, round figs with red-brown to purple skin and sweet, juicy, strawberry-red flesh. It is self-fertile, and Lubera rates established plants frost-tolerant to about -20°C, with young plants needing winter protection; it can regrow from the roots after a hard freeze. The main crop ripens early, from late July in its home climate.",
+   "one_liner": "The Danish fig for cool, short summers",
+   "refs": [
+    "https://www.luberaedibles.com/en/products/bornholm",
+    "https://www.rhs.org.uk/plants/537095/ficus-carica-bornholms-diamond-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "brown",
+   "tags": [
+    "Cold hardy"
+   ],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "violette-de-sollies",
+   "name": "Violette de Solliès",
+   "aliases": [
+    "Bourjassotte Noire",
+    "Bourjasotte Noire",
+    "Figue de Solliès",
+    "Violette Sollies"
+   ],
+   "summary": "The protected-origin black fig of Solliès-Pont in Provence.",
+   "description": "The traditional dark fig of Solliès-Pont in the Var, Provence, where its fruit carries a protected designation of origin; it is thought to descend from figs of Burjassot near Valencia. The figs are large and top-shaped, with near-black purple skin and dark red, sweet, berry-like flesh. The self-fertile tree is vigorous and spreading, giving one main crop from late summer into autumn.",
+   "one_liner": "The famous Provençal black fig with berry-like flesh",
+   "refs": [
+    "https://specialtyproduce.com/produce/Bourjasotte_Noire_Sollies_Figs_23061.php",
+    "https://www.promessedefleurs.ie/gardening-tips/advicesheet/6-fig-trees-for-the-southern-half-of-france/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Specialty Produce lists Brogiotto Nero as a synonym; that name is already an alias of Nero on file, so it was not added here."
+   ],
+   "color": "dark",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "sucrette",
+   "name": "Sucrette",
+   "aliases": [],
+   "summary": "Green-skinned, red-fleshed fig described as very sweet.",
+   "description": "A green-skinned fig with red flesh, described by One Green World as extremely sweet with a hint of something tropical. The tree is self-fertile, grows 10 to 20 feet unless pruned, and is rated hardy to about 0 to 5°F (zone 7b). It ripens mid-season to late, from late September into October.",
+   "one_liner": "The very sweet green fig for warm spots",
+   "refs": [
+    "https://onegreenworld.com/product/sucrette-fig/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "janice-seedless-kadota",
+   "name": "Janice Seedless Kadota",
+   "aliases": [
+    "Janice",
+    "Janice Seedless"
+   ],
+   "summary": "Near-seedless sport of Kadota with larger yellow-green figs.",
+   "description": "A branch sport of Kadota found in Southern California and patented by Percy W. Rosenbaum. The yellow-green figs are larger than Kadota's, sweet and mild with amber flesh, and nearly seedless, lacking the hard seed coats. The tree otherwise resembles Kadota and bears several crops from August until frost, the heaviest around October.",
+   "one_liner": "The Kadota with almost no seeds",
+   "refs": [
+    "https://patents.google.com/patent/USPP8254"
+   ],
+   "breeder": {
+    "name": "Percy W. Rosenbaum",
+    "kind": "breeder",
+    "source": "https://patents.google.com/patent/USPP8254"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "gustis-ficcolino",
+   "name": "Gustis Ficcolino",
+   "aliases": [
+    "Ficcolino"
+   ],
+   "summary": "Compact Swiss bush fig with two crops of small yellow figs.",
+   "description": "A recent compact fig from Switzerland sold under the Gustis name, growing to about 1.6 to 1.9 m as a bush suited to containers. It bears small to medium, pear-shaped figs with greenish-yellow skin and very sweet red flesh in two crops, late June and September to October. It is self-fertile and rated hardy to about -15°C, regrowing from the base after colder winters.",
+   "one_liner": "The compact two-crop bush for a container",
+   "refs": [
+    "https://www.promessedefleurs.ie/fruit-trees/fruit-trees-by-variety/fig-trees/ficus-carica-gustis-ficcolino.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "yellow",
+   "tags": [
+    "Compact"
+   ],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "ice-crystal",
+   "name": "Ice Crystal",
+   "aliases": [],
+   "summary": "Fig grown mainly for its deeply cut, lacy leaves.",
+   "description": "A fig grown mainly for its ornamental, deeply divided leaves, which turn yellow in autumn; it holds the RHS Award of Garden Merit and an H5 hardiness rating. The RHS describes green figs ripening to purple, but One Green World says its clone may not set fruit without pollination by the fig wasp, so fruiting in North America is uncertain. It makes a bushy plant 2.5 to 4 m tall.",
+   "one_liner": "The lacy-leaved fig grown more for looks than fruit",
+   "refs": [
+    "https://www.rhs.org.uk/plants/251117/ficus-carica-ice-crystal-f/details",
+    "https://onegreenworld.com/product/ice-crystal-fig/"
+   ],
+   "breeder": null,
+   "awards": [
+    "RHS Award of Garden Merit"
+   ],
+   "notes": [],
+   "color": "green",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "precoce-de-dalmatie",
+   "name": "Précoce de Dalmatie",
+   "aliases": [
+    "Dalmatie",
+    "Precoce de Dalmatie"
+   ],
+   "summary": "Early, compact Dalmatian fig with large yellow-green figs.",
+   "description": "An old fig thought to come from the island of Hvar on the Dalmatian coast. It bears large, pear-shaped figs with yellow-green skin and sweet flesh in two crops, and is known as early-ripening, with fruit from late summer in the UK. The plant stays compact and bushy at about 2.5 to 3 m, suits containers or a warm wall, and the RHS rates it H4.",
+   "one_liner": "The early compact fig for a short summer",
+   "refs": [
+    "https://www.rhs.org.uk/plants/196734/ficus-carica-precoce-de-dalmatie-f/details",
+    "https://www.pepinieres-minier.fr/en/node/463542"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "green",
+   "tags": [
+    "Compact"
+   ],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "goutte-dor",
+   "name": "Goutte d'Or",
+   "aliases": [
+    "Dorée",
+    "Doree",
+    "Goutte de Miel",
+    "Drop of Gold"
+   ],
+   "summary": "French two-crop fig with golden-yellow, honey-sweet figs.",
+   "description": "A French fig with elongated, golden-yellow figs whose sweet, juicy flesh has a honey-like aroma. It is self-fertile and bears two crops, from late July into September, on a compact tree about 2.5 m tall that suits pots. It is rated hardy to about -15°C and can regrow from the base after harder freezes.",
+   "one_liner": "The golden honey fig on a compact tree",
+   "refs": [
+    "https://www.promessedefleurs.ie/fruit-trees/fruit-trees-by-variety/fig-trees/fig-tree-goutte-d-or-ficus-carica.html",
+    "https://www.rhs.org.uk/plants/333252/ficus-carica-doree-f/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "yellow",
+   "tags": [
+    "Compact"
+   ],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "brooklyn-white",
+   "name": "Brooklyn White",
+   "aliases": [],
+   "summary": "East Coast pass-around fig with yellow skin and strawberry-jam flesh.",
+   "description": "A fig long passed around on the East Coast, traced to plantings by immigrants in New York City. It bears bright yellow figs with light red flesh and a sweet strawberry-jam flavor, with a breba crop followed by a large main crop from late August to September. The self-fertile tree is vigorous, rated zone 7 and perhaps 6, and can regrow from the roots after a hard winter.",
+   "one_liner": "The New York heirloom white fig with jammy flavor",
+   "refs": [
+    "https://onegreenworld.com/product/brooklyn-white-fig-tree/",
+    "https://plantingjustice.org/products/brooklyn-white-fig"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "yellow",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "malta-black",
+   "name": "Malta Black",
+   "aliases": [],
+   "summary": "Mt. Etna-type dark fig, productive into frost.",
+   "description": "A Mt. Etna-type fig with medium, dark purple-black figs, reddish pulp and a medium-rich flavor. The tree is strong-growing, very productive and self-fertile, ripening early to mid-season and continuing until frost. Peaceful Heritage rates it for zones 6b to 10 with winter protection in zone 6.",
+   "one_liner": "The productive Etna-type black fig for zone 7",
+   "refs": [
+    "https://peacefulheritage.com/products/malta-black-fig-tree-naturally-grown"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "dark",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "maltese-beauty",
+   "name": "Maltese Beauty",
+   "aliases": [],
+   "summary": "Round, black-skinned Maltese fig with red flesh and honey flavor.",
+   "description": "A fig from Malta with round, black, lightly speckled figs and red flesh that tastes of honey with a possible hint of peach, milder than many dark figs. The self-fertile tree grows 8 to 15 feet unless pruned and is rated hardy to about 0 to 5°F (zone 7). It ripens mid to late, September through November.",
+   "one_liner": "The mild honey-flavored black fig from Malta",
+   "refs": [
+    "https://onegreenworld.com/product/maltese-beauty-fig-tree/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "dark",
+   "tags": [],
+   "fruit": "fig",
+   "first_seen": "2026-12-27"
   }
  ],
  "listings": [
