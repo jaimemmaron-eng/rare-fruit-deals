@@ -2164,7 +2164,7 @@ function profileView() {
     <div class="ph-foot"><span>${S.starred.has(v.key) ? "★ You're watching this one. It's called out at the top of the home page when it's back or cheaper." : "Tap Watch to keep an eye on this one."}</span><button data-hist="${v.key}">Full price tracker →</button></div>
   </div></section>` : ""}
   ${pr.list.length ? `<section class="psec" id="p-pair"><h2 class="h2">${esc(pr.title)}</h2><p class="lead2">${esc(pr.sub)}</p><div class="pairs">${pr.list.map(fpick).join("")}</div></section>` : ""}
-  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p></div>`;
+  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}</div>`;
 }
 
 function compareView() {
