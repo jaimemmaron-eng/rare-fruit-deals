@@ -1,18 +1,20 @@
 {
  "fruit": "raspberry",
- "updated": "2026-12-16",
+ "updated": "2026-12-28",
  "scope": "Specialty raspberries only: black, purple, gold/yellow, thornless or otherwise unusual. Ordinary red types (Heritage, Caroline, Joan J, Polana, Encore, Nova, Latham, Killarney and similar) are deliberately left out.",
  "last_run": {
-  "date": "2026-12-16",
-  "summary": "Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas. Glen Coe is now recorded as another name for Glencoe.",
+  "date": "2026-12-28",
+  "summary": "Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy).",
   "gaps": [
-   "Catalog: Promyk, Jantar, Heban/Hiban, Godiva, Wawi, Gregg, Rex and Fertodi Aranyfurt are documented names not yet added; several need better descriptions."
+   "Most heirloom additions rest on 1900s manuals; no current nursery stock found for them tonight.",
+   "Two chestofbooks pages needed a search link before they could be opened."
   ],
   "checked": [],
-  "held": [],
+  "held": [
+   "new variety glen-lyon: breeder/award without a source url (added without them)"
+  ],
   "notes": [
-   "Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas",
-   "Glen Coe is now recorded as another name for Glencoe"
+   "Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy)"
   ]
  },
  "history_log": [
@@ -50,7 +52,8 @@
   "Nov 16: Checked five new sellers (Seeds 'n Such, Prairie Gardens, Cornell Farm, Loen Nursery, Pandy's Garden Center) and the NARBA nursery list; None had in-scope named raspberries that ship to NJ at a trackable per-plant price, so no new nurseries or varieties were added; Searched for new specialty-raspberry sellers",
   "Nov 22: Catalog: added gold Kiwigold, Graton Gold and Goldie; Black Allegany, Huron, Dundee and New Logan; Purple Sodus, Clyde, Amethyst and Estate; And the thornless red Glen Ample",
   "Dec 4: Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth; Purple Columbian; Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow; And the thornless dwarf Raspberry Shortcake",
-  "Dec 16: Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas; Glen Coe is now recorded as another name for Glencoe"
+  "Dec 16: Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas; Glen Coe is now recorded as another name for Glencoe",
+  "Dec 28: Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy)"
  ],
  "sources": {
   "directories": [
@@ -2080,6 +2083,260 @@
    "notes": [],
    "fruit": "raspberry",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "gregg",
+   "name": "Gregg",
+   "aliases": [
+    "Western Triumph"
+   ],
+   "color": "black",
+   "summary": "Large late heirloom black raspberry from Indiana.",
+   "description": "An old heirloom black raspberry from Indiana, widely grown around 1900 and also known as Western Triumph. The berries are large, roundish and quite firm with a gray bloom, a good market berry though not the finest in flavor. It ripens late in the black raspberry season and does best on strong soil with good care.",
+   "one_liner": "The big late heirloom blackcap of the 1900s",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Black-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "souhegan",
+   "name": "Souhegan",
+   "aliases": [],
+   "color": "black",
+   "summary": "Early, prolific heirloom black raspberry from New Hampshire.",
+   "description": "An old black raspberry from New Hampshire, widely planted in the East and West by 1900. The berries are medium to large and jet-black without bloom, and one 1903 guide rated it the best-flavored black cap. It is early-ripening, coming in around the time of the later strawberries, and very prolific.",
+   "one_liner": "The very early heirloom blackcap, rated tops for flavor",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Black-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "palmer",
+   "name": "Palmer",
+   "aliases": [
+    "Acme"
+   ],
+   "color": "black",
+   "summary": "Early, productive heirloom black raspberry from Ohio.",
+   "description": "An heirloom black raspberry from Ohio, also called Acme, widely planted commercially around 1900. The berries are large, roundish and of good quality. It is early-ripening, described as the first black raspberry to ripen, on vigorous, hardy and very productive canes.",
+   "one_liner": "The first-to-ripen heirloom blackcap from Ohio",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Black-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "ohio",
+   "name": "Ohio",
+   "aliases": [
+    "Alden"
+   ],
+   "color": "black",
+   "summary": "Mid-season heirloom black raspberry grown for drying.",
+   "description": "An heirloom black raspberry from New York, also known as Alden. The berries are medium, uniform in size, firm and rather dry and seedy, with a heavy bloom, which made it a favorite for dried berries because it gave more dried fruit per bushel. It ripens mid-season, between Souhegan and Gregg, and ships well.",
+   "one_liner": "The firm, dry heirloom blackcap grown for drying",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Black-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "mills",
+   "name": "Mills",
+   "aliases": [
+    "Mills' No. 15"
+   ],
+   "color": "black",
+   "summary": "Gregg seedling black raspberry from New York, noted for quality.",
+   "description": "A black raspberry from New York, raised as a seedling of Gregg. The berries are medium to large, firm, juicy and sweet, rated very good to best in quality, with a long fruiting period. The canes are vigorous and productive but described as less hardy in harsher climates.",
+   "one_liner": "The sweet Gregg seedling with a long picking season",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Black-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "hilborn",
+   "name": "Hilborn",
+   "aliases": [],
+   "color": "black",
+   "summary": "Large glossy heirloom black raspberry from Ontario.",
+   "description": "An heirloom black raspberry from Ontario, Canada, popular across the continent around 1900. The berries are large, glossy black with a gray bloom, firm, quite juicy and sweet.",
+   "one_liner": "The sweet, glossy heirloom blackcap from Ontario",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "doolittle",
+   "name": "Doolittle",
+   "aliases": [
+    "American Improved"
+   ],
+   "color": "black",
+   "summary": "One of the oldest named black raspberries, from New York.",
+   "description": "One of the oldest named black raspberries, from New York, also sold as American Improved and still widely grown in the early 1900s. The berries are medium and roundish with firm, juicy flesh and a pleasant subacid flavor.",
+   "one_liner": "The pioneer among named blackcaps",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "lovett",
+   "name": "Lovett",
+   "aliases": [],
+   "color": "black",
+   "summary": "Early, sweet black raspberry from Ohio with nearly thornless canes.",
+   "description": "A black raspberry from Ohio, much grown in Ohio and New Jersey around 1900. The jet-black berries are slightly smaller than Gregg, firm and sweet with small seeds, very good for a black cap. It is early-ripening, and its canes are described as nearly thornless.",
+   "one_liner": "The nearly thornless heirloom blackcap with small seeds",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "smith-prolific",
+   "name": "Smith Prolific",
+   "aliases": [],
+   "color": "black",
+   "summary": "Very large heirloom black raspberry valued for drying and canning.",
+   "description": "An heirloom black raspberry from New York. The jet-black berries are very large for a black cap, firm and sweet, and were especially valued for drying and canning in New Jersey and New York. The canes are stiff with many laterals.",
+   "one_liner": "The big heirloom blackcap for drying and canning",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "nemaha",
+   "name": "Nemaha",
+   "aliases": [],
+   "color": "black",
+   "summary": "Large heirloom black raspberry from Nebraska.",
+   "description": "An heirloom black raspberry from Nebraska, popular in the West and in New York around 1900. The berries are large, black with some bloom, firm and juicy, rated better in quality than Gregg in the West.",
+   "one_liner": "The large heirloom blackcap from the Nebraska plains",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "earhart",
+   "name": "Earhart",
+   "aliases": [],
+   "color": "black",
+   "summary": "Early Illinois black raspberry that often gives a light fall crop.",
+   "description": "An old black raspberry from Illinois. The berries are medium, roundish and shiny jet-black, juicy and mildly acid. It is early-ripening and often bears a light second crop in autumn.",
+   "one_liner": "The old blackcap that often gives a bonus fall crop",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/The-Raspberry.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "cardinal",
+   "name": "Cardinal",
+   "aliases": [],
+   "color": "purple",
+   "summary": "Large purple-red raspberry from Kansas, rich-flavored for canning.",
+   "description": "An heirloom purple raspberry from Kansas. The berries are large and purplish-crimson with a rich, sprightly raspberry flavor, rated better than Shaffer and valued for canning. The canes are very large and vigorous; it roots from the tips when young and later also sends up suckers, and it ripens mid-season.",
+   "one_liner": "The rich-flavored heirloom purple for canning",
+   "refs": [
+    "https://chestofbooks.com/gardening-horticulture/American-Horticultural-Manual-Vol2/Purple-Cane-Raspberry-Varieties-Rubus-Neglectus.html",
+    "https://chestofbooks.com/gardening-horticulture/Thomas-Joseph-Dwyer/Guide-To-Hardy-Fruits-And-Ornamentals/Raspberries-Pink-Varieties.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "glen-lyon",
+   "name": "Glen Lyon",
+   "aliases": [],
+   "color": "red",
+   "summary": "Spine-free early red raspberry from the James Hutton Institute.",
+   "description": "A spine-free summer-fruiting red raspberry from the Scottish breeding program of the James Hutton Institute. The berries are moderate in size, slightly conical, bright and firm with an acidic raspberry flavor and good shelf life. It ripens early to mid-season on thornless, upright canes, and is susceptible to raspberry bushy dwarf virus.",
+   "one_liner": "The thornless Scottish red with firm, bright berries",
+   "refs": [
+    "https://fruitbreeding.hutton.ac.uk/RaspberryGlenLyon.asp"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "glen-moy",
+   "name": "Glen Moy",
+   "aliases": [],
+   "color": "red",
+   "summary": "Early spine-free red raspberry with heavy crops.",
+   "description": "A Scottish summer-fruiting red raspberry on spine-free canes of moderate vigor. It is early-ripening and bears heavy crops of large, good-flavored berries, with some resistance to aphids.",
+   "one_liner": "The early thornless red with heavy crops",
+   "refs": [
+    "https://www.rhs.org.uk/plants/87734/rubus-idaeus-glen-moy-pbr-(f)/details"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "raspberry",
+   "first_seen": "2026-12-28"
   }
  ],
  "listings": [
