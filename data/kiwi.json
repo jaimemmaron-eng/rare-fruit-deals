@@ -1,20 +1,21 @@
 {
  "fruit": "kiwi",
- "updated": "2026-12-17",
+ "updated": "2026-12-29",
  "scope": "Named hardy kiwi cultivars: Actinidia arguta (kiwiberry), A. kolomikta and A. polygama (silver vine), including named male pollinators. Fuzzy kiwi (A. deliciosa: Hayward, Saanichton, Elmwood, Jenny and similar) is left out because it isn't reliably hardy in zone 6b. Most hardy kiwis need a male vine nearby; each variety is tagged female, male or self-fertile.",
  "last_run": {
-  "date": "2026-12-17",
-  "summary": "Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova.",
+  "date": "2026-12-29",
+  "summary": "Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets.",
   "gaps": [
-   "Russian VNIISP cultivar catalogue (vk.ru) could not be read, so the Russian-registered kolomikta, arguta and polygama cultivars (Vinogradnaya, Lakomka, Primorskaya, Abrikosovaya and others) still need descriptions.",
-   "Not added yet (thin documentation or left for another night): Kuilv, Longcheng No. 2, Cheongsan, Daesung, Chilbo, Rima, Rubinovaya, Karavaievskaya Urozhainaya, Maki, Ambrosia, Julia, Domino, Lucy, and the males Prince Jumbo, Nostino and Romeo.",
-   "Fruit color of the Kyiv and Korean additions is not documented in the sources read, so color is left blank.",
-   "Sources disagree on Broadmore's fruit size and on Kokuwa's ripening time."
+   "Skipped Leningradskaya Krupnoplodnaya: may be the same Pavlovsk selection as 'Krupnoplodnaya' already on file",
+   "Skipped Nadezhda and Chempion (sources disagree on species or ripening), Tuzemka and Taezhny Izumrud (seller pages show identical copied data)",
+   "VSTISP's VK cultivar catalogue (vk.ru/@vstisp-aktinidii) could not be fetched; sad-i-ogorod.com was rate-limited by the fetch service for some pages (Priusadebnaya, Prelestnaya not read)",
+   "Italian VIP Green / VIP Red kiwiberries found in one review only; left for a later run",
+   "Skipped the silver vine Abrikosovaya (Kolbasina): named in two sources but neither gives its sex or fruit details"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova"
+   "Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets"
   ]
  },
  "history_log": [
@@ -51,7 +52,8 @@
   "Nov 17: New listings at One Green World: USDA Male ($24.95); New listings at Planting Justice: Hot Pepper (sold out), Pavel (sold out), Vera's Pride (sold out); New listings at Folk Rock Farm: Anna (sold out), Ken's Red (sold out), Clark (sold out); New: Folk Rock Farm (RI; Anna, Ken's Red, Clark, all sold out until spring 2027), the USDA Male kolomikta at One Green World, and Planting Justice's sold-out silver vines Hot Pepper, Pavel and Vera's Pride; Perfect Plants, Nutcracker Nursery and Pine River Blooms had nothing usable",
   "Nov 23: Catalog: added Dr; Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha",
   "Dec 5: Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan; September Sun now also answers to Sentyabrskaya; Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan",
-  "Dec 17: Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova"
+  "Dec 17: Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova",
+  "Dec 29: Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets"
  ],
  "sources": {
   "directories": [
@@ -2700,6 +2702,334 @@
    "notes": [],
    "fruit": "kiwi",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "lakomka",
+   "name": "Lakomka",
+   "aliases": [],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Pineapple-scented Russian arctic kiwi from E. I. Kolbasina.",
+   "description": "A Russian Actinidia kolomikta bred by E. I. Kolbasina at the Moscow branch of the Vavilov Institute and listed in the Russian State Register. Small olive-green fruit of about 4 g is sweet-tart with a pineapple aroma and ripens mid-season, in mid-August. Described as cold-hardy and relatively resistant to disease and pests. Needs a kolomikta male such as 'Adam'.",
+   "one_liner": "The sweet-tart, pineapple-scented kolomikta",
+   "refs": [
+    "https://sad-i-ogorod.com/katalog/plodovye/aktinidiya/actinidia_kolomikta_lakomka/",
+    "https://core.ac.uk/download/235274527.pdf",
+    "https://elpub.vir.nw.ru/jour/article/download/2414/825"
+   ],
+   "breeder": {
+    "name": "E. I. Kolbasina, Moscow branch of the Vavilov Institute (VIR)",
+    "kind": "university",
+    "source": "https://core.ac.uk/download/235274527.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "vafelnaya",
+   "name": "Vafelnaya",
+   "aliases": [
+    "Waffle",
+    "Vafelnaja"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Banana-noted Russian arctic kiwi from Kolbasina and Kozak (1999).",
+   "description": "A Russian Actinidia kolomikta bred by E. I. Kolbasina and N. V. Kozak and registered in 1999. Elongated olive-green fruit up to about 3 cm and 6-7 g is sweet with a banana note and ripens in mid-August; overripe fruit tends to drop. Rated very cold-hardy (USDA zone 3), with yields of up to about 6 kg per vine. Needs a kolomikta male.",
+   "one_liner": "The very cold-hardy kolomikta with a banana note",
+   "refs": [
+    "https://sad-i-ogorod.com/katalog/plodovye/aktinidiya/actinidia_kolomikta_vafelnaya/",
+    "https://agronom.info/en/p/actinidia-waffle-70576.html"
+   ],
+   "breeder": {
+    "name": "Federal Scientific Center for Horticulture / VSTISP, Moscow (E. I. Kolbasina, N. V. Kozak)",
+    "kind": "university",
+    "source": "https://agronom.info/en/p/actinidia-waffle-70576.html"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "pamyati-kolbasinoy",
+   "name": "Pamyati Kolbasinoy",
+   "aliases": [
+    "Pamyati Kolbasinoj",
+    "Memory of Kolbasina",
+    "Memorial of Kolbasina"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Large-fruited Russian arctic kiwi named for breeder E. I. Kolbasina (2013).",
+   "description": "A Russian Actinidia kolomikta registered in 2013 by the Federal Scientific Center for Horticulture and named in memory of the breeder E. I. Kolbasina. It is described as large-fruited for the species, with cylindrical fruit up to about 9.5 g that is sweet-tart and juicy and ripens early. Yields are about 5 kg per vine. Needs a kolomikta male.",
+   "one_liner": "The large-fruited early kolomikta named for its breeder",
+   "refs": [
+    "https://agronom.info/en/p/actinidia-kolomicta-memorial-of-kolbasina-70555.html",
+    "https://core.ac.uk/download/235274527.pdf",
+    "https://aif.ru/dacha/garden/mini-kivi_chto_takoe_aktinidiya_i_kak_vyrastit_eyo_na_svoyom_uchastke"
+   ],
+   "breeder": {
+    "name": "Federal Scientific Center for Horticulture / VSTISP, Moscow (S. K. Temirbekova, E. I. Kolbasina, I. M. Kulikov, N. V. Kozak)",
+    "kind": "university",
+    "source": "https://agronom.info/en/p/actinidia-kolomicta-memorial-of-kolbasina-70555.html"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "koroleva-sada",
+   "name": "Koroleva Sada",
+   "aliases": [
+    "Garden Queen",
+    "Koroleva Sada Kolomikta"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Early, apple-scented Russian arctic kiwi from Kolbasina (1999).",
+   "description": "A Russian Actinidia kolomikta from E. I. Kolbasina's program, registered in 1999; the name means 'queen of the garden'. Olive fruit of about 4 g, sometimes with a rosy tint, is sweet-tart with a strong apple aroma and is early-ripening, around early August. Described as very cold-hardy (to about -35C) with variegated leaves on a 7-9 m vine. Needs a kolomikta male.",
+   "one_liner": "The early kolomikta with an apple aroma",
+   "refs": [
+    "https://agronom.info/en/p/actinidia-garden-queen-70578.html",
+    "https://core.ac.uk/download/235274527.pdf"
+   ],
+   "breeder": {
+    "name": "Federal Scientific Center for Horticulture / VSTISP, Moscow (E. I. Kolbasina, N. V. Kozak)",
+    "kind": "university",
+    "source": "https://agronom.info/en/p/actinidia-garden-queen-70578.html"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "nakhodka",
+   "name": "Nakhodka",
+   "aliases": [
+    "Nahodka",
+    "Nakhodka Kolomikta"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Small, strawberry-pineapple-scented Russian arctic kiwi.",
+   "description": "A Russian Actinidia kolomikta whose name means 'find'. Small dark-green fruit of about 3-5 g with light stripes is sweet-tart with a strawberry-pineapple aroma, and the seller notes it lacks the throat-tickling astringency of some kiwis. It ripens mid-season, mid-August to early September, and fully ripe fruit drops. Rated very cold-hardy (USDA zone 3). Needs a kolomikta male.",
+   "one_liner": "The very cold-hardy kolomikta without the throat tickle",
+   "refs": [
+    "https://sad-i-ogorod.com/katalog/plodovye/aktinidiya/actinidia_kolomikta_nahodka/",
+    "https://www.mdpi.com/2311-7524/10/12/1335"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "festivalny",
+   "name": "Festivalny",
+   "aliases": [
+    "Festivalnyj",
+    "Festival"
+   ],
+   "sex": "male",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Male (pollinator)",
+    "A. kolomikta"
+   ],
+   "summary": "Russian male arctic kiwi with variegated leaves, a pollinator.",
+   "description": "A Russian male Actinidia kolomikta grown as a pollinator for kolomikta females; it bears no fruit itself. White flowers open in early summer, and from about the second year its leaves turn patchily white and pink. Rated cold-hardy to USDA zone 4.",
+   "one_liner": "The variegated kolomikta male to pollinate your females",
+   "refs": [
+    "https://sad-i-ogorod.com/katalog/plodovye/aktinidiya/actinidia_kolomikta_festivalnyj/",
+    "https://www.mdpi.com/2311-7524/10/12/1335"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "krasna-devitsa",
+   "name": "Krasna Devitsa",
+   "aliases": [
+    "Krasnaya Devitsa",
+    "Krasna Devica"
+   ],
+   "sex": "female",
+   "species": "polygama",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. polygama"
+   ],
+   "summary": "Orange-fruited Russian silver vine bred for milder flavor (2017).",
+   "description": "A Russian Actinidia polygama (silver vine) bred at the Federal Scientific Center for Horticulture and entered in the State Register in 2017. Cylindrical orange fruit of about 4-5 g is sweet with a slight peppery aroma, bred to reduce the sharp taste of unripe silver vine fruit. It is late-ripening, in early to mid September, and described as winter-hardy with strongly variegated leaves. Needs a male; 'Dobry Molodets' was bred as its pollinator.",
+   "one_liner": "The orange silver vine bred to tame the peppery bite",
+   "refs": [
+    "https://sad-i-ogorod.com/katalog/plodovye/aktinidiya/actinidia_polygama_krasna_devica/",
+    "https://proceedings.kubsau.ru/eng/issue/2018/73/95-99",
+    "https://elpub.vir.nw.ru/jour/article/download/2414/825"
+   ],
+   "breeder": {
+    "name": "Federal Scientific Center for Horticulture / VSTISP, Moscow (Z. A. Imamkulova, N. V. Kozak, E. I. Kolbasina, I. M. Kulikov)",
+    "kind": "university",
+    "source": "https://sad-i-ogorod.com/katalog/plodovye/aktinidiya/actinidia_polygama_krasna_devica/"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "dobry-molodets",
+   "name": "Dobry Molodets",
+   "aliases": [
+    "Dobrii Molodets",
+    "Dobryi Molodets"
+   ],
+   "sex": "male",
+   "species": "polygama",
+   "color": null,
+   "tags": [
+    "Male (pollinator)",
+    "A. polygama"
+   ],
+   "summary": "Russian male silver vine, pollinator for Krasna Devitsa.",
+   "description": "A Russian male Actinidia polygama (silver vine) from the Federal Scientific Center for Horticulture, used as the pollinator for 'Krasna Devitsa'. It bears no fruit and is described as having increased winter hardiness.",
+   "one_liner": "The male silver vine to pollinate Krasna Devitsa",
+   "refs": [
+    "https://proceedings.kubsau.ru/eng/issue/2018/73/95-99",
+    "https://elpub.vir.nw.ru/jour/article/download/2414/825"
+   ],
+   "breeder": {
+    "name": "Federal Scientific Center for Horticulture / VSTISP, Moscow",
+    "kind": "university",
+    "source": "https://elpub.vir.nw.ru/jour/article/download/2414/825"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "prelestnaya",
+   "name": "Prelestnaya",
+   "aliases": [
+    "Prelestnaja"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Female Russian arctic kiwi from E. I. Kolbasina's program.",
+   "description": "A female Actinidia kolomikta from E. I. Kolbasina's breeding at the Moscow branch of the Vavilov Institute, entered in the Russian State Register between 1998 and 2008. The sources found so far give no fruit details. Needs a kolomikta male.",
+   "one_liner": "The Prelestnaya selection we're still learning about",
+   "refs": [
+    "https://core.ac.uk/download/235274527.pdf",
+    "https://doaj.org/article/049da0abffd1417397f7fd0b19a0be36",
+    "https://www.mdpi.com/2311-7524/10/12/1335"
+   ],
+   "breeder": {
+    "name": "E. I. Kolbasina, Moscow branch of the Vavilov Institute (VIR)",
+    "kind": "university",
+    "source": "https://core.ac.uk/download/235274527.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "universitetskaya",
+   "name": "Universitetskaya",
+   "aliases": [
+    "Universitetskaja"
+   ],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Female Russian arctic kiwi from E. I. Kolbasina's program.",
+   "description": "A female Actinidia kolomikta from E. I. Kolbasina's breeding at the Moscow branch of the Vavilov Institute, entered in the Russian State Register between 1998 and 2008. The sources found so far give no fruit details. Needs a kolomikta male.",
+   "one_liner": "The Universitetskaya selection we're still learning about",
+   "refs": [
+    "https://core.ac.uk/download/235274527.pdf",
+    "https://doaj.org/article/049da0abffd1417397f7fd0b19a0be36",
+    "https://www.mdpi.com/2311-7524/10/12/1335"
+   ],
+   "breeder": {
+    "name": "E. I. Kolbasina, Moscow branch of the Vavilov Institute (VIR)",
+    "kind": "university",
+    "source": "https://core.ac.uk/download/235274527.pdf"
+   },
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ella",
+   "name": "Ella",
+   "aliases": [],
+   "sex": "female",
+   "species": "kolomikta",
+   "color": null,
+   "tags": [
+    "Female",
+    "A. kolomikta"
+   ],
+   "summary": "Large-fruited Russian arctic kiwi named for E. I. Kolbasina.",
+   "description": "A Russian Actinidia kolomikta created by students of the breeder Ella Kolbasina and listed among the Federal Scientific Center for Horticulture's patented cultivars. A Russian garden guide recommends it for beginners and describes it as large-fruited. Needs a kolomikta male.",
+   "one_liner": "The large-fruited kolomikta we're still learning about",
+   "refs": [
+    "https://core.ac.uk/download/235274527.pdf",
+    "https://elpub.vir.nw.ru/jour/article/download/2414/825",
+    "https://aif.ru/dacha/garden/mini-kivi_chto_takoe_aktinidiya_i_kak_vyrastit_eyo_na_svoyom_uchastke"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "kiwi",
+   "first_seen": "2026-12-29"
   }
  ],
  "listings": [
