@@ -66,6 +66,7 @@ if (doc.querySelector("#app .loading")) throw new Error("the app did not finish 
 const HASH_VIEWS = ["sales", "about", "prices", "wagon", "compare", "updates", "seeds"];
 const fixLinks = h => h
   .replace(/href="plants\//g, 'href="/plants/')
+  .replace(/href="privacy\//g, 'href="/privacy/')
   .replace(/href="#"/g, 'href="/"')
   .replace(new RegExp(`href="#(${HASH_VIEWS.join("|")})"`, "g"), 'href="/#$1"');
 function capture(urlPath) {
