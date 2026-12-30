@@ -13,6 +13,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <meta name="rfd-data-base" content="data/">
+<meta name="rfd-kit-form" content="">
 <meta name="description" content="Compare delivered prices for rare fruit trees, berries and perennial vegetables across 160+ nurseries. Every price includes shipping to your ZIP code.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="FruitHound"><meta property="og:title" content="FruitHound — Compare Rare Fruit Tree &amp; Berry Prices (Delivered)">
 <meta property="og:description" content="Compare delivered prices for rare fruit trees, berries and perennial vegetables across 160+ nurseries. Every price includes shipping to your ZIP code."><meta property="og:url" content="https://fruithound.com/"><meta property="og:image" content="https://fruithound.com/img/brand/fruit-hound-512.png">
@@ -839,6 +840,23 @@ main{overflow-x:clip}
 .need[aria-pressed="true"] i{background:var(--hot2);color:#17222c}
 
 /* category tiles */
+/* email sign-up (Kit) */
+.signup{margin:26px 0 6px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--deal);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 22px;align-items:center}
+.signup .su-txt b{display:block;font-weight:900;font-stretch:106%;font-size:18px;line-height:1.2;color:var(--ink)}
+.signup .su-txt span{display:block;margin-top:5px;font-size:13.5px;color:var(--soft);line-height:1.45}
+.signup .su-row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) auto;gap:8px}
+.signup input{min-width:0;border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:8px;padding:11px 12px;font-size:16px}
+.signup input:focus-visible{outline:3px solid var(--deal);outline-offset:1px}
+.signup .btn{padding:11px 16px;font-size:14.5px;border-radius:8px;white-space:nowrap}
+.signup .btn:disabled{opacity:.6;cursor:default}
+.signup .su-fine{grid-column:1/-1;margin:0;font-size:11.5px;color:var(--faint)}
+.signup .su-msg{grid-column:1/-1;margin:0;font-size:13.5px;font-weight:700}
+.signup .su-msg:empty{display:none}
+.signup .su-msg.ok{color:var(--deal)}
+.signup .su-msg.bad{color:#c0392b}
+.signup.done .su-row,.signup.done .su-fine{display:none}
+@media (max-width:760px){.signup{grid-template-columns:minmax(0,1fr);padding:14px}
+  .signup .su-row{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.signup .btn{grid-column:1/-1}}
 .vegintro{margin:-4px 0 12px;color:var(--soft);font-size:14px}
 .ctiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:10px}
 .ctile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 10px;align-items:center;cursor:pointer;text-align:left;color:var(--ink);min-height:84px}
@@ -1440,6 +1458,14 @@ small.paid{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;c
       <span class="vc-act"><button class="wadd" data-wagon="grape.concord" aria-pressed="false" aria-label="Add Concord to wagon" title="Add to your wagon (shopping list)"><svg viewBox="0 0 30 23" fill="none" aria-hidden="true"><path d="M2.5 6.5h18.5l-2.2 9.2H4.7z" fill="currentColor"></path><path d="M5.5 9.5h13M6 12.5h12" stroke="var(--hdr)" stroke-opacity=".35" stroke-width="1"></path><path d="M21 6.5l6.5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path><circle cx="7.5" cy="19" r="3" fill="currentColor" stroke="var(--card)" stroke-width="1.2"></circle><circle cx="16.5" cy="19" r="3" fill="currentColor" stroke="var(--card)" stroke-width="1.2"></circle></svg>Add</button><button class="cmpb" data-cmp="grape.concord" aria-pressed="false" aria-label="Add Concord to compare">+ Compare</button></span>
     </div>
   </article></div>
+  <form class="signup" data-signup="home" data-sufruit="" data-suvariety="" novalidate="">
+    <div class="su-txt"><b>Get first dibs on spring pre-sales</b><span>We'll email you when nurseries open spring pre-orders, when rare plants come back in stock, and when prices drop.</span></div>
+    <div class="su-row"><label class="sr" for="su-home-n">First name (optional)</label><input id="su-home-n" name="first_name" autocomplete="given-name" placeholder="First name">
+      <label class="sr" for="su-home-e">Email address</label><input id="su-home-e" name="email_address" type="email" inputmode="email" autocomplete="email" required="" placeholder="Email address">
+      <button class="btn" type="submit">Sign me up</button></div>
+    <p class="su-fine">A few emails a month at most. Some links in them are paid links that earn FruitHound a commission. Unsubscribe anytime.</p>
+    <p class="su-msg" role="status" aria-live="polite"></p>
+  </form>
   <div class="how" aria-label="How it works">
     <div><i>1</i><b>Find your variety</b><span>Browse a fruit, search, or pick what you need it to do.</span></div>
     <div><i>2</i><b>Compare every seller</b><span>Prices already include shipping to your door.</span></div>
@@ -3025,6 +3051,25 @@ function filterGroups(budgetNote) {
 }
 const SORT_LABEL = { deal: "Best deal", price: "Lowest price", sellers: "Most sellers", name: "A–Z" };
 
+// ---------------------------------------------------------------- email sign-up (Kit form; the form id lives in <meta name="rfd-kit-form">)
+const KIT_FORM = (document.querySelector('meta[name="rfd-kit-form"]')?.content || "").trim();
+function signupHTML(where, v, f) {
+  if (store.get("rfd.signedup", false)) return "";
+  const head = v ? `Get deals on ${esc(v.F.plural.toLowerCase())} like ${esc(v.name)}` : f ? `Get deals on ${esc(f.plural.toLowerCase())} by email` : "Get first dibs on spring pre-sales";
+  const body = v || f
+    ? `We'll email you when rare plants come back in stock, when prices drop, and when spring pre-sales open${f && !v ? "" : `, with ${esc(v.F.plural.toLowerCase())} listed first`}.`
+    : "We'll email you when nurseries open spring pre-orders, when rare plants come back in stock, and when prices drop.";
+  const id = "su-" + where;
+  return `<form class="signup" data-signup="${esc(where)}" data-sufruit="${esc((v && v.fruit) || (f && f.id) || "")}" data-suvariety="${esc(v ? v.key : "")}" novalidate>
+    <div class="su-txt"><b>${head}</b><span>${body}</span></div>
+    <div class="su-row"><label class="sr" for="${id}-n">First name (optional)</label><input id="${id}-n" name="first_name" autocomplete="given-name" placeholder="First name">
+      <label class="sr" for="${id}-e">Email address</label><input id="${id}-e" name="email_address" type="email" inputmode="email" autocomplete="email" required placeholder="Email address">
+      <button class="btn" type="submit">Sign me up</button></div>
+    <p class="su-fine">A few emails a month at most. Some links in them are paid links that earn FruitHound a commission. Unsubscribe anytime.</p>
+    <p class="su-msg" role="status" aria-live="polite"></p>
+  </form>`;
+}
+
 // home section for perennial vegetables: their own block, one tile per crop
 function vegHome(live) {
   return D.fruits.filter(f => D.meta[f.id] && isVegF(f)).map(f => {
@@ -3491,6 +3536,7 @@ function homeView() {
   }).join("")}</div>
   ${vegHome(live)}
   ${top.length ? `<div class="secthead"><h2 class="h2">Hot right now${tip("best")}</h2><a href="#sales" data-go="sales">All ${sales} sales →</a></div><div class="vgrid">${top.map(vcard).join("")}</div>` : ""}
+  ${signupHTML("home")}
   <div class="how" aria-label="How it works">
     <div><i>1</i><b>Find your variety</b><span>Browse a fruit, search, or pick what you need it to do.</span></div>
     <div><i>2</i><b>Compare every seller</b><span>Prices already include shipping to your door.</span></div>
@@ -3562,6 +3608,7 @@ function fruitView() {
       </details>` : ""}
     </section>
   </div>
+  ${one && !filtering ? signupHTML("fruit", null, one) : ""}
   ${one && !filtering ? qaHTML(one) : ""}
   ${statusHTML(runs)}
   <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a></p></div>`;
@@ -3617,6 +3664,7 @@ function profileView() {
     <div class="fit"><div class="yes"><b>Great if you…</b><ul>${f.good.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
     ${f.bad.length ? `<div class="no"><b>Think twice if…</b><ul>${f.bad.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : `<div class="none"><b>Downsides?</b><ul><li>None reported yet. We'll add any as we learn more.</li></ul></div>`}</div>
   </section>
+  ${signupHTML("variety", v)}
   <section class="psec" id="p-grow"><div class="two">
     <div class="card"><h2 class="h2">Growing profile</h2>
       ${facts.length ? `<dl class="facts2" style="margin-top:12px">${facts.map(([a, c]) => `<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`).join("")}</dl>` : `<p class="lead2">We haven't gathered growing details for this one yet.</p>`}
@@ -3991,6 +4039,28 @@ document.addEventListener("toggle", e => {
   S.statusOpen = e.target.open; store.set("rfd.statusOpen", S.statusOpen);
   const l = e.target.querySelector(".more-lbl"); if (l) l.textContent = S.statusOpen ? "Hide" : "Details";
 }, true);
+document.addEventListener("submit", async e => {
+  const form = e.target.closest?.("[data-signup]"); if (!form) return;
+  e.preventDefault();
+  const msg = form.querySelector(".su-msg"), btn = form.querySelector("button[type=submit]");
+  const email = form.elements.email_address.value.trim(), name = form.elements.first_name.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = "su-msg bad"; msg.textContent = "Please check your email address."; form.elements.email_address.focus(); return; }
+  const done = text => { msg.className = "su-msg ok"; msg.textContent = text; form.classList.add("done"); store.set("rfd.signedup", true); try { gtag("event", "sign_up", { method: "email", location: form.dataset.signup, fruit: form.dataset.sufruit || "all" }); } catch {} };
+  if (!KIT_FORM) { done("Thanks! (Preview only: nothing was sent, because the Kit form isn't connected yet.)"); store.set("rfd.signedup", false); return; }
+  btn.disabled = true; msg.className = "su-msg"; msg.textContent = "Signing you up…";
+  const fd = new FormData();
+  fd.append("email_address", email); if (name) fd.append("fields[first_name]", name);
+  if (form.dataset.sufruit) fd.append("fields[fruit]", form.dataset.sufruit);
+  if (form.dataset.suvariety) fd.append("fields[variety]", form.dataset.suvariety);
+  fd.append("fields[signup_page]", form.dataset.signup);
+  const url = `https://app.kit.com/forms/${encodeURIComponent(KIT_FORM)}/subscriptions`;
+  try {
+    let ok = false;
+    try { const r = await fetch(url, { method: "POST", body: fd, headers: { Accept: "application/json" } }); ok = r.ok; if (!ok && r.status >= 400 && r.status < 500) throw new Error("rejected"); }
+    catch (err) { if (err.message === "rejected") throw err; await fetch(url, { method: "POST", body: fd, mode: "no-cors" }); ok = true; }
+    if (ok) done("Thanks! Check your inbox for a confirmation email.");
+  } catch { btn.disabled = false; msg.className = "su-msg bad"; msg.textContent = "That didn't go through. Please try again in a minute."; }
+});
 document.addEventListener("submit", e => {
   const f = e.target.closest?.("[data-alertform]"); if (!f) return;
   e.preventDefault();
