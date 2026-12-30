@@ -1,0 +1,1594 @@
+{
+ "fruit": "apple",
+ "updated": "2026-12-30",
+ "scope": "Heirloom and unusual named apple cultivars (Malus domestica) shippable to Annandale, NJ (zone 6b/7a): old American, English and European varieties, russets and cider apples. Everyday supermarket apples, modern patented club apples and multi-variety combo trees are left out. Apples need a second variety that blooms at the same time; triploids (Baldwin, Bramley, Ribston Pippin, Belle de Boskoop) need two others, because their pollen can't pollinate other trees.",
+ "last_run": {
+  "date": "2026-12-30",
+  "summary": "Started tracking heirloom apples: 20 varieties from Trees of Antiquity, Fedco Trees, Raintree, Stark Bro's, Grow Organic and Food Forest.",
+  "gaps": [
+   "Nature Hills apple pages redirected to a general apple list, so its heirloom apples aren't tracked yet",
+   "Stark Bro's prices are the lowest size shown on its heirloom list; per-size stock not read",
+   "Trees of Antiquity pages filtered by 1700s origin showed no sold-out labels; stock read from the list, not each product page"
+  ],
+  "checked": [],
+  "held": [],
+  "notes": [
+   "Stark Bro's has discontinued its standard Arkansas Black tree"
+  ]
+ },
+ "history_log": [
+  "Dec 30: Heirloom apples added to FruitHound; seeded with 20 varieties from 6 sellers."
+ ],
+ "sources": {
+  "directories": [],
+  "checked_no_named_stock": [
+   "Stark Bro's Arkansas Black (discontinued)"
+  ],
+  "dead": []
+ },
+ "nurseries": [
+  {
+   "id": "raintree",
+   "name": "Raintree Nursery",
+   "location": "Morton, WA",
+   "state": "WA",
+   "url": "https://raintreenursery.com/collections/apple-trees/features_heritage",
+   "shipping": {
+    "type": "percent",
+    "confirmed": true,
+    "min": 39.99,
+    "tiers": [
+     [
+      1000000000.0,
+      0.25
+     ]
+    ],
+    "source": "https://raintreenursery.com/pages/shipping-policy"
+   },
+   "note": "Semi-dwarf bare-root trees on OHxF 87, pre-ordered now for spring 2027 shipping. East-zone shipping is 25% with a $39.99 minimum."
+  },
+  {
+   "id": "trees-of-antiquity",
+   "name": "Trees of Antiquity",
+   "location": "Paso Robles, CA",
+   "state": "CA",
+   "url": "https://www.treesofantiquity.com/collections/apple-trees",
+   "shipping": {
+    "type": "estimate",
+    "confirmed": false,
+    "low": 25,
+    "high": 40
+   },
+   "note": "Bare-root trees on Betulaefolia; orders open for the January–May 2027 season. Shipping billed at actual UPS Ground cost."
+  },
+  {
+   "id": "fedco",
+   "name": "Fedco Trees",
+   "location": "Clinton, ME",
+   "state": "ME",
+   "url": "https://fedcoseeds.com/trees/apples",
+   "shipping": {
+    "type": "estimate",
+    "confirmed": false,
+    "low": 15,
+    "high": 30
+   },
+   "note": "Bare-root 3–6 ft; orders by March 7 ship late March through April."
+  },
+  {
+   "id": "grow-organic",
+   "name": "Grow Organic (Peaceful Valley)",
+   "location": "Grass Valley, CA",
+   "state": "CA",
+   "url": "https://www.groworganic.com/collections/bare-root-apple-trees",
+   "shipping": {
+    "type": "flat",
+    "confirmed": true,
+    "amount": 29.99,
+    "source": "https://www.groworganic.com/pages/shipping-policy"
+   },
+   "note": "Bare-root semi-dwarf trees; $29.99 flat, six bare-root trees ship free. Season starts in January."
+  },
+  {
+   "id": "stark-bros",
+   "name": "Stark Bro's Nurseries",
+   "location": "Louisiana, MO",
+   "state": "MO",
+   "url": "https://www.starkbros.com/tags/heirloom-apple-trees",
+   "shipping": {
+    "type": "estimate",
+    "confirmed": false,
+    "low": 15.99,
+    "high": 17.99,
+    "source": "https://www.starkbros.com/about/order-and-shipping-policies",
+    "note": "No published rate table; product pages have shown $15.99–$17.99 shipping per order."
+   },
+   "note": "Potted EZ Start trees; ships when it's time to plant locally. Reports 4 more Asian pears out of stock without naming them."
+  },
+  {
+   "id": "food-forest",
+   "name": "Food Forest Nursery",
+   "location": "Arkansas Ozarks, AR",
+   "state": "AR",
+   "url": "https://www.foodforestnursery.com/",
+   "shipping": {
+    "type": "estimate",
+    "confirmed": false,
+    "low": 12,
+    "high": 25
+   },
+   "note": "Bare-root plants. Publishes only “free shipping over $250”; no per-order rate found for smaller orders.",
+   "excluded_states": [
+    "AK",
+    "DE",
+    "HI",
+    "ME",
+    "MA",
+    "MI",
+    "NJ",
+    "NC",
+    "RI",
+    "VT",
+    "WV"
+   ]
+  }
+ ],
+ "varieties": [
+  {
+   "id": "arkansas-black",
+   "fruit": "apple",
+   "name": "Arkansas Black",
+   "color": "red",
+   "tags": [
+    "Heirloom",
+    "Keeps well"
+   ],
+   "aliases": [],
+   "summary": "Near-black apple that starts rock-hard and keeps into spring.",
+   "description": "Found in Benton County, Arkansas, around 1870. Deep red skin that darkens to almost black, with very firm, crisp flesh that is too hard and tart at picking and turns sweeter and aromatic after a month or two in storage. A late apple that keeps for months. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "ashmeads-kernel",
+   "fruit": "apple",
+   "name": "Ashmead's Kernel",
+   "color": "russet",
+   "tags": [
+    "Heirloom",
+    "Russet",
+    "Keeps well"
+   ],
+   "aliases": [],
+   "summary": "English russet with an intense sweet-tart, pear-like flavor.",
+   "description": "Raised in Gloucester, England, around 1700. Greenish-gold fruit with russet patches and dense, sugary flesh with a sharp, nutty, pear-like flavor that many growers rank among the best of all apples. A late apple that stores well. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "coxs-orange-pippin",
+   "fruit": "apple",
+   "name": "Cox's Orange Pippin",
+   "color": "red",
+   "tags": [
+    "Heirloom"
+   ],
+   "aliases": [
+    "Cox Orange Pippin",
+    "Cox's Orange"
+   ],
+   "summary": "The classic English dessert apple, rich and aromatic.",
+   "description": "Raised by Richard Cox in Buckinghamshire, England, around 1830. Orange-red over yellow with a complex, aromatic, sweet-tart flavor. Grows best where summers are cool; it is prone to scab and canker in humid climates. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "golden-russet",
+   "fruit": "apple",
+   "name": "Golden Russet",
+   "color": "russet",
+   "tags": [
+    "Heirloom",
+    "Russet",
+    "Cider",
+    "Keeps well"
+   ],
+   "aliases": [
+    "American Golden Russet"
+   ],
+   "summary": "Very sugary russet for fresh eating and cider.",
+   "description": "An old American apple from New York in the 1800s. Golden fruit covered in bronze russet, with crisp, very sweet flesh; one of the most prized apples for cider, and good for fresh eating too. Keeps well into winter. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "esopus-spitzenburg",
+   "fruit": "apple",
+   "name": "Esopus Spitzenburg",
+   "color": "red",
+   "tags": [
+    "Heirloom",
+    "Keeps well"
+   ],
+   "aliases": [
+    "Spitzenburg"
+   ],
+   "summary": "Spicy red apple said to be Thomas Jefferson's favorite.",
+   "description": "Found near Esopus in New York's Hudson Valley in the 1700s and grown by Thomas Jefferson at Monticello. Red, crisp and juicy with a rich, spicy flavor that improves in storage. Not very disease resistant. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "hudsons-golden-gem",
+   "fruit": "apple",
+   "name": "Hudson's Golden Gem",
+   "color": "russet",
+   "tags": [
+    "Russet"
+   ],
+   "aliases": [
+    "Hudson's Golden Gem"
+   ],
+   "summary": "Large russet apple with a sweet, pear-like taste.",
+   "description": "Found in Oregon at Hudson's Wood Nursery and introduced in 1931. Large, conical, fully russeted golden fruit with sugary, juicy flesh that tastes much like a pear. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "roxbury-russet",
+   "fruit": "apple",
+   "name": "Roxbury Russet",
+   "color": "russet",
+   "tags": [
+    "Heirloom",
+    "Russet",
+    "Cider",
+    "Keeps well"
+   ],
+   "aliases": [
+    "Boston Russet"
+   ],
+   "summary": "Often called the oldest American apple, from the 1600s.",
+   "description": "Found in Roxbury, Massachusetts, in the early 1600s and often called the oldest named American apple. Green to yellow with heavy russet, firm sweet-tart flesh, and a long storage life. Used for fresh eating, cooking and cider. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "newtown-pippin",
+   "fruit": "apple",
+   "name": "Newtown Pippin",
+   "color": "green",
+   "tags": [
+    "Heirloom",
+    "Keeps well"
+   ],
+   "aliases": [
+    "Albemarle Pippin",
+    "Yellow Newtown Pippin",
+    "Yellow Newton Pippin"
+   ],
+   "summary": "Tangy green heirloom that gets better in storage.",
+   "description": "Found in Newtown, Queens, New York, in the early 1700s; also sold as Albemarle Pippin and Yellow Newtown. Green to yellow-green with crisp, tangy flesh whose flavor rounds out after a few months in storage. A late apple that keeps well. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "grimes-golden",
+   "fruit": "apple",
+   "name": "Grimes Golden",
+   "color": "gold",
+   "tags": [
+    "Heirloom"
+   ],
+   "aliases": [
+    "Grimes"
+   ],
+   "summary": "Rich, spicy yellow apple from early-1800s West Virginia.",
+   "description": "Found on Thomas Grimes's farm in West Virginia in the early 1800s and thought to be a parent of Golden Delicious. Yellow fruit with rich, spicy, sweet flesh, good fresh and for cider. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "black-gilliflower",
+   "fruit": "apple",
+   "name": "Black Gilliflower",
+   "color": "red",
+   "tags": [
+    "Heirloom"
+   ],
+   "aliases": [
+    "Sheepnose",
+    "Sheep's Nose",
+    "Red Gilliflower"
+   ],
+   "summary": "Tall, dark purple-red apple with sweet, dry flesh.",
+   "description": "An old New England apple from Connecticut, late 1700s, nicknamed Sheepnose for its tall, tapered shape. Dark purple-red skin and sweet, fairly dry, aromatic flesh that bakes well. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "baldwin",
+   "fruit": "apple",
+   "name": "Baldwin",
+   "color": "red",
+   "tags": [
+    "Heirloom",
+    "Triploid",
+    "Keeps well"
+   ],
+   "aliases": [],
+   "summary": "Old New England favorite; can't pollinate other apples.",
+   "description": "Found in Wilmington, Massachusetts, around 1740 and once the leading apple in New England. Red, crisp, juicy and sweet-tart, good for eating, pies and cider, and keeps well. A triploid: it needs two other varieties nearby, because its own pollen won't pollinate them. Tends to crop every other year.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "northern-spy",
+   "fruit": "apple",
+   "name": "Northern Spy",
+   "color": "red",
+   "tags": [
+    "Heirloom",
+    "Keeps well"
+   ],
+   "aliases": [
+    "Spy"
+   ],
+   "summary": "The classic pie apple; slow to start bearing.",
+   "description": "Found in East Bloomfield, New York, around 1800. Red-striped over green with crisp, juicy, tart flesh that holds its shape in pies, and keeps well. Slow to start bearing, often several years longer than other apples on full-size rootstock. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "kingston-black",
+   "fruit": "apple",
+   "name": "Kingston Black",
+   "color": "red",
+   "tags": [
+    "Heirloom",
+    "Cider"
+   ],
+   "aliases": [],
+   "summary": "English bittersharp cider apple that makes cider on its own.",
+   "description": "An English cider apple from Somerset, 1800s. Small dark red fruit with a balanced bittersharp juice that can make a full cider from this one variety. Prone to disease. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "egremont-russet",
+   "fruit": "apple",
+   "name": "Egremont Russet",
+   "color": "russet",
+   "tags": [
+    "Heirloom",
+    "Russet"
+   ],
+   "aliases": [],
+   "summary": "England's best-known russet, with a nutty flavor.",
+   "description": "An English russet first recorded in the 1870s. Golden fruit covered in russet, with crisp, firm flesh and a nutty, sweet flavor. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "blue-pearmain",
+   "fruit": "apple",
+   "name": "Blue Pearmain",
+   "color": "red",
+   "tags": [
+    "Heirloom",
+    "Keeps well"
+   ],
+   "aliases": [],
+   "summary": "Dusky purple-red New England apple with a blue bloom.",
+   "description": "An old New England apple from the early 1800s. Dark purplish-red skin with a bluish bloom, and sweet, aromatic flesh. Keeps well. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "ribston-pippin",
+   "fruit": "apple",
+   "name": "Ribston Pippin",
+   "color": "gold",
+   "tags": [
+    "Heirloom",
+    "Triploid"
+   ],
+   "aliases": [],
+   "summary": "Aromatic English apple from about 1707; a parent of Cox.",
+   "description": "Grown at Ribston Hall in Yorkshire, England, from seed planted around 1707, and a parent of Cox's Orange Pippin. Yellow with orange-red flush and rich, aromatic flesh. A triploid: it needs two other varieties nearby, because its own pollen won't pollinate them.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "orleans-reinette",
+   "fruit": "apple",
+   "name": "Orleans Reinette",
+   "color": "russet",
+   "tags": [
+    "Heirloom",
+    "Russet"
+   ],
+   "aliases": [
+    "Reinette d'Orleans"
+   ],
+   "summary": "French russet from the 1700s with a rich, nutty flavor.",
+   "description": "A French apple first described in the 1770s. Golden fruit with a red flush and russet, and firm, rich, nutty flesh. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "swaar",
+   "fruit": "apple",
+   "name": "Swaar",
+   "color": "green",
+   "tags": [
+    "Heirloom",
+    "Keeps well"
+   ],
+   "aliases": [],
+   "summary": "Dense, nutty Hudson Valley heirloom; the name means heavy.",
+   "description": "Grown by Dutch settlers in New York's Hudson Valley in the 1700s; swaar is Dutch for heavy. Greenish-gold fruit with dense, rich, nutty flesh that improves in storage. Needs a second variety to pollinate it.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "belle-de-boskoop",
+   "fruit": "apple",
+   "name": "Belle de Boskoop",
+   "color": "russet",
+   "tags": [
+    "Heirloom",
+    "Russet",
+    "Triploid",
+    "Cooking"
+   ],
+   "aliases": [
+    "Boskoop",
+    "Schone van Boskoop"
+   ],
+   "summary": "Large, tart Dutch russet for cooking and eating.",
+   "description": "Found in Boskoop in the Netherlands in 1856. Large russeted fruit with firm, tart flesh that cooks well and sweetens in storage. A triploid: it needs two other varieties nearby, because its own pollen won't pollinate them.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  },
+  {
+   "id": "bramley",
+   "fruit": "apple",
+   "name": "Bramley's Seedling",
+   "color": "green",
+   "tags": [
+    "Heirloom",
+    "Triploid",
+    "Cooking"
+   ],
+   "aliases": [
+    "Bramley",
+    "Bramley Seedling"
+   ],
+   "summary": "The classic English cooking apple: big, sharp and fluffy when cooked.",
+   "description": "Grown from a seed planted in Southwell, Nottinghamshire, England, around 1809. Very large green fruit with sharp, acidic flesh that cooks down to a fluffy puree. A triploid: it needs two other varieties nearby, because its own pollen won't pollinate them.",
+   "breeder": null,
+   "awards": [],
+   "first_seen": "2026-12-30",
+   "notes": []
+  }
+ ],
+ "listings": [
+  {
+   "id": "raintree--arkansas-black",
+   "variety": "arkansas-black",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/arkansas-black-apple-semi-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--arkansas-black",
+   "variety": "arkansas-black",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/arkansas-black-apple-tree",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "food-forest--arkansas-black",
+   "variety": "arkansas-black",
+   "nursery": "food-forest",
+   "status": "in_stock",
+   "price": 49.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.foodforestnursery.com/product/arkansas-black-apple/",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [
+    "4–5 ft bare-root; the G935 dwarf is in stock and the M7 semi-dwarf is sold out."
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 49.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Mar 1–May 3, 2027 (bare-root)"
+  },
+  {
+   "id": "grow-organic--arkansas-black",
+   "variety": "arkansas-black",
+   "nursery": "grow-organic",
+   "status": "sold_out",
+   "price": 69.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.groworganic.com/products/apple-arkansas-black-spur-semi-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [
+    "Shows sold out with a pre-order note for shipping after Jan 15, 2027."
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 69.99,
+     "status": "sold_out"
+    }
+   ],
+   "sold_as": "Arkansas Black Spur"
+  },
+  {
+   "id": "raintree--ashmeads-kernel",
+   "variety": "ashmeads-kernel",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/ashmeads-kernel-apple-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--ashmeads-kernel",
+   "variety": "ashmeads-kernel",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/ashmeads-kernel-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--ashmeads-kernel",
+   "variety": "ashmeads-kernel",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/ashmeads-kernel-apple-7206",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [
+    "2½–5 ft bare-root on Bud 118 or M111."
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "grow-organic--ashmeads-kernel",
+   "variety": "ashmeads-kernel",
+   "nursery": "grow-organic",
+   "status": "sold_out",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.groworganic.com/products/ashmead-kernel-apple-tree",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "sold_out"
+    }
+   ]
+  },
+  {
+   "id": "stark-bros--coxs-orange-pippin",
+   "variety": "coxs-orange-pippin",
+   "nursery": "stark-bros",
+   "status": "in_stock",
+   "price": 39.99,
+   "price_from": true,
+   "price_confirmed": true,
+   "url": "https://www.starkbros.com/products/fruit-trees/apple-trees/coxs-orange-pippin-antique-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 39.99,
+     "status": "in_stock"
+    }
+   ]
+  },
+  {
+   "id": "trees-of-antiquity--coxs-orange-pippin",
+   "variety": "coxs-orange-pippin",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/cox-orange-pippin",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--coxs-orange-pippin",
+   "variety": "coxs-orange-pippin",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/coxs-orange-pippin-apple-7220",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "grow-organic--coxs-orange-pippin",
+   "variety": "coxs-orange-pippin",
+   "nursery": "grow-organic",
+   "status": "sold_out",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.groworganic.com/products/cox-s-orange-pippin-apple-semi-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [
+    "Shows sold out with a pre-order note for shipping after Jan 15, 2027."
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "sold_out"
+    }
+   ]
+  },
+  {
+   "id": "stark-bros--golden-russet",
+   "variety": "golden-russet",
+   "nursery": "stark-bros",
+   "status": "in_stock",
+   "price": 39.99,
+   "price_from": true,
+   "price_confirmed": true,
+   "url": "https://www.starkbros.com/products/fruit-trees/apple-trees/golden-russet-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 39.99,
+     "status": "in_stock"
+    }
+   ]
+  },
+  {
+   "id": "trees-of-antiquity--golden-russet",
+   "variety": "golden-russet",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/golden-russet-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--golden-russet",
+   "variety": "golden-russet",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/golden-russet-apple-7231",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "grow-organic--golden-russet",
+   "variety": "golden-russet",
+   "nursery": "grow-organic",
+   "status": "sold_out",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.groworganic.com/products/golden-russet-apple-tree",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "sold_out"
+    }
+   ]
+  },
+  {
+   "id": "trees-of-antiquity--esopus-spitzenburg",
+   "variety": "esopus-spitzenburg",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/spitzenburg-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)",
+   "sold_as": "Spitzenburg"
+  },
+  {
+   "id": "fedco--esopus-spitzenburg",
+   "variety": "esopus-spitzenburg",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/esopus-spitzenburg-apple-7223",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "grow-organic--esopus-spitzenburg",
+   "variety": "esopus-spitzenburg",
+   "nursery": "grow-organic",
+   "status": "sold_out",
+   "price": 69.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.groworganic.com/products/apple-spitzenburg-semi-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [
+    "Shows sold out with a pre-order note for shipping after Jan 15, 2027."
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 69.99,
+     "status": "sold_out"
+    }
+   ],
+   "sold_as": "Spitzenburg"
+  },
+  {
+   "id": "raintree--hudsons-golden-gem",
+   "variety": "hudsons-golden-gem",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/hudsons-golden-gem-apple-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--hudsons-golden-gem",
+   "variety": "hudsons-golden-gem",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/hudsons-golden-gem-apple-7241",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "raintree--roxbury-russet",
+   "variety": "roxbury-russet",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/roxbury-russet-apple-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--roxbury-russet",
+   "variety": "roxbury-russet",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/roxbury-russet-apple-7268",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "raintree--newtown-pippin",
+   "variety": "newtown-pippin",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/newtown-pippin-apple-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--newtown-pippin",
+   "variety": "newtown-pippin",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/newtown-pippin-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "grow-organic--newtown-pippin",
+   "variety": "newtown-pippin",
+   "nursery": "grow-organic",
+   "status": "sold_out",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.groworganic.com/products/apple-yellow-newton-pippin-standard",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "sold_out"
+    }
+   ],
+   "sold_as": "Yellow Newton Pippin"
+  },
+  {
+   "id": "stark-bros--grimes-golden",
+   "variety": "grimes-golden",
+   "nursery": "stark-bros",
+   "status": "in_stock",
+   "price": 39.99,
+   "price_from": true,
+   "price_confirmed": true,
+   "url": "https://www.starkbros.com/products/fruit-trees/apple-trees/grimes-golden-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 39.99,
+     "status": "in_stock"
+    }
+   ]
+  },
+  {
+   "id": "fedco--grimes-golden",
+   "variety": "grimes-golden",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/grimes-golden-apple-7237",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "stark-bros--black-gilliflower",
+   "variety": "black-gilliflower",
+   "nursery": "stark-bros",
+   "status": "in_stock",
+   "price": 39.99,
+   "price_from": true,
+   "price_confirmed": true,
+   "url": "https://www.starkbros.com/products/fruit-trees/apple-trees/sheeps-nose-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 39.99,
+     "status": "in_stock"
+    }
+   ],
+   "sold_as": "Sheep's Nose"
+  },
+  {
+   "id": "trees-of-antiquity--black-gilliflower",
+   "variety": "black-gilliflower",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/black-gilliflower-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--black-gilliflower",
+   "variety": "black-gilliflower",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/black-gilliflower-apple-7209",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "stark-bros--baldwin",
+   "variety": "baldwin",
+   "nursery": "stark-bros",
+   "status": "in_stock",
+   "price": 49.99,
+   "price_from": true,
+   "price_confirmed": true,
+   "url": "https://www.starkbros.com/products/fruit-trees/apple-trees/baldwin-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 49.99,
+     "status": "in_stock"
+    }
+   ]
+  },
+  {
+   "id": "fedco--baldwin",
+   "variety": "baldwin",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/baldwin-apple-7207",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "stark-bros--northern-spy",
+   "variety": "northern-spy",
+   "nursery": "stark-bros",
+   "status": "in_stock",
+   "price": 39.99,
+   "price_from": true,
+   "price_confirmed": true,
+   "url": "https://www.starkbros.com/products/fruit-trees/apple-trees/northern-spy-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 39.99,
+     "status": "in_stock"
+    }
+   ]
+  },
+  {
+   "id": "fedco--northern-spy",
+   "variety": "northern-spy",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/northern-spy-apple-7255",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "raintree--kingston-black",
+   "variety": "kingston-black",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/kingston-black-cider-apple-semi-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--kingston-black",
+   "variety": "kingston-black",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/kingston-black-cider-apple-7298",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [
+    "Standard and Bud 9 in stock; M111 sold out."
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "raintree--egremont-russet",
+   "variety": "egremont-russet",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/egremont-russet-apple-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--egremont-russet",
+   "variety": "egremont-russet",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/egremont-russet-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--blue-pearmain",
+   "variety": "blue-pearmain",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/blue-pearmain-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--blue-pearmain",
+   "variety": "blue-pearmain",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/blue-pearmain-apple-7212",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--ribston-pippin",
+   "variety": "ribston-pippin",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/ribston-pippin",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--ribston-pippin",
+   "variety": "ribston-pippin",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/ribston-pippin-apple-7267",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--orleans-reinette",
+   "variety": "orleans-reinette",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/orleans-reinette-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--orleans-reinette",
+   "variety": "orleans-reinette",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/orleans-reinette-apple-7259",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--swaar",
+   "variety": "swaar",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/swaar-apple-tree",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--swaar",
+   "variety": "swaar",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/swaar-apple-7271",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "trees-of-antiquity--belle-de-boskoop",
+   "variety": "belle-de-boskoop",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/belle-de-boskoop-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)"
+  },
+  {
+   "id": "fedco--belle-de-boskoop",
+   "variety": "belle-de-boskoop",
+   "nursery": "fedco",
+   "status": "in_stock",
+   "price": 37.0,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://fedcoseeds.com/trees/belle-de-boskoop-apple-7208",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 37.0,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships spring 2027 (bare-root)"
+  },
+  {
+   "id": "raintree--bramley",
+   "variety": "bramley",
+   "nursery": "raintree",
+   "status": "in_stock",
+   "price": 64.99,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://raintreenursery.com/products/bramley-apple-semi-dwarf",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 64.99,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Pre-order; ships spring 2027 (bare-root)",
+   "sold_as": "Bramley"
+  },
+  {
+   "id": "trees-of-antiquity--bramley",
+   "variety": "bramley",
+   "nursery": "trees-of-antiquity",
+   "status": "in_stock",
+   "price": 58.95,
+   "price_from": false,
+   "price_confirmed": true,
+   "url": "https://www.treesofantiquity.com/products/bramley-seedling-apple",
+   "first_seen": "2026-12-30",
+   "last_checked": "2026-12-30",
+   "notes": [],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 58.95,
+     "status": "in_stock"
+    }
+   ],
+   "ships": "Ships Jan–May 2027 (bare-root)",
+   "sold_as": "Bramley Seedling"
+  }
+ ]
+}

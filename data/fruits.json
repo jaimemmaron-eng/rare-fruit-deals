@@ -109,6 +109,19 @@
    "data": "data/asianpear.json"
   },
   {
+   "id": "apple",
+   "status": "live",
+   "name": "Heirloom apple",
+   "plural": "Heirloom apples",
+   "latin": "Malus domestica: old American, English and European varieties",
+   "emoji": "🍎",
+   "unit": "tree",
+   "units": "trees",
+   "noun": "heirloom apple trees",
+   "budget_under": 50,
+   "data": "data/apple.json"
+  },
+  {
    "id": "grape",
    "status": "live",
    "name": "Grape",

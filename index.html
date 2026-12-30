@@ -3237,13 +3237,14 @@ const PRIMER = {
   gooseberry: { intro: "Sweet-tart dessert and pie berries, plus jostaberry hybrids. Easy, hardy bushes that fruit fast.", f: [["Hardiness", "Zones 3–7"], ["Pollination", "Self-fertile"], ["First fruit", "About 2–3 years"], ["Size", "3–5 ft bush"]] },
   honeyberry: { intro: "Also called haskap: one of the first fruits of spring, like a blueberry crossed with a raspberry. Extremely cold-hardy.", f: [["Hardiness", "Zones 2–7"], ["Pollination", "Plant 2 with matching bloom times"], ["First fruit", "About 2–3 years"], ["Size", "4–6 ft bush"]] },
   cornelian: { intro: "Cornus mas: a tough, early-blooming small tree with tart, cherry-like fruit for preserves, syrups and eating fully ripe.", f: [["Hardiness", "Zones 4–8"], ["Pollination", "Better crops with 2 varieties"], ["First fruit", "About 3–5 years"], ["Size", "15–20 ft small tree"]] },
+  apple: { intro: "Old American, English and European apples you won't find at the store: russets, keepers, pie apples and cider apples.", f: [["Hardiness", "Zones 4–8 for most"], ["Pollination", "Plant 2 varieties; triploids need 2 others"], ["First fruit", "About 2–5 years"], ["Size", "Depends on rootstock"]] },
   asianpear: { intro: "Crisp, juicy, apple-shaped pears that are ready to eat right off the tree. Many keep for months.", f: [["Hardiness", "Zones 5–9 (some to 4)"], ["Pollination", "Plant 2 varieties"], ["First fruit", "About 3–5 years"], ["Size", "Depends on rootstock"]] },
   grape: { intro: "Cold-hardy table, juice and wine grapes, including seedless types and the University of Minnesota wine grapes.", f: [["Hardiness", "Varies: see each variety"], ["Pollination", "Most are self-fertile"], ["First fruit", "About 3 years"], ["Size", "Vine, needs a trellis"]] },
   fig: { intro: "Figs that can handle northern winters, plus compact types for pots you can bring inside.", f: [["Hardiness", "Zones 7–10; hardy types to 6 with protection"], ["Pollination", "No pollinator needed"], ["First fruit", "About 1–2 years"], ["Size", "6–15 ft, or a pot"]] },
   chestnut: { intro: "Big, sweet, easy-peeling nuts from European, Japanese, Chinese and hybrid trees, including blight-resistant types.", f: [["Hardiness", "Zones 4–8 (varies)"], ["Pollination", "Plant 2 that make pollen"], ["First nuts", "About 3–5 years (grafted)"], ["Size", "Large tree"]] },
   perennial: { intro: "Vegetables you plant once and harvest for years: asparagus, sea kale, skirret, sochan, Turkish rocket and more.", f: [["Hardiness", "Varies by crop"], ["Comes back", "Every year"], ["First harvest", "Often year 2"], ["Sold as", "Plants, roots and seeds"]] },
 };
-const NEEDS_PARTNER = { pawpaw: 1, asianpear: 1, chestnut: 1, honeyberry: 1, cornelian: 1 };
+const NEEDS_PARTNER = { pawpaw: 1, asianpear: 1, apple: 1, chestnut: 1, honeyberry: 1, cornelian: 1 };
 
 const researching = v => /still researching|still learning|we're still/.test(lineOf(v));
 function fit(v) {
