@@ -93,7 +93,9 @@ const shell = tpl
   .replace(scriptRe, () => `<script src="assets/app.js?v=${hash(js)}"></script>`);
 
 // ---- guide links (plain links every crawler can follow)
-const guides = `<nav class="guides" aria-label="Fruit guides"><b>Fruit guides</b>${fruits.map(f => `<a href="/plants/${f.id}/">${escX(f.plural)}</a>`).join("")}</nav>`;
+const gl = fs => fs.map(f => `<a href="/plants/${f.id}/">${escX(f.plural)}</a>`).join("");
+const vegF = fruits.filter(f => f.group_by === "crop"), fruitF = fruits.filter(f => f.group_by !== "crop");
+const guides = `<nav class="guides" aria-label="Fruit guides"><b>Fruit guides</b>${gl(fruitF)}</nav>` + (vegF.length ? `<nav class="guides" aria-label="Vegetable guides"><b>Vegetable guides</b>${gl(vegF)}</nav>` : "");
 
 function pageHTML(base, c) {
   let h = base
@@ -142,7 +144,8 @@ Some links to nurseries may be paid (affiliate) links; they never change prices 
 
 ## Fruit guides
 
-${summary.map(s => `- [${s.f.plural}](${SITE}/plants/${s.f.id}/): ${s.n} named varieties tracked, ${s.live} in stock as of ${dayOf(s.f.id)}`).join("\n")}
+${summary.filter(s => s.f.group_by !== "crop").map(s => `- [${s.f.plural}](${SITE}/plants/${s.f.id}/): ${s.n} named varieties tracked, ${s.live} in stock as of ${dayOf(s.f.id)}`).join("\n")}
+${summary.some(s => s.f.group_by === "crop") ? "\n## Vegetable guides\n\n" + summary.filter(s => s.f.group_by === "crop").map(s => `- [${s.f.plural}](${SITE}/plants/${s.f.id}/): ${s.n} varieties tracked, ${s.live} in stock as of ${dayOf(s.f.id)}`).join("\n") : ""}
 
 ## More
 
