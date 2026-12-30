@@ -1998,7 +1998,8 @@ function buildTicker() {
 }
 
 // --- views
-const isHome = () => S.view === "board" && S.fruit === "all" && !S.q.trim() && !S.f.size && !S.forms.size && !S.need.size;
+// saved filter chips only narrow a fruit list or a search; they never replace the homepage
+const isHome = () => S.view === "board" && S.fruit === "all" && !S.q.trim() && !S.need.size;
 function needCounts(vs) { const c = {}; for (const [k] of NEEDS) c[k] = vs.filter(v => v.inStock && v.tr.k.has(k)).length; return c; }
 function homeView() {
   const live = D.all.filter(v => v.inStock);
