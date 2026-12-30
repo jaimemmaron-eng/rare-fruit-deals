@@ -241,6 +241,12 @@ const ICON_FILE = v => {
     case "honeyberry": return "honeyberry"; case "kiwi": return "hardy_kiwi";
     case "grape": return { green: "green_grape", red: "red_grape" }[v.color] || "grape";
     case "raspberry": return { black: "black_raspberry", gold: "gold_raspberry", purple: "purple_raspberry" }[v.color] || "red_raspberry";
+    case "apple": {
+      const t = ((v.summary || "") + " " + (v.description || "")).toLowerCase(), n = (v.name || "").toLowerCase();
+      if (v.color === "red") return /strip|streak|splash/.test(t) ? "striped_apple" : /dark|purpl|maroon|black|deep red|crimson/.test(t) ? "dark_red_apple" : /blush|pink|flush/.test(t) ? "pink_apple" : "apple";
+      if (v.color) return { gold: "yellow_apple", green: "green_apple", russet: "russet_apple" }[v.color] || "apple";
+      return /russet/.test(n) ? "russet_apple" : /gold|yellow/.test(n) ? "yellow_apple" : /green/.test(n) ? "green_apple" : /\bred\b/.test(n) ? "apple" : /black/.test(n) ? "dark_red_apple" : /pink/.test(n) ? "pink_apple" : "cut_apple";
+    }
     case "gooseberry": return (v.tags || []).includes("Gooseberry × currant") ? "black_currant" : ({ green: "green_gooseberry", white: "green_gooseberry", yellow: "yellow_gooseberry", black: "black_gooseberry" }[v.color] || "red_gooseberry");
   }
   return null;
@@ -1355,7 +1361,8 @@ let rzT; addEventListener("resize", () => { clearTimeout(rzT); rzT = setTimeout(
 
 // ---------------------------------------------------------------- views
 const VEG = { sold: [["all", "Plants & seeds"], ["plant", "Live plants & roots"], ["seed", "Seeds"]], named: [["all", "All"], ["named", "Named cultivars"], ["species", "Plain species"]] };
-const vegOn = () => !!(D.fruits.find(f => f.id === S.fruit)?.group_by === "crop");
+const isVegF = f => f?.group_by === "crop";
+const vegOn = () => !!isVegF(D.fruits.find(f => f.id === S.fruit));
 const vegFiltering = () => vegOn() && (!!S.crop || S.vsold !== "all" || S.vnamed !== "all");
 function vegBar(vs) {
   const crops = {};
@@ -1527,8 +1534,9 @@ const SUB_OF = {};
 function navState() {
   for (const id of ["dealsBtn", "salesBtn", "seedsBtn", "wagonBtn", "moreBtn", "histBtn", "aboutBtn"]) {
     const b = $("#" + id); if (!b) continue;
-    if (NAV_OF[S.view] === id || SUB_OF[S.view] === id) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    if ((NAV_OF[S.view] === id || SUB_OF[S.view] === id) && !(id === "dealsBtn" && vegOn())) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   }
+  const vb = $("#vegBtn"); if (vb) { if (NAV_OF[S.view] === "dealsBtn" && vegOn()) vb.setAttribute("aria-current", "page"); else vb.removeAttribute("aria-current"); }
   const wt = $("#wagonTop"); if (wt) { if (S.view === "wagon") wt.setAttribute("aria-current", "page"); else wt.removeAttribute("aria-current"); }
   const fb = $("#fruitbar"); if (fb) fb.hidden = !(S.view === "sales" || S.view === "prices" || (S.view === "board" && S.fruit !== "all"));
 }
@@ -1561,8 +1569,23 @@ function filterGroups(budgetNote) {
 }
 const SORT_LABEL = { deal: "Best deal", price: "Lowest price", sellers: "Most sellers", name: "A–Z" };
 
+// home section for perennial vegetables: their own block, one tile per crop
+function vegHome(live) {
+  return D.fruits.filter(f => D.meta[f.id] && isVegF(f)).map(f => {
+    const vs = D.all.filter(v => v.fruit === f.id), crops = {};
+    for (const v of vs) { const c = crops[v.crop] ||= { name: v.crop_name, vs: [], lows: [] }; c.vs.push(v); if (v.inStock) { const b = v.best; if (b && b.lo != null && !b.suspect && !b.pickup) c.lows.push(b.lo); } }
+    const nLive = vs.filter(v => v.inStock).length;
+    const top = Object.entries(crops).map(([id, c]) => [id, c, c.vs.filter(v => v.inStock).length]).sort((a, b) => b[1].vs.length - a[1].vs.length || b[2] - a[2] || a[1].name.localeCompare(b[1].name)).slice(0, 8);
+    return `<div class="secthead"><h2 class="h2">${esc(f.plural)}</h2><a href="${PATH(f.id)}" data-fruit="${f.id}">All ${Object.keys(crops).length} crops →</a></div>
+  <p class="vegintro">Plant once, harvest for years: asparagus, rhubarb, sunchokes, sea kale and more. ${nLive} in stock now.</p>
+  <div class="ctiles">${top.map(([id, c, n]) => {
+      const rep = [...c.vs.filter(v => v.inStock)].sort(SORTS.deal)[0] || c.vs[0], lo = c.lows.sort((a, b) => a - b)[0];
+      return `<a class="ctile" href="${PATH(f.id)}" data-vegcrop="${f.id}:${esc(id)}"><span class="art">${fruitArt(rep)}</span><b>${esc(c.name)}</b><small><span>${n ? `${n} in stock` : "sold out for now"}</span>${lo != null ? `<em>from ${money(Math.round(lo))}</em>` : ""}</small></a>`;
+    }).join("")}</div>`;
+  }).join("");
+}
 function fruitTiles() {
-  return D.fruits.filter(f => D.meta[f.id]).map(f => {
+  return D.fruits.filter(f => D.meta[f.id] && !isVegF(f)).map(f => {
     const live = D.all.filter(v => v.fruit === f.id && v.inStock);
     const lows = live.map(v => v.best).filter(b => b && b.lo != null && !b.suspect && !b.pickup).map(b => b.lo).sort((a, b) => a - b);
     const rep = [...live].sort(SORTS.deal)[0] || D.all.find(v => v.fruit === f.id);
@@ -1787,13 +1810,14 @@ const PRIMER = {
   gooseberry: { intro: "Sweet-tart dessert and pie berries, plus jostaberry hybrids. Easy, hardy bushes that fruit fast.", f: [["Hardiness", "Zones 3–7"], ["Pollination", "Self-fertile"], ["First fruit", "About 2–3 years"], ["Size", "3–5 ft bush"]] },
   honeyberry: { intro: "Also called haskap: one of the first fruits of spring, like a blueberry crossed with a raspberry. Extremely cold-hardy.", f: [["Hardiness", "Zones 2–7"], ["Pollination", "Plant 2 with matching bloom times"], ["First fruit", "About 2–3 years"], ["Size", "4–6 ft bush"]] },
   cornelian: { intro: "Cornus mas: a tough, early-blooming small tree with tart, cherry-like fruit for preserves, syrups and eating fully ripe.", f: [["Hardiness", "Zones 4–8"], ["Pollination", "Better crops with 2 varieties"], ["First fruit", "About 3–5 years"], ["Size", "15–20 ft small tree"]] },
+  apple: { intro: "Old American, English and European apples you won't find at the store: russets, keepers, pie apples and cider apples.", f: [["Hardiness", "Zones 4–8 for most"], ["Pollination", "Plant 2 varieties; triploids need 2 others"], ["First fruit", "About 2–5 years"], ["Size", "Depends on rootstock"]] },
   asianpear: { intro: "Crisp, juicy, apple-shaped pears that are ready to eat right off the tree. Many keep for months.", f: [["Hardiness", "Zones 5–9 (some to 4)"], ["Pollination", "Plant 2 varieties"], ["First fruit", "About 3–5 years"], ["Size", "Depends on rootstock"]] },
   grape: { intro: "Cold-hardy table, juice and wine grapes, including seedless types and the University of Minnesota wine grapes.", f: [["Hardiness", "Varies: see each variety"], ["Pollination", "Most are self-fertile"], ["First fruit", "About 3 years"], ["Size", "Vine, needs a trellis"]] },
   fig: { intro: "Figs that can handle northern winters, plus compact types for pots you can bring inside.", f: [["Hardiness", "Zones 7–10; hardy types to 6 with protection"], ["Pollination", "No pollinator needed"], ["First fruit", "About 1–2 years"], ["Size", "6–15 ft, or a pot"]] },
   chestnut: { intro: "Big, sweet, easy-peeling nuts from European, Japanese, Chinese and hybrid trees, including blight-resistant types.", f: [["Hardiness", "Zones 4–8 (varies)"], ["Pollination", "Plant 2 that make pollen"], ["First nuts", "About 3–5 years (grafted)"], ["Size", "Large tree"]] },
   perennial: { intro: "Vegetables you plant once and harvest for years: asparagus, sea kale, skirret, sochan, Turkish rocket and more.", f: [["Hardiness", "Varies by crop"], ["Comes back", "Every year"], ["First harvest", "Often year 2"], ["Sold as", "Plants, roots and seeds"]] },
 };
-const NEEDS_PARTNER = { pawpaw: 1, asianpear: 1, chestnut: 1, honeyberry: 1, cornelian: 1 };
+const NEEDS_PARTNER = { pawpaw: 1, asianpear: 1, apple: 1, chestnut: 1, honeyberry: 1, cornelian: 1 };
 
 const researching = v => /still researching|still learning|we're still/.test(lineOf(v));
 function fit(v) {
@@ -2003,12 +2027,13 @@ function homeView() {
   </section>
   <div class="ticker bleed" id="ticker" role="region" aria-label="Latest price moves (scrolling, pauses on hover)" hidden></div>
   ${watchedBack.length ? `<p class="watchback" style="margin-top:18px"><b>★ Back in stock from your watch list:</b> ${watchedBack.map(v => `<a href="${vhref(v)}" data-open="${v.key}">${esc(v.name)}</a>`).join(", ")}</p>` : ""}
-  <div class="secthead"><h2 class="h2">Pick a fruit${D.fruits.some(f => f.group_by === "crop" && D.meta[f.id]) ? " or vegetable" : ""}</h2><span class="ct">Prices include shipping to ${esc(D.shipTo)}</span></div>
-  <div class="ctiles">${D.fruits.filter(f => D.meta[f.id]).map(f => {
+  <div class="secthead"><h2 class="h2">Pick a fruit</h2><span class="ct">Prices include shipping to ${esc(D.shipTo)}</span></div>
+  <div class="ctiles">${D.fruits.filter(f => D.meta[f.id] && !isVegF(f)).map(f => {
     const l = live.filter(v => v.fruit === f.id), lows = l.map(v => v.best).filter(b => b && b.lo != null && !b.suspect && !b.pickup).map(b => b.lo).sort((a, b) => a - b);
     const rep = [...l].sort(SORTS.deal)[0] || D.all.find(v => v.fruit === f.id);
     return `<a class="ctile" href="${PATH(f.id)}" data-fruit="${f.id}"><span class="art">${rep ? fruitArt(rep) : ""}</span><b>${esc(f.plural)}</b><small><span>${l.length ? `${l.length} in stock` : "sold out for now"}</span>${lows.length ? `<em>from ${money(Math.round(lows[0]))}</em>` : ""}</small></a>`;
   }).join("")}</div>
+  ${vegHome(live)}
   ${top.length ? `<div class="secthead"><h2 class="h2">Hot right now${tip("best")}</h2><a href="#sales" data-go="sales">All ${sales} sales →</a></div><div class="vgrid">${top.map(vcard).join("")}</div>` : ""}
   <div class="how" aria-label="How it works">
     <div><i>1</i><b>Find your variety</b><span>Browse a fruit, search, or pick what you need it to do.</span></div>
@@ -2361,9 +2386,24 @@ window.addEventListener("hashchange", routeFromHash);
 
 
 function renderTabs() {
-  const tabs = [{ id: "all", plural: "All plants" }, ...D.fruits.filter(f => D.meta[f.id])];
   const ti = $("#tabs"); if (!ti) return;
-  const cs = $("#catsel"); if (cs) cs.innerHTML = tabs.map(f => `<option value="${f.id}" ${f.id === S.fruit ? "selected" : ""}>${esc(f.plural)} (${D.all.filter(v => (f.id === "all" || v.fruit === f.id) && v.inStock).length} in stock)</option>`).join("");
+  const cs = $("#catsel"), cl = $(".catpick > span");
+  if (S.view === "board" && vegOn()) {
+    const vs = D.all.filter(v => v.fruit === S.fruit), crops = {};
+    for (const v of vs) { const c = crops[v.crop] ||= { name: v.crop_name, n: 0 }; if (v.inStock) c.n++; }
+    const ct = [["", "All perennial veg", vs.filter(v => v.inStock).length], ...Object.entries(crops).sort((a, b) => b[1].n - a[1].n || a[1].name.localeCompare(b[1].name)).map(([id, c]) => [id, c.name, c.n])];
+    if (cl) cl.textContent = "Crop";
+    if (cs) cs.innerHTML = ct.map(([id, l, n]) => `<option value="crop:${esc(id)}" ${id === S.crop ? "selected" : ""}>${esc(l)} (${n} in stock)</option>`).join("");
+    ti.setAttribute("aria-label", "Crops");
+    ti.innerHTML = ct.map(([id, l, n]) => `<button class="tab" role="tab" aria-selected="${id === S.crop}" data-crop="${esc(id)}">${esc(l)}<small>${n}</small></button>`).join("");
+    navState();
+    const sel = ti.querySelector('[aria-selected="true"]');
+    if (sel && ti.scrollWidth > ti.clientWidth) ti.scrollLeft = Math.max(0, sel.offsetLeft - 40);
+    return;
+  }
+  if (cl) cl.textContent = "Category"; ti.setAttribute("aria-label", "Categories");
+  const tabs = [{ id: "all", plural: S.view === "board" ? "All fruit" : "All plants" }, ...D.fruits.filter(f => D.meta[f.id] && (S.view !== "board" || !isVegF(f)))];
+  if (cs) cs.innerHTML = tabs.map(f => `<option value="${f.id}" ${f.id === S.fruit ? "selected" : ""}>${esc(f.plural)} (${D.all.filter(v => (f.id === "all" || v.fruit === f.id) && v.inStock).length} in stock)</option>`).join("");
   ti.innerHTML = tabs.map(f => `<button class="tab" role="tab" aria-selected="${f.id === S.fruit}" data-fruit="${f.id}">${esc(f.plural)}<small>${D.all.filter(v => (f.id === "all" || v.fruit === f.id) && v.inStock).length}</small></button>`).join("");
   navState();
   const sel = ti.querySelector('[aria-selected="true"]');
@@ -2412,6 +2452,10 @@ document.addEventListener("click", e => {
   if (cp) { copyText(cp.dataset.copy, cp, cp.parentElement.querySelector("b")); return; }
   const cl = e.target.closest("[data-copylist]");
   if (cl) { const ta = $("#wlist"); copyText(ta.value, cl, ta); return; }
+  const ctab = e.target.closest("[data-crop]");
+  if (ctab) { S.crop = ctab.dataset.crop; renderTabs(); render(); return; }
+  const vc = e.target.closest("[data-vegcrop]");
+  if (vc) { if (vc.tagName === "A") { if (newTabClick(e)) return; e.preventDefault(); } const [fid, crop] = vc.dataset.vegcrop.split(":"); setFruit(fid); S.crop = crop; renderTabs(); render(); return; }
   const tab = e.target.closest("[data-fruit]");
   if (tab && !tab.disabled) { if (tab.tagName === "A") { if (newTabClick(e)) return; e.preventDefault(); } setFruit(tab.dataset.fruit); return; }
   const star = e.target.closest("[data-star]");
@@ -2437,8 +2481,8 @@ document.addEventListener("change", e => {
   if (e.target.id === "wpickup") { S.pickup = e.target.checked; store.set("rfd.wagon.pickup", S.pickup); render(); return; }
   if (e.target.id === "sssort") { S.ss = e.target.value; store.set("rfd.ss", S.ss); render(); return; }
   if (e.target.id === "phsort") { S.phs = e.target.value; store.set("rfd.phs", S.phs); render(); return; }
-  if (e.target.id === "catsel") { setFruit(e.target.value); return; }
-  if (e.target.id === "cropsel") { S.crop = e.target.value; render(); return; }
+  if (e.target.id === "catsel") { if (e.target.value.startsWith("crop:")) { S.crop = e.target.value.slice(5); renderTabs(); render(); return; } setFruit(e.target.value); return; }
+  if (e.target.id === "cropsel") { S.crop = e.target.value; renderTabs(); render(); return; }
   if (e.target.id === "sort") { S.sort = e.target.value; store.set("rfd.sort", S.sort); render(); } });
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { S.q = e.target.value; if (S.q.trim()) S.need.clear(); if (S.q.trim() && S.fruit !== "all") { S.fruit = "all"; S.open = null; renderTabs(); } if (S.view !== "board" && S.view !== "prices" && (S.view !== "sales" || S.q.trim())) { S.view = "board"; try { history.replaceState(null, "", BOARD_URL(S.fruit)); } catch {} renderTabs(); updateWagonBtn(); updateGardenBtn(); } render(); }, 120); });
 

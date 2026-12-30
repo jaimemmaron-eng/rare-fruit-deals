@@ -626,6 +626,7 @@ body.gate .mainnav,body.gate .search,body.gate .zipwrap{display:none}
 .zipgate input{flex:1;min-width:0;font:600 18px var(--mono);letter-spacing:.08em;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card2);color:var(--ink)}
 .zipgate .err{margin:10px 0 0;color:var(--deal);font-weight:700;min-height:1.2em}
 @media (max-width:560px){.mainnav .nv .lbl{font-size:11px;letter-spacing:-.01em}}
+.nv .lbl-s{display:none}@media (max-width:560px){.nv .lbl-l{display:none}.nv .lbl-s{display:inline}}
 .fhead{margin:18px 0 0}
 .fhead h1{margin:0;font-size:26px;font-weight:900;font-stretch:112%;letter-spacing:-.02em}
 .fhead .latin{font-size:13px;color:var(--soft);font-style:italic;margin:2px 0 0}
@@ -816,6 +817,7 @@ main{overflow-x:clip}
 .need[aria-pressed="true"] i{background:var(--hot2);color:#17222c}
 
 /* category tiles */
+.vegintro{margin:-4px 0 12px;color:var(--soft);font-size:14px}
 .ctiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:10px}
 .ctile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 10px;align-items:center;cursor:pointer;text-align:left;color:var(--ink);min-height:84px}
 .ctile:hover{border-color:var(--hot2)}
