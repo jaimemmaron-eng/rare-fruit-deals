@@ -1691,6 +1691,12 @@ const ICON_FILE = v => {
     case "honeyberry": return "honeyberry"; case "kiwi": return "hardy_kiwi";
     case "grape": return { green: "green_grape", red: "red_grape" }[v.color] || "grape";
     case "raspberry": return { black: "black_raspberry", gold: "gold_raspberry", purple: "purple_raspberry" }[v.color] || "red_raspberry";
+    case "apple": {
+      const t = ((v.summary || "") + " " + (v.description || "")).toLowerCase(), n = (v.name || "").toLowerCase();
+      if (v.color === "red") return /strip|streak|splash/.test(t) ? "striped_apple" : /dark|purpl|maroon|black|deep red|crimson/.test(t) ? "dark_red_apple" : /blush|pink|flush/.test(t) ? "pink_apple" : "apple";
+      if (v.color) return { gold: "yellow_apple", green: "green_apple", russet: "russet_apple" }[v.color] || "apple";
+      return /russet/.test(n) ? "russet_apple" : /gold|yellow/.test(n) ? "yellow_apple" : /green/.test(n) ? "green_apple" : /\bred\b/.test(n) ? "apple" : /black/.test(n) ? "dark_red_apple" : /pink/.test(n) ? "pink_apple" : "cut_apple";
+    }
     case "gooseberry": return (v.tags || []).includes("Gooseberry × currant") ? "black_currant" : ({ green: "green_gooseberry", white: "green_gooseberry", yellow: "yellow_gooseberry", black: "black_gooseberry" }[v.color] || "red_gooseberry");
   }
   return null;
