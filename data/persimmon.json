@@ -1,19 +1,22 @@
 {
  "fruit": "persimmon",
- "updated": "2026-12-18",
+ "updated": "2026-12-30",
  "scope": "Named, grafted persimmons for zone 6b: American persimmon (Diospyros virginiana) cultivars, American × Asian hybrids, and Asian (D. kaki) cultivars only when a seller rates them hardy to zone 6. Most Asian types (Fuyu, Jiro, Hachiya, Giombo, Tamopan and similar) are rated zone 7+ and are left out; so are ungrafted seedlings.",
  "last_run": {
-  "date": "2026-12-18",
-  "summary": "Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher.",
+  "date": "2026-12-30",
+  "summary": "Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red.",
   "gaps": [
-   "Claypool on file may be England's 'Claypool (H-120)', but H-63a is also sold as Claypool; no alias added.",
-   "KYT (Kentucky Thanksgiving), Novinka, Novost, Twin, DEC Money Maker/King Crimson/Wannabe, Sugar Bear, Urbana: named in sources but too little description to add.",
-   "England's Orchard and One Green World pages could not be opened directly tonight."
+   "Caramel Cocktail (Gurney's, 'own-root' American persimmon) skipped: unclear whether it is a grafted named clone.",
+   "Sheng (no zone given), Coffeecake, Oriole and Cardinal (zone 7+) left out.",
+   "Gora Rogers, Dr. Kazas, Omaha, Superossiyanka, Sovietski, Mechta, Evelyn, Harvest Moon, Smeech, Dooley: named in sources but too little description to add.",
+   "England's Orchard, Grimo Nut and several Edible Landscaping product pages could not be opened directly tonight."
   ],
   "checked": [],
-  "held": [],
+  "held": [
+   "new variety kuji-naja: breeder/award without a source url (added without them)"
+  ],
   "notes": [
-   "Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher"
+   "Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red"
   ]
  },
  "history_log": [
@@ -51,7 +54,8 @@
   "Nov 19: Sold out at Restoring Eden: Meader",
   "Nov 24: Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam; Lehman Delight noted as another name for 100-46",
   "Dec 6: Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco; Russian Beauty recorded as another name for Rosseyanka",
-  "Dec 18: Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher"
+  "Dec 18: Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher",
+  "Dec 30: Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red"
  ],
  "sources": {
   "directories": [
@@ -239,7 +243,10 @@
    "Edible Landscaping: Tecumseh, Miss Kim, Tam Kam persimmons listed",
    "Perfect Plants: 'Ichi Ki Kei Jiro' in stock, not on file",
    "Stark Bro's: 'Ichi-Ki-Kei-Jiro' and 'Maekawa Jiro' (out of stock) listed, not on file",
-   "England's Orchard: catalogue lists Jenny's Early, Jon's Pride, Chinebuli, Sestronka (NB-21), Mt. Goverla Rogers, not on file"
+   "England's Orchard: catalogue lists Jenny's Early, Jon's Pride, Chinebuli, Sestronka (NB-21), Mt. Goverla Rogers, not on file",
+   "Edible Landscaping: 'Smith's Best' and 'Hira Tanenashi' listed (add to cart), not on file",
+   "Restoring Eden: 'Fire Crystal' persimmon page found, not on file",
+   "Perfect Circle Farm (VT): lists Kuji Naja grafts per a forum post"
   ]
  },
  "nurseries": [
@@ -2685,6 +2692,215 @@
    "notes": [],
    "fruit": "persimmon",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "smiths-best",
+   "name": "Smith's Best",
+   "aliases": [
+    "Giboshi"
+   ],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Self-fertile dwarf Asian persimmon found at J. Russell Smith's Virginia homestead, rated zones 6–8.",
+   "description": "An Asian persimmon found growing at J. Russell Smith's homestead in Front Royal, Virginia, and also sold as Giboshi. It makes a compact, dwarf tree with top-shaped fruit that is eaten soft, is early-ripening, and is self-fertile; Edible Landscaping rates it for zones 6–8.",
+   "one_liner": "The self-fertile dwarf one from J. Russell Smith's Virginia homestead",
+   "refs": [
+    "https://ediblelandscaping.com/products/smiths-best-persimmon-1",
+    "https://ediblelandscaping.com/pages/persimmon-care-guide"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "fire-crystal",
+   "name": "Fire Crystal",
+   "aliases": [
+    "Lintong Huo Jing",
+    "Crystal Fire"
+   ],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Astringent Asian persimmon said to come from the Xi'an region of China, also called Lintong Huo Jing.",
+   "description": "An astringent Asian persimmon said to come from the Xi'an region of central China, where it is popular; it is also sold as Lintong Huo Jing. The bright orange fruit is very sweet once soft and ripens late, from October into November, on a compact, upright, self-fertile tree. Park Seed rates it for zones 6–9, while One Green World lists zones 7–9 and hardiness to about 0°F.",
+   "one_liner": "The very sweet late one from Xi'an, best eaten soft",
+   "refs": [
+    "https://www.parkseed.com/products/diospyros-persimmon-asian-fire-crystal-27315",
+    "https://onegreenworld.com/product/fire-crystal-asian-persimmon/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Sellers disagree on hardiness: Park Seed says zones 6–9, One Green World zones 7–9."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "hira-tanenashi",
+   "name": "Hira Tanenashi",
+   "aliases": [],
+   "type": "asian",
+   "tags": [
+    "Asian",
+    "Zone 6"
+   ],
+   "summary": "Mostly seedless, self-fertile Asian persimmon that Edible Landscaping rates for zones 6–9.",
+   "description": "A Japanese astringent Asian persimmon with medium-sized orange fruit that is sweet once soft and mostly seedless. Edible Landscaping lists it as early-ripening and self-fertile, with red fall color, good disease and drought tolerance, and zones 6–9, though it advises against planting it where winters reach -10°F because of late spring frosts.",
+   "one_liner": "The mostly seedless Japanese one rated down to zone 6",
+   "refs": [
+    "https://ediblelandscaping.com/products/hira-tanenashi-persimmon-1",
+    "https://ediblelandscaping.com/pages/persimmon-care-guide"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "calliope",
+   "name": "Calliope",
+   "aliases": [],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Self-fertile American × Asian hybrid that Edible Landscaping rates for zones 5–9.",
+   "description": "An American × Asian (D. virginiana × kaki) hybrid persimmon with fruit larger than American types and sweet, rich, smooth flesh; it is described as non-astringent to partly astringent depending on conditions, so it can sometimes be eaten firm. It ripens in autumn, can hang after leaf drop, and grows into a self-fertile tree of 15–20 feet; Edible Landscaping rates it for zones 5–9.",
+   "one_liner": "The self-fertile hybrid you may be able to eat while still firm",
+   "refs": [
+    "https://ediblelandscaping.com/products/calliope-persimmon"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "pieper",
+   "name": "Pieper",
+   "aliases": [
+    "Peiper"
+   ],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Older Pennsylvania American persimmon with medium round fruit from mid-September, distinct from Pipher.",
+   "description": "An older American persimmon selected in Pennsylvania (some say northern Pennsylvania) and noted as hardy by Ontario grower John Gordon. Grimo Nut Nursery describes medium-sized round fruit that starts ripening by mid-September and continues over several weeks, for zones 6–8; growers report it bears heavily enough to need thinning.",
+   "one_liner": "The Pennsylvania heirloom with a long run from mid-September",
+   "refs": [
+    "https://growingfruit.org/t/whos-growing-improved-american-persimmons-suggestions-welcome/54573?page=25",
+    "https://growingfruit.org/t/persimmon-varieties-for-zone-4b-5a/76814/86"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Not the same as Pipher (Illinois), the parent of Prok."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "geneva-red",
+   "name": "Geneva Red",
+   "aliases": [],
+   "type": "american",
+   "tags": [
+    "American"
+   ],
+   "summary": "Older New York American persimmon; one grower calls it his earliest, ripening from mid-August.",
+   "description": "An older American persimmon associated with George Slate's work at Geneva, New York. One grower reports it as his earliest-ripening American persimmon, from just after mid-August, with small, very sweet fruit and caramel flavor; others found it late in Ontario or astringent, so reports are mixed and there may be two strains.",
+   "one_liner": "The early New York one some growers find very sweet",
+   "refs": [
+    "https://growingfruit.org/t/geneva-red-persimmon/58365",
+    "https://growingfruit.org/t/whos-growing-improved-american-persimmons-suggestions-welcome/54573?page=25"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [
+    "Reports conflict on ripening (very early vs. late) and astringency; breeder attribution to Slate is not confirmed."
+   ],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "pamjat-pasenkova",
+   "name": "Pamjat Pasenkova",
+   "aliases": [
+    "Pamyati Pasenkova",
+    "Memory of Pasenkov"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Rosseyanka-line hybrid from the Nikita program, noted for better tolerance of late frosts.",
+   "description": "A hybrid persimmon from the Rosseyanka line of the Nikita Botanical Garden program, recorded as about half American and half Asian. It is a female, astringent type rated to roughly -10°F and noted for better resistance to late-winter and early-spring frosts; sources differ on whether it is a bud sport of Rosseyanka or a seedling of Superossiyanka.",
+   "one_liner": "The Rosseyanka-line hybrid that handles late frosts better",
+   "refs": [
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=3",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=17"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "400-5",
+   "name": "400-5",
+   "aliases": [],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Very hardy male hybrid from Jerry Lehman's orchard, an open-pollinated Rosseyanka seedling.",
+   "description": "A male hybrid persimmon from Jerry Lehman's orchard, an open-pollinated seedling of Rosseyanka estimated at about a quarter Asian. One Nebraska grower reports it survived -33°F when most of his hybrids died, and it has been used as a parent of newer hybrids; as a male it bears pollen, not fruit.",
+   "one_liner": "The very cold-hardy male hybrid for pollinating",
+   "refs": [
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=8",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=3"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "kuji-naja",
+   "name": "Kuji Naja",
+   "aliases": [
+    "Kujinaja"
+   ],
+   "type": "hybrid",
+   "tags": [
+    "Hybrid"
+   ],
+   "summary": "Lavergne hybrid named by England's Orchard, reportedly edible while firm.",
+   "description": "A hybrid persimmon bred by David Lavergne from a Costata hybrid crossed with a Rosseyanka male, and named by England's Orchard and Nursery. Cliff England reportedly said the fruit can be eaten hard, and it came through -16°F at England's Orchard in the 2014–15 winter; fruit size and ripening are not yet well documented.",
+   "one_liner": "The Lavergne hybrid you may be able to eat firm",
+   "refs": [
+    "https://growingfruit.org/t/hybrid-pvna-kuji-naja/50649",
+    "https://growingfruit.org/t/list-of-hybrid-persimmon-species-available-in-usa/50883?page=17"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "fruit": "persimmon",
+   "first_seen": "2026-12-30"
   }
  ],
  "listings": [
