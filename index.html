@@ -2052,7 +2052,7 @@ function detailHTML(v) {
   for (const t of v.tags || []) facts.push(`<span><b>${esc(t)}</b></span>`);
   const offers = shownOffers(v), all = S.allOffers === v.key || offers.length <= 4, shown = all ? offers : offers.slice(0, 3);
   const notes = [...new Set([...(v.notes || []), ...v.offers.flatMap(o => [...(o.notes || []), o.n.caveat ? `${o.n.name}: ${o.n.caveat}` : "", o.n.note ? `${o.n.name}: ${o.n.note}` : ""])].filter(Boolean))];
-  const out = v.out.map(o => `<a ${outA(o)}>${esc(o.n.name)} · ${esc(STATUS[o.status] || o.status)}${o.price != null ? " · " + money(o.price) : ""}</a>`).join("");
+  const out = v.out.map(o => `<a ${outA(o)}>${esc(o.n.name)} · ${esc(STATUS[o.status] || o.status)}${o.price != null ? " · " + money(o.price) : ""}${isPaid(o) ? " · Paid link" : ""}</a>`).join("");
   return `<div class="rb">
     <p class="desc">${esc(v.description)}</p>
     ${facts.length ? `<div class="facts">${facts.join("")}</div>` : ""}
@@ -3554,7 +3554,7 @@ function profileView() {
   const sibs = v.breeder ? D.all.filter(x => x.key !== v.key && x.breeder?.name === v.breeder.name).sort((a, c) => c.inStock - a.inStock || a.name.localeCompare(c.name)).slice(0, 12) : [];
   const offers = shownOffers(v);
   const notes = [...new Set([...(v.notes || []), ...v.offers.flatMap(o => [...(o.notes || []), o.n.caveat ? `${o.n.name}: ${o.n.caveat}` : "", o.n.note ? `${o.n.name}: ${o.n.note}` : ""])].filter(Boolean))];
-  const outs = v.out.map(o => `<a ${outA(o)}>${esc(o.n.name)} · ${esc(STATUS[o.status] || o.status)}${o.price != null ? " · " + money(o.price) : ""}</a>`).join("");
+  const outs = v.out.map(o => `<a ${outA(o)}>${esc(o.n.name)} · ${esc(STATUS[o.status] || o.status)}${o.price != null ? " · " + money(o.price) : ""}${isPaid(o) ? " · Paid link" : ""}</a>`).join("");
   const verdict = !h || h.allHi == null ? "" : h.allHi === h.allLo ? "Steady price" : h.lastLow != null && h.lastLow <= h.allLo ? "At its lowest" : h.lastLow != null && h.lastLow >= h.allHi ? "At its highest" : "Mid-range";
   return `<section class="px dark bleed">
     <div class="px-art" aria-hidden="true">${fruitArt(v, v.inStock)}<small>Fruit photo goes here</small></div>
