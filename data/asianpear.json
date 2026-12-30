@@ -4625,7 +4625,7 @@
    "price": 39.99,
    "price_from": true,
    "price_confirmed": true,
-   "url": "/product/asian-pear-chojuro/",
+   "url": "https://restoringeden.co/product/asian-pear-chojuro/",
    "first_seen": "2026-10-04",
    "last_checked": "2026-11-19",
    "notes": [
@@ -4738,7 +4738,7 @@
    "price": 39.99,
    "price_from": true,
    "price_confirmed": true,
-   "url": "/product/asian-pear-tree-20th-century-2/",
+   "url": "https://restoringeden.co/product/asian-pear-tree-20th-century-2/",
    "first_seen": "2026-10-04",
    "last_checked": "2026-11-19",
    "notes": [
@@ -4939,7 +4939,7 @@
    "price": 48,
    "price_from": false,
    "price_confirmed": true,
-   "url": "/products/pear-ya-li",
+   "url": "https://www.treepeony.com/products/pear-ya-li",
    "first_seen": "2026-10-05",
    "last_checked": "2026-11-09",
    "notes": [
@@ -4961,7 +4961,7 @@
    "price": 38,
    "price_from": false,
    "price_confirmed": true,
-   "url": "/products/asian-pear-shinsui",
+   "url": "https://www.treepeony.com/products/asian-pear-shinsui",
    "first_seen": "2026-10-05",
    "last_checked": "2026-11-09",
    "notes": [
@@ -4983,7 +4983,7 @@
    "price": 38,
    "price_from": false,
    "price_confirmed": true,
-   "url": "/products/asian-pear-kosui",
+   "url": "https://www.treepeony.com/products/asian-pear-kosui",
    "first_seen": "2026-10-05",
    "last_checked": "2026-11-09",
    "notes": [
@@ -5005,7 +5005,7 @@
    "price": 48,
    "price_from": false,
    "price_confirmed": true,
-   "url": "/products/asian-pear-shinko",
+   "url": "https://www.treepeony.com/products/asian-pear-shinko",
    "first_seen": "2026-10-05",
    "last_checked": "2026-11-09",
    "notes": [
