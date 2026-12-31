@@ -1569,6 +1569,12 @@ function filterGroups(budgetNote) {
 }
 const SORT_LABEL = { deal: "Best deal", price: "Lowest price", sellers: "Most sellers", name: "A–Z" };
 
+// short organic-growing note on fruit pages
+function growNote() {
+  return `<section class="grownote" aria-labelledby="gn-h"><h2 class="h2" id="gn-h">Grow it yourself, grow it clean</h2>
+    <p>When you grow your own fruit, you decide what goes on it. Most of the plants on FruitHound, like pawpaws, persimmons, honeyberries and hardy kiwis, have few pests in home gardens and rarely need spraying, so growing them organically is easy. A backyard tree also skips the packing, cold storage and long trucking that store fruit goes through, and a single planting can feed you for decades. Good soil, compost and mulch do most of the work.</p></section>`;
+}
+
 // home section for perennial vegetables: their own block, one tile per crop
 function vegHome(live) {
   return D.fruits.filter(f => D.meta[f.id] && isVegF(f)).map(f => {
@@ -1663,7 +1669,7 @@ function boardView() {
 
   ${statusHTML(runs)}
   <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>
-    ${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="privacy/">Privacy policy</a></p></div>`;
+    ${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="about/">About FruitHound</a> · <a href="privacy/">Privacy policy</a></p></div>`;
 }
 
 function aboutView() {
@@ -1673,7 +1679,7 @@ function aboutView() {
   const live = D.all.filter(v => v.inStock).length;
   const runs = fs.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
   return `<div class="wg-head"><div><h1>How it works</h1>
-    <p>FruitHound finds who has a specific named variety in stock and what it costs delivered. Nothing is sold here: you buy from the nursery.</p></div></div>
+    <p>FruitHound finds who has a specific named variety in stock and what it costs delivered. Nothing is sold here: you buy from the nursery. <a href="about/">Who runs FruitHound →</a></p></div></div>
   <div class="about">
     <div class="box"><h3>Three steps</h3><ol>
       <li><b>Pick a fruit or vegetable</b> or search for a variety. Each row shows the lowest delivered price we found.</li>
@@ -2042,7 +2048,7 @@ function homeView() {
     <div><i>3</i><b>Add to your wagon</b><span>It works out the cheapest way to order everything.</span></div>
   </div>
   ${updatesStrip(runs)}
-  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="privacy/">Privacy policy</a></p></div>`;
+  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="about/">About FruitHound</a> · <a href="privacy/">Privacy policy</a></p></div>`;
 }
 
 function fruitView() {
@@ -2107,9 +2113,10 @@ function fruitView() {
       </details>` : ""}
     </section>
   </div>
+  ${one && !filtering && !isVegF(one) ? growNote() : ""}
   ${one && !filtering ? qaHTML(one) : ""}
   ${statusHTML(runs)}
-  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="privacy/">Privacy policy</a></p></div>`;
+  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="about/">About FruitHound</a> · <a href="privacy/">Privacy policy</a></p></div>`;
 }
 
 function phChart(h) {
@@ -2190,7 +2197,7 @@ function profileView() {
     <div class="ph-foot"><span>${S.starred.has(v.key) ? "★ You're watching this one. It's called out at the top of the home page when it's back or cheaper." : "Tap Watch to keep an eye on this one."}</span><button data-hist="${v.key}">Full price tracker →</button></div>
   </div></section>` : ""}
   ${pr.list.length ? `<section class="psec" id="p-pair"><h2 class="h2">${esc(pr.title)}</h2><p class="lead2">${esc(pr.sub)}</p><div class="pairs">${pr.list.map(fpick).join("")}</div></section>` : ""}
-  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="privacy/">Privacy policy</a></p></div>`;
+  <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="about/">About FruitHound</a> · <a href="privacy/">Privacy policy</a></p></div>`;
 }
 
 function compareView() {
