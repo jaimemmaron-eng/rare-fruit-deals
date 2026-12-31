@@ -1,26 +1,35 @@
 {
-  "about": "Referral (affiliate) link formats, one per nursery id from the category files. Leave a nursery out until its program has approved FruitHound. Use \"template\" with {url} where the nursery's page address goes (it is URL-encoded), for example an Awin deep link, or \"params\" to add query parameters to the nursery's own link. Set \"active\": false to pause one. Prices and seller order never use this file.",
-  "example": {
-    "stark-bros": {
-      "network": "awin",
-      "template": "https://www.awin1.com/cread.php?awinmid=MERCHANT_ID&awinaffid=PUBLISHER_ID&ued={url}",
-      "active": false
-    }
-  },
-  "nurseries": {
-    "food-forest": {
-      "network": "own",
-      "params": {
-        "sld": "fruithound"
-      },
-      "active": true
-    },
-    "food-forest-nursery": {
-      "network": "own",
-      "params": {
-        "sld": "fruithound"
-      },
-      "active": true
-    }
+ "about": "Referral (affiliate) link formats, one per nursery id from the category files. Leave a nursery out until its program has approved FruitHound. Use \"template\" with {url} where the nursery's page address goes (it is URL-encoded), for example an Awin deep link, or \"params\" to add query parameters to the nursery's own link. Set \"active\": false to pause one. Prices and seller order never use this file. Optional \"domains\" (a list of website names, like \"starkbros.com\") also matches listings by website, so a nursery filed under a second id still gets its link.",
+ "example": {
+  "stark-bros": {
+   "network": "awin",
+   "template": "https://www.awin1.com/cread.php?awinmid=MERCHANT_ID&awinaffid=PUBLISHER_ID&ued={url}",
+   "active": false,
+   "domains": [
+    "starkbros.com"
+   ]
   }
+ },
+ "nurseries": {
+  "food-forest": {
+   "network": "own",
+   "params": {
+    "sld": "fruithound"
+   },
+   "active": true,
+   "domains": [
+    "foodforestnursery.com"
+   ]
+  },
+  "food-forest-nursery": {
+   "network": "own",
+   "params": {
+    "sld": "fruithound"
+   },
+   "active": true,
+   "domains": [
+    "foodforestnursery.com"
+   ]
+  }
+ }
 }

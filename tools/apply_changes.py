@@ -210,8 +210,32 @@ def fix_date(date):
         return et
     return date
 
+def _aliases():
+    import os
+    try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nursery_aliases.json"))).get("aliases", {})
+    except Exception: return {}
+ALIASES = _aliases()
+
+def canon_changes(c):
+    """map nursery ids that are known second names for a business (tools/nursery_aliases.json) to the one id in use"""
+    A = ALIASES
+    if not A: return c
+    c = copy.deepcopy(c); cn = lambda x: A.get(x, x)
+    def lid(x):
+        n, sep, v = str(x).partition("--")
+        return f"{cn(n)}--{v}" if sep else x
+    c["checked_nurseries"] = [cn(x) for x in c.get("checked_nurseries", [])]
+    for k in ("failed_nurseries", "nursery_updates", "new_nurseries"):
+        for o in c.get(k, []):
+            if isinstance(o, dict) and "id" in o: o["id"] = cn(o["id"])
+    for o in c.get("new_listings", []):
+        if isinstance(o, dict) and "nursery" in o: o["nursery"] = cn(o["nursery"])
+    for o in c.get("listing_updates", []):
+        if isinstance(o, dict) and "id" in o: o["id"] = lid(o["id"])
+    return c
+
 def apply(d, c):
-    r = Report(); d = copy.deepcopy(d); today = c["date"]; fruit = d["fruit"]
+    r = Report(); d = copy.deepcopy(d); c = canon_changes(c); today = c["date"]; fruit = d["fruit"]
     N = {n["id"]: n for n in d["nurseries"]}; V = {v["id"]: v for v in d["varieties"]}; L = {l["id"]: l for l in d["listings"]}
     failed = {f["id"] for f in c.get("failed_nurseries", [])}
     checked = set(c.get("checked_nurseries", [])) - failed
@@ -221,6 +245,8 @@ def apply(d, c):
         if n.get("id") in N: r.bad(f"new nursery {n.get('id')} already exists (use nursery_updates)"); continue
         if not n.get("id") or not n.get("name") or not n.get("url"): r.bad(f"new nursery needs id, name, url: {n}"); continue
         if (n.get("shipping") or {}).get("type") not in SHIP_TYPES: r.bad(f"new nursery {n['id']}: bad shipping"); continue
+        same = [x["id"] for x in N.values() if site_of(x) == site_of(n) and not site_of(n).startswith("name:")]
+        if same: r.bad(f"new nursery {n['id']}: {site_of(n)} is already on file as {same[0]} (use that id)"); continue
         n["_new"] = True; d["nurseries"].append(n); N[n["id"]] = n; r.ok(f"+ nursery {n['id']}")
     for u in c.get("nursery_updates", []):
         n = N.get(u.get("id"))

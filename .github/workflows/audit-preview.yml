@@ -1,0 +1,36 @@
+name: Audit preview build
+# Side-branch only: builds the audit-fixes branch the way it would go live (nursery merge, a dry store price check,
+# the static pages) and saves the result to the audit-fixes-preview branch for review. Never touches main.
+# Delete this file before the branch goes live.
+on:
+  push:
+    branches: [audit-fixes]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build preview
+        run: |
+          mkdir -p audit-report
+          python3 tools/merge_nurseries.py data | tee audit-report/merge.txt
+          python3 tools/check_stores.py data /tmp/batch.json --report audit-report/store-check.json | tee audit-report/check.txt
+          cp /tmp/batch.json audit-report/batch.json
+          python3 tools/apply_changes.py apply-batch data /tmp/batch.json /tmp/out > audit-report/apply.txt 2>&1 || true
+          for f in /tmp/out/*.json; do [ -e "$f" ] && cp "$f" "data/$(basename "$f")"; done
+          npm --prefix tools ci --no-audit --no-fund
+          node tools/prerender.mjs | tee audit-report/prerender.txt
+      - name: Save to the audit-fixes-preview branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -B audit-fixes-preview
+          git add -A
+          git commit -q -m "Audit preview build of ${GITHUB_SHA::7}" || true
+          git push -f origin audit-fixes-preview
