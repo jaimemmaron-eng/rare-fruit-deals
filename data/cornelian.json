@@ -230,7 +230,7 @@
    "note": "Nonprofit nursery; all 9 cornelian cherry items sold out Oct 18. Seller lists Pioneer, Red Star etc. at $32."
   },
   {
-   "id": "jung-seed",
+   "id": "jung",
    "name": "Jung Seed",
    "location": "Randolph, WI",
    "state": "WI",
@@ -3209,9 +3209,9 @@
    ]
   },
   {
-   "id": "jung-seed--red-star",
+   "id": "jung--red-star",
    "variety": "red-star",
-   "nursery": "jung-seed",
+   "nursery": "jung",
    "status": "sold_out",
    "price": 42.95,
    "price_from": false,

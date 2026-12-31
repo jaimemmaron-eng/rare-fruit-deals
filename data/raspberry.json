@@ -140,7 +140,7 @@
    "note": "Published ground rate with a $15 minimum, so one small raspberry plant ships for $15."
   },
   {
-   "id": "double-a",
+   "id": "double-a-vineyards",
    "name": "Double A Vineyards",
    "location": "Fredonia, NY",
    "state": "NY",
@@ -167,7 +167,7 @@
    "note": "Orders placed now ship bare root in spring 2027."
   },
   {
-   "id": "food-forest",
+   "id": "food-forest-nursery",
    "name": "Food Forest Nursery",
    "location": "",
    "state": "",
@@ -288,7 +288,7 @@
    "note": "Virus-indexed stock; ships in spring."
   },
   {
-   "id": "berryplants",
+   "id": "berry-plants",
    "name": "Krieger's Nursery (Berry Plants)",
    "location": "Bridgman, MI",
    "state": "MI",
@@ -453,7 +453,7 @@
    "note": "Carries Black Hawk, Bristol, Cumberland, Brandywine and Fall Gold; only Black Hawk individually priced/checked so far. No published shipping rate found; call for a quote."
   },
   {
-   "id": "handpicked",
+   "id": "handpicked-nursery",
    "name": "Hand Picked Nursery",
    "location": "Benson, NC",
    "state": "NC",
@@ -478,7 +478,7 @@
    "note": "Site advertises free shipping to most locations but warns of a freight surcharge to some remote areas; no detailed rate table found."
   },
   {
-   "id": "perfectplants",
+   "id": "perfect-plants",
    "name": "Perfect Plants Nursery",
    "location": "Florida",
    "state": "FL",
@@ -492,7 +492,7 @@
    "note": "Free shipping on orders over $199; no flat rate published below that."
   },
   {
-   "id": "peacefulheritage",
+   "id": "peaceful-heritage",
    "name": "Peaceful Heritage Nursery",
    "location": "Stanford, KY",
    "state": "KY",
@@ -506,7 +506,7 @@
    "note": "Shipping calculated at checkout; cannot ship to CA, OR or WA."
   },
   {
-   "id": "treesdotcom",
+   "id": "trees-com",
    "name": "Trees.com (Fast Growing Trees)",
    "location": "",
    "state": "",
@@ -520,7 +520,7 @@
    "note": "Free shipping on orders over $99; $19.95 flat charge below that."
   },
   {
-   "id": "naturehills",
+   "id": "nature-hills",
    "name": "Nature Hills Nursery",
    "location": "Omaha, NE",
    "state": "NE",
@@ -544,7 +544,7 @@
    ]
   },
   {
-   "id": "pixiesgardens",
+   "id": "pixies-gardens",
    "name": "Pixie's Gardens",
    "location": "",
    "state": "",
@@ -579,7 +579,7 @@
    "note": "Free shipping on orders $99+; western-state surcharge (10% + $5) noted for 13 states."
   },
   {
-   "id": "burntridge",
+   "id": "burnt-ridge",
    "name": "Burnt Ridge Nursery & Orchards",
    "location": "Onalaska, WA",
    "state": "WA",
@@ -641,8 +641,8 @@
    "note": "Dormant plants ship on a scheduled zone timeframe; no flat per-plant shipping rate published. Buy 5+ raspberries for an automatic 10% discount."
   },
   {
-   "id": "arborday",
-   "name": "Arbor Day Foundation Tree Nursery",
+   "id": "arbor-day",
+   "name": "Arbor Day Foundation",
    "location": "Nebraska City, NE",
    "state": "NE",
    "url": "https://shop.arborday.org/jewel-black-raspberry",
@@ -679,8 +679,8 @@
    }
   },
   {
-   "id": "groworganic",
-   "name": "Grow Organic (Peaceful Valley Farm Supply)",
+   "id": "grow-organic",
+   "name": "Grow Organic (Peaceful Valley)",
    "location": "Grass Valley, CA",
    "state": "CA",
    "url": "https://www.groworganic.com/products/organic-raspberry-anne-golden-ea",
@@ -709,8 +709,8 @@
    }
   },
   {
-   "id": "springhill",
-   "name": "Spring Hill Nursery",
+   "id": "spring-hill",
+   "name": "Spring Hill Nurseries",
    "location": "Catawissa, MO",
    "state": "MO",
    "url": "https://springhillnursery.com/products/jewel-raspberry",
@@ -792,7 +792,7 @@
    }
   },
   {
-   "id": "plantaddicts",
+   "id": "plant-addicts",
    "name": "Plant Addicts",
    "location": "",
    "state": "",
@@ -844,8 +844,8 @@
    "note": "Plants ship from March once freezing danger has passed."
   },
   {
-   "id": "willis-orchard",
-   "name": "Willis Orchard Co.",
+   "id": "willis-orchards",
+   "name": "Willis Orchard Company",
    "location": "Cartersville, GA",
    "state": "GA",
    "url": "https://www.willisorchards.com/category/raspberry-plants",
@@ -858,7 +858,7 @@
    "note": "Ships dormant plants Dec 1, 2026 - Apr 1, 2027. FAQ names only California as restricted; NJ not mentioned. Shipping rate for larger orders is a percent of the subtotal."
   },
   {
-   "id": "hirts",
+   "id": "hirts-gardens",
    "name": "Hirt's Gardens",
    "location": "Wadsworth, OH",
    "state": "OH",
@@ -2506,9 +2506,9 @@
    ]
   },
   {
-   "id": "double-a--anne",
+   "id": "double-a-vineyards--anne",
    "variety": "anne",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "in_stock",
    "price": 5.5,
    "price_from": false,
@@ -2527,9 +2527,9 @@
    "sold_as": "Anne Gold"
   },
   {
-   "id": "double-a--glencoe",
+   "id": "double-a-vineyards--glencoe",
    "variety": "glencoe",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "sold_out",
    "price": 5.5,
    "price_from": false,
@@ -2552,9 +2552,9 @@
    ]
   },
   {
-   "id": "double-a--jewel",
+   "id": "double-a-vineyards--jewel",
    "variety": "jewel",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "in_stock",
    "price": 7.0,
    "price_from": false,
@@ -2572,9 +2572,9 @@
    ]
   },
   {
-   "id": "double-a--niwot",
+   "id": "double-a-vineyards--niwot",
    "variety": "niwot",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "in_stock",
    "price": 7.0,
    "price_from": false,
@@ -2592,9 +2592,9 @@
    ]
   },
   {
-   "id": "double-a--bristol",
+   "id": "double-a-vineyards--bristol",
    "variety": "bristol",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "in_stock",
    "price": 7.0,
    "price_from": false,
@@ -2772,9 +2772,9 @@
    ]
   },
   {
-   "id": "food-forest--cumberland",
+   "id": "food-forest-nursery--cumberland",
    "variety": "cumberland",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -2793,9 +2793,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--royalty",
+   "id": "food-forest-nursery--royalty",
    "variety": "royalty",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -2814,9 +2814,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--brandywine",
+   "id": "food-forest-nursery--brandywine",
    "variety": "brandywine",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -2835,9 +2835,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--anne",
+   "id": "food-forest-nursery--anne",
    "variety": "anne",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 12.95,
    "price_from": false,
@@ -2856,9 +2856,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--double-gold",
+   "id": "food-forest-nursery--double-gold",
    "variety": "double-gold",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 12.95,
    "price_from": false,
@@ -2877,9 +2877,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--jewel",
+   "id": "food-forest-nursery--jewel",
    "variety": "jewel",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -2898,9 +2898,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--bristol",
+   "id": "food-forest-nursery--bristol",
    "variety": "bristol",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -2919,9 +2919,9 @@
    "ships": "Ships ~Mar 22, 2027 (zone 6b)"
   },
   {
-   "id": "food-forest--niwot",
+   "id": "food-forest-nursery--niwot",
    "variety": "niwot",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "sold_out",
    "price": 14.95,
    "price_from": false,
@@ -3896,9 +3896,9 @@
    ]
   },
   {
-   "id": "food-forest--glencoe",
+   "id": "food-forest-nursery--glencoe",
    "variety": "glencoe",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -3968,9 +3968,9 @@
    "ships": "Spring 2027"
   },
   {
-   "id": "berryplants--anne",
+   "id": "berry-plants--anne",
    "variety": "anne",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -3988,9 +3988,9 @@
    ]
   },
   {
-   "id": "berryplants--double-gold",
+   "id": "berry-plants--double-gold",
    "variety": "double-gold",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4011,9 +4011,9 @@
    "ships": "spring only"
   },
   {
-   "id": "berryplants--fall-gold",
+   "id": "berry-plants--fall-gold",
    "variety": "fall-gold",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4031,9 +4031,9 @@
    ]
   },
   {
-   "id": "berryplants--royalty",
+   "id": "berry-plants--royalty",
    "variety": "royalty",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4051,9 +4051,9 @@
    ]
   },
   {
-   "id": "berryplants--brandywine",
+   "id": "berry-plants--brandywine",
    "variety": "brandywine",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4071,9 +4071,9 @@
    ]
   },
   {
-   "id": "berryplants--jewel",
+   "id": "berry-plants--jewel",
    "variety": "jewel",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4091,9 +4091,9 @@
    ]
   },
   {
-   "id": "berryplants--black-hawk",
+   "id": "berry-plants--black-hawk",
    "variety": "black-hawk",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4111,9 +4111,9 @@
    ]
   },
   {
-   "id": "berryplants--allen",
+   "id": "berry-plants--allen",
    "variety": "allen",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4131,9 +4131,9 @@
    ]
   },
   {
-   "id": "berryplants--bristol",
+   "id": "berry-plants--bristol",
    "variety": "bristol",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4154,9 +4154,9 @@
    "ships": "spring only"
   },
   {
-   "id": "berryplants--cumberland",
+   "id": "berry-plants--cumberland",
    "variety": "cumberland",
-   "nursery": "berryplants",
+   "nursery": "berry-plants",
    "status": "in_stock",
    "price": 12.5,
    "price_from": false,
@@ -4771,9 +4771,9 @@
    "ships": "Projected 12-14-26 fall shipment"
   },
   {
-   "id": "handpicked--bristol",
+   "id": "handpicked-nursery--bristol",
    "variety": "bristol",
-   "nursery": "handpicked",
+   "nursery": "handpicked-nursery",
    "status": "in_stock",
    "price": 19.25,
    "price_from": true,
@@ -4791,9 +4791,9 @@
    ]
   },
   {
-   "id": "handpicked--jewel",
+   "id": "handpicked-nursery--jewel",
    "variety": "jewel",
-   "nursery": "handpicked",
+   "nursery": "handpicked-nursery",
    "status": "in_stock",
    "price": 17.99,
    "price_from": true,
@@ -4811,9 +4811,9 @@
    ]
   },
   {
-   "id": "handpicked--shekinah-tahi",
+   "id": "handpicked-nursery--shekinah-tahi",
    "variety": "shekinah-tahi",
-   "nursery": "handpicked",
+   "nursery": "handpicked-nursery",
    "status": "in_stock",
    "price": 19.25,
    "price_from": true,
@@ -4832,9 +4832,9 @@
    ]
   },
   {
-   "id": "handpicked--anne",
+   "id": "handpicked-nursery--anne",
    "variety": "anne",
-   "nursery": "handpicked",
+   "nursery": "handpicked-nursery",
    "status": "in_stock",
    "price": 18.25,
    "price_from": true,
@@ -4854,9 +4854,9 @@
    "on_sale": true
   },
   {
-   "id": "handpicked--double-gold",
+   "id": "handpicked-nursery--double-gold",
    "variety": "double-gold",
-   "nursery": "handpicked",
+   "nursery": "handpicked-nursery",
    "status": "in_stock",
    "price": 18.25,
    "price_from": true,
@@ -5154,9 +5154,9 @@
    "ships": "projected 12-14-26"
   },
   {
-   "id": "perfectplants--jewel",
+   "id": "perfect-plants--jewel",
    "variety": "jewel",
-   "nursery": "perfectplants",
+   "nursery": "perfect-plants",
    "status": "sold_out",
    "price": 29.95,
    "price_from": false,
@@ -5176,9 +5176,9 @@
    ]
   },
   {
-   "id": "peacefulheritage--niwot",
+   "id": "peaceful-heritage--niwot",
    "variety": "niwot",
-   "nursery": "peacefulheritage",
+   "nursery": "peaceful-heritage",
    "status": "sold_out",
    "price": 21.99,
    "price_from": false,
@@ -5203,9 +5203,9 @@
    ]
   },
   {
-   "id": "treesdotcom--fall-gold",
+   "id": "trees-com--fall-gold",
    "variety": "fall-gold",
-   "nursery": "treesdotcom",
+   "nursery": "trees-com",
    "status": "sold_out",
    "price": 27.95,
    "price_from": false,
@@ -5253,9 +5253,9 @@
    ]
   },
   {
-   "id": "naturehills--jewel",
+   "id": "nature-hills--jewel",
    "variety": "jewel",
-   "nursery": "naturehills",
+   "nursery": "nature-hills",
    "status": "in_stock",
    "price": 39.08,
    "price_from": false,
@@ -5275,9 +5275,9 @@
    ]
   },
   {
-   "id": "pixiesgardens--jewel",
+   "id": "pixies-gardens--jewel",
    "variety": "jewel",
-   "nursery": "pixiesgardens",
+   "nursery": "pixies-gardens",
    "status": "sold_out",
    "price": 49.99,
    "price_from": false,
@@ -5297,9 +5297,9 @@
    ]
   },
   {
-   "id": "burntridge--anne",
+   "id": "burnt-ridge--anne",
    "variety": "anne",
-   "nursery": "burntridge",
+   "nursery": "burnt-ridge",
    "status": "unconfirmed",
    "price": null,
    "price_from": false,
@@ -5434,9 +5434,9 @@
    ]
   },
   {
-   "id": "arborday--jewel",
+   "id": "arbor-day--jewel",
    "variety": "jewel",
-   "nursery": "arborday",
+   "nursery": "arbor-day",
    "status": "sold_out",
    "price": 24.99,
    "price_from": false,
@@ -5489,9 +5489,9 @@
    ]
   },
   {
-   "id": "naturehills--anne",
+   "id": "nature-hills--anne",
    "variety": "anne",
-   "nursery": "naturehills",
+   "nursery": "nature-hills",
    "status": "sold_out",
    "price": null,
    "price_from": false,
@@ -5581,9 +5581,9 @@
    "on_sale": true
   },
   {
-   "id": "groworganic--anne",
+   "id": "grow-organic--anne",
    "variety": "anne",
-   "nursery": "groworganic",
+   "nursery": "grow-organic",
    "status": "in_stock",
    "price": 34.99,
    "price_from": false,
@@ -5631,9 +5631,9 @@
    ]
   },
   {
-   "id": "springhill--jewel",
+   "id": "spring-hill--jewel",
    "variety": "jewel",
-   "nursery": "springhill",
+   "nursery": "spring-hill",
    "status": "sold_out",
    "price": 19.99,
    "price_from": false,
@@ -5771,9 +5771,9 @@
    ]
   },
   {
-   "id": "plantaddicts--jewel",
+   "id": "plant-addicts--jewel",
    "variety": "jewel",
-   "nursery": "plantaddicts",
+   "nursery": "plant-addicts",
    "status": "in_stock",
    "price": 59.99,
    "price_from": false,
@@ -5822,9 +5822,9 @@
    "sold_as": "1-gallon potted plant"
   },
   {
-   "id": "springhill--anne",
+   "id": "spring-hill--anne",
    "variety": "anne",
-   "nursery": "springhill",
+   "nursery": "spring-hill",
    "status": "sold_out",
    "price": 14.99,
    "price_from": false,
@@ -5878,9 +5878,9 @@
    "sold_as": "bare root; pack size not stated (SKU suggests a 3-pack)"
   },
   {
-   "id": "perfectplants--glencoe",
+   "id": "perfect-plants--glencoe",
    "variety": "glencoe",
-   "nursery": "perfectplants",
+   "nursery": "perfect-plants",
    "status": "sold_out",
    "price": 34.99,
    "price_from": false,
@@ -5947,9 +5947,9 @@
    "sold_as": "plug plant; also 3, 10 and 25 packs, all unavailable"
   },
   {
-   "id": "willis-orchard--anne",
+   "id": "willis-orchards--anne",
    "variety": "anne",
-   "nursery": "willis-orchard",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 14.95,
    "price_from": false,
@@ -5971,9 +5971,9 @@
    "sold_as": "2-year transplant, fruiting size"
   },
   {
-   "id": "willis-orchard--jewel",
+   "id": "willis-orchards--jewel",
    "variety": "jewel",
-   "nursery": "willis-orchard",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 14.95,
    "price_from": false,
@@ -5995,9 +5995,9 @@
    "sold_as": "2-year plant, pruned to about 18 in."
   },
   {
-   "id": "willis-orchard--cumberland",
+   "id": "willis-orchards--cumberland",
    "variety": "cumberland",
-   "nursery": "willis-orchard",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 9.95,
    "price_from": true,
@@ -6023,9 +6023,9 @@
    "ships": "12/01/2026-04/01/2027"
   },
   {
-   "id": "willis-orchard--fall-gold",
+   "id": "willis-orchards--fall-gold",
    "variety": "fall-gold",
-   "nursery": "willis-orchard",
+   "nursery": "willis-orchards",
    "status": "unconfirmed",
    "price": 14.95,
    "price_from": true,
@@ -6045,9 +6045,9 @@
    ]
   },
   {
-   "id": "hirts--ohios-treasure",
+   "id": "hirts-gardens--ohios-treasure",
    "variety": "ohios-treasure",
-   "nursery": "hirts",
+   "nursery": "hirts-gardens",
    "status": "in_stock",
    "price": 14.99,
    "price_from": false,

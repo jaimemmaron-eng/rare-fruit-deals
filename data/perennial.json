@@ -266,7 +266,7 @@
    }
   },
   {
-   "id": "fedco-trees",
+   "id": "fedco",
    "name": "Fedco Trees",
    "location": "Maine",
    "state": "ME",
@@ -295,7 +295,7 @@
   },
   {
    "id": "grow-organic",
-   "name": "Grow Organic",
+   "name": "Grow Organic (Peaceful Valley)",
    "location": "",
    "url": "https://www.groworganic.com/collections/vegetable-crowns",
    "shipping": {
@@ -307,7 +307,7 @@
    }
   },
   {
-   "id": "raintree-nursery",
+   "id": "raintree",
    "name": "Raintree Nursery",
    "location": "Morton, WA",
    "state": "WA",
@@ -6164,9 +6164,9 @@
    "sold_as": "seed packet"
   },
   {
-   "id": "fedco-trees--millennium-asparagus",
+   "id": "fedco--millennium-asparagus",
    "variety": "millennium-asparagus",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "unconfirmed",
    "price": 40.0,
    "price_confirmed": true,
@@ -6415,9 +6415,9 @@
    "sold_as": "2 lb tubers"
   },
   {
-   "id": "raintree-nursery--purple-passion-asparagus",
+   "id": "raintree--purple-passion-asparagus",
    "variety": "purple-passion-asparagus",
-   "nursery": "raintree-nursery",
+   "nursery": "raintree",
    "status": "sold_out",
    "price": 24.99,
    "price_from": false,
@@ -6438,9 +6438,9 @@
    "sold_as": "bundle of 10 crowns"
   },
   {
-   "id": "raintree-nursery--millennium-asparagus",
+   "id": "raintree--millennium-asparagus",
    "variety": "millennium-asparagus",
-   "nursery": "raintree-nursery",
+   "nursery": "raintree",
    "status": "sold_out",
    "price": 24.99,
    "price_from": false,

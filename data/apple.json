@@ -111,7 +111,7 @@
    "note": "Potted EZ Start trees; ships when it's time to plant locally. Reports 4 more Asian pears out of stock without naming them."
   },
   {
-   "id": "food-forest",
+   "id": "food-forest-nursery",
    "name": "Food Forest Nursery",
    "location": "Arkansas Ozarks, AR",
    "state": "AR",
@@ -5375,9 +5375,9 @@
    ]
   },
   {
-   "id": "food-forest--arkansas-black",
+   "id": "food-forest-nursery--arkansas-black",
    "variety": "arkansas-black",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "in_stock",
    "price": 49.95,
    "price_from": false,

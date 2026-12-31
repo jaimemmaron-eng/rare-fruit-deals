@@ -380,7 +380,7 @@
    "note": "~130 mi from Annandale; also ships. Shenandoah, Maria's Joy and Variegata listed as coming soon, fall 2026."
   },
   {
-   "id": "shrubs-trees-depot",
+   "id": "buy-shrubs-and-trees",
    "name": "Shrubs & Trees Depot",
    "location": "Georgia",
    "state": "GA",
@@ -394,7 +394,7 @@
    }
   },
   {
-   "id": "ty-ty",
+   "id": "tyty",
    "name": "Ty Ty Nursery",
    "location": "Ty Ty, GA",
    "state": "GA",
@@ -661,7 +661,7 @@
    }
   },
   {
-   "id": "wayside",
+   "id": "waysidegardens",
    "name": "Wayside Gardens",
    "location": "Hodges, SC",
    "state": "SC",
@@ -756,7 +756,7 @@
    }
   },
   {
-   "id": "whitman-farms",
+   "id": "whitman",
    "name": "Whitman Farms",
    "location": "Salem, OR",
    "state": "OR",
@@ -3110,9 +3110,9 @@
    ]
   },
   {
-   "id": "ty-ty--allegheny",
+   "id": "tyty--allegheny",
    "variety": "allegheny",
-   "nursery": "ty-ty",
+   "nursery": "tyty",
    "status": "in_stock",
    "price": 129.75,
    "price_from": false,
@@ -3596,9 +3596,9 @@
    ]
   },
   {
-   "id": "shrubs-trees-depot--ksu-atwood",
+   "id": "buy-shrubs-and-trees--ksu-atwood",
    "variety": "ksu-atwood",
-   "nursery": "shrubs-trees-depot",
+   "nursery": "buy-shrubs-and-trees",
    "status": "in_stock",
    "price": 129.95,
    "price_from": true,
@@ -3910,9 +3910,9 @@
    ]
   },
   {
-   "id": "shrubs-trees-depot--mango",
+   "id": "buy-shrubs-and-trees--mango",
    "variety": "mango",
-   "nursery": "shrubs-trees-depot",
+   "nursery": "buy-shrubs-and-trees",
    "status": "in_stock",
    "price": 119.95,
    "price_from": true,
@@ -4684,9 +4684,9 @@
    ]
   },
   {
-   "id": "shrubs-trees-depot--shenandoah",
+   "id": "buy-shrubs-and-trees--shenandoah",
    "variety": "shenandoah",
-   "nursery": "shrubs-trees-depot",
+   "nursery": "buy-shrubs-and-trees",
    "status": "in_stock",
    "price": 119.95,
    "price_from": true,
@@ -4708,9 +4708,9 @@
    ]
   },
   {
-   "id": "ty-ty--shenandoah",
+   "id": "tyty--shenandoah",
    "variety": "shenandoah",
-   "nursery": "ty-ty",
+   "nursery": "tyty",
    "status": "in_stock",
    "price": 129.75,
    "price_from": false,
@@ -4832,9 +4832,9 @@
    ]
   },
   {
-   "id": "shrubs-trees-depot--sunflower",
+   "id": "buy-shrubs-and-trees--sunflower",
    "variety": "sunflower",
-   "nursery": "shrubs-trees-depot",
+   "nursery": "buy-shrubs-and-trees",
    "status": "in_stock",
    "price": 99.95,
    "price_from": false,
@@ -12011,9 +12011,9 @@
    ]
   },
   {
-   "id": "wayside--susquehanna",
+   "id": "waysidegardens--susquehanna",
    "variety": "susquehanna",
-   "nursery": "wayside",
+   "nursery": "waysidegardens",
    "status": "sold_out",
    "price": 52.95,
    "price_from": false,
@@ -12260,9 +12260,9 @@
    ]
   },
   {
-   "id": "whitman-farms--sunflower",
+   "id": "whitman--sunflower",
    "variety": "sunflower",
-   "nursery": "whitman-farms",
+   "nursery": "whitman",
    "status": "unconfirmed",
    "price": 25.0,
    "price_from": false,

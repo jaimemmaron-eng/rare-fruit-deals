@@ -216,7 +216,7 @@
    "note": "“All prices include shipping.” Potted plants shipped rooted in soil; add a ship date in the order notes."
   },
   {
-   "id": "double-a",
+   "id": "double-a-vineyards",
    "name": "Double A Vineyards",
    "location": "Fredonia, NY",
    "state": "NY",
@@ -231,7 +231,7 @@
    "note": "Shipping cost isn't published; “other restrictions may apply.”"
   },
   {
-   "id": "nourse",
+   "id": "nourse-farms",
    "name": "Nourse Farms",
    "location": "Whately, MA",
    "state": "MA",
@@ -425,7 +425,7 @@
    "note": "$19.99 flat for 1–5 potted plants; free with 6+."
   },
   {
-   "id": "food-forest",
+   "id": "food-forest-nursery",
    "name": "Food Forest Nursery",
    "location": "Arkansas Ozarks, AR",
    "state": "AR",
@@ -740,7 +740,7 @@
   },
   {
    "id": "buy-shrubs-and-trees",
-   "name": "Buy Shrubs and Trees",
+   "name": "Shrubs & Trees Depot",
    "location": "",
    "state": null,
    "url": "https://www.buyshrubsandtrees.com/gooseberry-plant",
@@ -3687,9 +3687,9 @@
    ]
   },
   {
-   "id": "double-a--hinnonmaki-red",
+   "id": "double-a-vineyards--hinnonmaki-red",
    "variety": "hinnonmaki-red",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "in_stock",
    "price": 10.0,
    "price_from": false,
@@ -3709,9 +3709,9 @@
    ]
   },
   {
-   "id": "nourse--hinnonmaki-red",
+   "id": "nourse-farms--hinnonmaki-red",
    "variety": "hinnonmaki-red",
-   "nursery": "nourse",
+   "nursery": "nourse-farms",
    "status": "season_closed",
    "price": 13.0,
    "price_from": false,
@@ -3736,9 +3736,9 @@
    ]
   },
   {
-   "id": "nourse--invicta",
+   "id": "nourse-farms--invicta",
    "variety": "invicta",
-   "nursery": "nourse",
+   "nursery": "nourse-farms",
    "status": "season_closed",
    "price": 17.0,
    "price_from": false,
@@ -3763,9 +3763,9 @@
    ]
   },
   {
-   "id": "nourse--tixia",
+   "id": "nourse-farms--tixia",
    "variety": "tixia",
-   "nursery": "nourse",
+   "nursery": "nourse-farms",
    "status": "season_closed",
    "price": 17.0,
    "price_from": false,
@@ -4745,9 +4745,9 @@
    ]
   },
   {
-   "id": "food-forest--josta",
+   "id": "food-forest-nursery--josta",
    "variety": "josta",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -4772,9 +4772,9 @@
    ]
   },
   {
-   "id": "food-forest--pixwell",
+   "id": "food-forest-nursery--pixwell",
    "variety": "pixwell",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 19.95,
    "price_from": false,
@@ -4799,9 +4799,9 @@
    ]
   },
   {
-   "id": "food-forest--captivator",
+   "id": "food-forest-nursery--captivator",
    "variety": "captivator",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 19.95,
    "price_from": false,
@@ -4826,9 +4826,9 @@
    ]
   },
   {
-   "id": "food-forest--hinnonmaki-red",
+   "id": "food-forest-nursery--hinnonmaki-red",
    "variety": "hinnonmaki-red",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 19.95,
    "price_from": false,
@@ -4853,9 +4853,9 @@
    ]
   },
   {
-   "id": "food-forest--jeanne",
+   "id": "food-forest-nursery--jeanne",
    "variety": "jeanne",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "sold_out",
    "price": 19.95,
    "price_from": false,

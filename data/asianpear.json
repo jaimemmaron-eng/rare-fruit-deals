@@ -210,8 +210,8 @@
    "note": "Bare-root trees on Betulaefolia; orders open for the January–May 2027 season. Shipping billed at actual UPS Ground cost."
   },
   {
-   "id": "willis",
-   "name": "Willis Orchard Co.",
+   "id": "willis-orchards",
+   "name": "Willis Orchard Company",
    "location": "Georgia",
    "state": "GA",
    "url": "https://www.willisorchards.com/category/asian-pear-trees",
@@ -3509,9 +3509,9 @@
    ]
   },
   {
-   "id": "willis--nijisseiki",
+   "id": "willis-orchards--nijisseiki",
    "variety": "nijisseiki",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3533,9 +3533,9 @@
    "sold_as": "20th Century"
   },
   {
-   "id": "willis--chojuro",
+   "id": "willis-orchards--chojuro",
    "variety": "chojuro",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3566,9 +3566,9 @@
    "ships": "Dec 1 2026 - Mar 15 2027"
   },
   {
-   "id": "willis--hosui",
+   "id": "willis-orchards--hosui",
    "variety": "hosui",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3589,9 +3589,9 @@
    "ships": "Dec 1 2026 - Mar 15 2027"
   },
   {
-   "id": "willis--shinko",
+   "id": "willis-orchards--shinko",
    "variety": "shinko",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 39.95,
    "price_from": true,
@@ -3617,9 +3617,9 @@
    "ships": "Ships Dec 2026–Mar 2027"
   },
   {
-   "id": "willis--shinseiki",
+   "id": "willis-orchards--shinseiki",
    "variety": "shinseiki",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3650,9 +3650,9 @@
    "ships": "Ships 12/01/2026-03/15/2027"
   },
   {
-   "id": "willis--korean-giant",
+   "id": "willis-orchards--korean-giant",
    "variety": "korean-giant",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 99.95,
    "price_from": false,

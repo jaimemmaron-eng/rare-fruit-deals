@@ -142,7 +142,7 @@
    }
   },
   {
-   "id": "starkbros",
+   "id": "stark-bros",
    "name": "Stark Bro's",
    "location": "Louisiana, MO",
    "state": "MO",
@@ -243,7 +243,7 @@
    ]
   },
   {
-   "id": "fedco-trees",
+   "id": "fedco",
    "name": "Fedco Trees",
    "location": "Maine",
    "state": "ME",
@@ -4728,9 +4728,9 @@
    "sold_as": "bare-root 18-24in"
   },
   {
-   "id": "starkbros--canadice",
+   "id": "stark-bros--canadice",
    "variety": "canadice",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 26.99,
    "price_from": false,
@@ -4751,9 +4751,9 @@
    "ships": "ships at planting time for your zone"
   },
   {
-   "id": "starkbros--concord",
+   "id": "stark-bros--concord",
    "variety": "concord",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 15.99,
    "price_from": true,
@@ -4774,9 +4774,9 @@
    "ships": "ships at planting time for your zone"
   },
   {
-   "id": "starkbros--concord-seedless",
+   "id": "stark-bros--concord-seedless",
    "variety": "concord-seedless",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 22.99,
    "price_from": false,
@@ -4803,9 +4803,9 @@
    "was_price": 28.99
   },
   {
-   "id": "starkbros--frontenac",
+   "id": "stark-bros--frontenac",
    "variety": "frontenac",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 15.99,
    "price_from": true,
@@ -4826,9 +4826,9 @@
    "ships": "ships at planting time for your zone"
   },
   {
-   "id": "starkbros--lakemont",
+   "id": "stark-bros--lakemont",
    "variety": "lakemont",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 23.99,
    "price_from": false,
@@ -4855,9 +4855,9 @@
    "on_sale": true
   },
   {
-   "id": "starkbros--marquis",
+   "id": "stark-bros--marquis",
    "variety": "marquis",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "sold_out",
    "price": 17.99,
    "price_from": false,
@@ -4883,9 +4883,9 @@
    "ships": "ships at planting time for your zone"
   },
   {
-   "id": "starkbros--niagara",
+   "id": "stark-bros--niagara",
    "variety": "niagara",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "sold_out",
    "price": 15.99,
    "price_from": true,
@@ -4911,9 +4911,9 @@
    "ships": "ships at planting time for your zone"
   },
   {
-   "id": "starkbros--reliance",
+   "id": "stark-bros--reliance",
    "variety": "reliance",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 17.99,
    "price_from": true,
@@ -4934,9 +4934,9 @@
    "ships": "ships at planting time for your zone"
   },
   {
-   "id": "starkbros--somerset-seedless",
+   "id": "stark-bros--somerset-seedless",
    "variety": "somerset-seedless",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 23.99,
    "price_from": false,
@@ -5104,9 +5104,9 @@
    "sold_as": "quart pot"
   },
   {
-   "id": "fedco-trees--concord",
+   "id": "fedco--concord",
    "variety": "concord",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5126,9 +5126,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--bluebell",
+   "id": "fedco--bluebell",
    "variety": "bluebell",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5148,9 +5148,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--brianna",
+   "id": "fedco--brianna",
    "variety": "brianna",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5170,9 +5170,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--catawba",
+   "id": "fedco--catawba",
    "variety": "catawba",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5192,9 +5192,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--compassion",
+   "id": "fedco--compassion",
    "variety": "compassion",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5214,9 +5214,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--frontenac",
+   "id": "fedco--frontenac",
    "variety": "frontenac",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5236,9 +5236,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--itasca",
+   "id": "fedco--itasca",
    "variety": "itasca",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5258,9 +5258,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--marechal-foch",
+   "id": "fedco--marechal-foch",
    "variety": "marechal-foch",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5280,9 +5280,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--marquette",
+   "id": "fedco--marquette",
    "variety": "marquette",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5302,9 +5302,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--mars",
+   "id": "fedco--mars",
    "variety": "mars",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5324,9 +5324,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--reliance",
+   "id": "fedco--reliance",
    "variety": "reliance",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5346,9 +5346,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--sabrevois",
+   "id": "fedco--sabrevois",
    "variety": "sabrevois",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5368,9 +5368,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--somerset-seedless",
+   "id": "fedco--somerset-seedless",
    "variety": "somerset-seedless",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5390,9 +5390,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--st-pepin",
+   "id": "fedco--st-pepin",
    "variety": "st-pepin",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5412,9 +5412,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--vanessa",
+   "id": "fedco--vanessa",
    "variety": "vanessa",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5434,9 +5434,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--l-acadie-blanc",
+   "id": "fedco--l-acadie-blanc",
    "variety": "l-acadie-blanc",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5456,9 +5456,9 @@
    "sold_as": "bare-root vine"
   },
   {
-   "id": "fedco-trees--adalmiina",
+   "id": "fedco--adalmiina",
    "variety": "adalmiina",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 18.0,
    "price_from": false,
@@ -5798,9 +5798,9 @@
    "ships": "ships late Dec-Apr 2027"
   },
   {
-   "id": "starkbros--marquette",
+   "id": "stark-bros--marquette",
    "variety": "marquette",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 24.99,
    "price_from": false,
@@ -6530,9 +6530,9 @@
    "sold_as": "1-gallon pot"
   },
   {
-   "id": "starkbros--thomcord",
+   "id": "stark-bros--thomcord",
    "variety": "thomcord",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 17.99,
    "price_from": false,
@@ -6553,9 +6553,9 @@
    "sold_as": "4-inch pot"
   },
   {
-   "id": "starkbros--saint-theresa",
+   "id": "stark-bros--saint-theresa",
    "variety": "saint-theresa",
-   "nursery": "starkbros",
+   "nursery": "stark-bros",
    "status": "in_stock",
    "price": 15.99,
    "price_from": false,

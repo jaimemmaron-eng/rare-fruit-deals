@@ -437,7 +437,7 @@
    "note": "Persimmons sold out until November 2026; Rosseyanka pre-orders open."
   },
   {
-   "id": "cricket-hill-garden",
+   "id": "cricket-hill",
    "name": "Cricket Hill Garden",
    "location": "Thomaston, CT",
    "state": "CT",
@@ -635,7 +635,7 @@
    "note": "Bare-root trees ship in the main spring season; container trees are local-delivery/WI-only. Phone 608-735-6000 for a shipping quote."
   },
   {
-   "id": "broken-arrow-nursery",
+   "id": "broken-arrow",
    "name": "Broken Arrow Nursery",
    "location": "Hamden, CT",
    "state": "CT",
@@ -709,8 +709,8 @@
    }
   },
   {
-   "id": "arbor-day-foundation",
-   "name": "Arbor Day Foundation Shop",
+   "id": "arbor-day",
+   "name": "Arbor Day Foundation",
    "location": "Nebraska City, NE",
    "state": "NE",
    "url": "https://shop.arborday.org/saijo-persimmon-2",
@@ -4730,9 +4730,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--claypool",
+   "id": "cricket-hill--claypool",
    "variety": "claypool",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4763,9 +4763,9 @@
    "sold_as": "Claypool/H-120"
   },
   {
-   "id": "cricket-hill-garden--dollywood",
+   "id": "cricket-hill--dollywood",
    "variety": "dollywood",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4788,9 +4788,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--prok",
+   "id": "cricket-hill--prok",
    "variety": "prok",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4820,9 +4820,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--mohler",
+   "id": "cricket-hill--mohler",
    "variety": "mohler",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4847,9 +4847,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--100-46",
+   "id": "cricket-hill--100-46",
    "variety": "100-46",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4874,9 +4874,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--meader",
+   "id": "cricket-hill--meader",
    "variety": "meader",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4901,9 +4901,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--rosseyanka",
+   "id": "cricket-hill--rosseyanka",
    "variety": "rosseyanka",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 55.0,
    "price_from": false,
@@ -4928,9 +4928,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--yates",
+   "id": "cricket-hill--yates",
    "variety": "yates",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -4960,9 +4960,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--jt-02",
+   "id": "cricket-hill--jt-02",
    "variety": "jt-02",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 68.0,
    "price_from": false,
@@ -4988,9 +4988,9 @@
    "sold_as": "Mikkusu"
   },
   {
-   "id": "cricket-hill-garden--zhima-khurma",
+   "id": "cricket-hill--zhima-khurma",
    "variety": "zhima-khurma",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -5021,9 +5021,9 @@
    "sold_as": "Zima Khurma"
   },
   {
-   "id": "cricket-hill-garden--valeene-beauty",
+   "id": "cricket-hill--valeene-beauty",
    "variety": "valeene-beauty",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -5833,9 +5833,9 @@
    "ships": "Spring 2027 pre-order"
   },
   {
-   "id": "cricket-hill-garden--early-jewel",
+   "id": "cricket-hill--early-jewel",
    "variety": "early-jewel",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 58.0,
    "price_from": false,
@@ -6124,9 +6124,9 @@
    ]
   },
   {
-   "id": "cricket-hill-garden--steiermark",
+   "id": "cricket-hill--steiermark",
    "variety": "steiermark",
-   "nursery": "cricket-hill-garden",
+   "nursery": "cricket-hill",
    "status": "sold_out",
    "price": 48.0,
    "price_from": false,
@@ -6144,9 +6144,9 @@
    ]
   },
   {
-   "id": "broken-arrow-nursery--meader",
+   "id": "broken-arrow--meader",
    "variety": "meader",
-   "nursery": "broken-arrow-nursery",
+   "nursery": "broken-arrow",
    "status": "sold_out",
    "price": null,
    "price_from": false,
@@ -6292,9 +6292,9 @@
    "ships": "Site shows \"Add to Cart for 2027\" — orders now, ships for the 2027 bareroot season."
   },
   {
-   "id": "arbor-day-foundation--saijo",
+   "id": "arbor-day--saijo",
    "variety": "saijo",
-   "nursery": "arbor-day-foundation",
+   "nursery": "arbor-day",
    "status": "sold_out",
    "price": 44.99,
    "price_from": true,

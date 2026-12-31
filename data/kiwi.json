@@ -311,7 +311,7 @@
   },
   {
    "id": "willis-orchards",
-   "name": "Willis Orchards",
+   "name": "Willis Orchard Company",
    "location": "Cartersville, GA",
    "state": "GA",
    "url": "https://www.willisorchards.com/category/kiwi",
@@ -381,7 +381,7 @@
    "note": "Local pickup only in Plainfield, VT — does not ship plants."
   },
   {
-   "id": "northeast-edible-nursery",
+   "id": "northeast-edible",
    "name": "Northeast Edible Nursery",
    "location": "unknown, NJ",
    "state": "NJ",
@@ -423,8 +423,8 @@
    "note": "Sells 'Ogden Point' hardy kiwi only as a female + unnamed male pollinator pair ($39.99/pair); no per-plant price. Free shipping on orders $125+."
   },
   {
-   "id": "cornell-farm",
-   "name": "Cornell Farm",
+   "id": "cornell-farms",
+   "name": "Cornell Farms",
    "location": "Portland, OR",
    "state": "OR",
    "url": "https://cornellfarms.com/products/kiwi-arguta-issai-5gal-actinidia",
@@ -437,7 +437,7 @@
    "note": "Primarily store pickup/local delivery (Portland Metro); mail-order shipping terms not clearly published."
   },
   {
-   "id": "hand-picked-nursery",
+   "id": "handpicked-nursery",
    "name": "Hand Picked Nursery",
    "location": "Benson, NC",
    "state": "NC",
@@ -731,7 +731,7 @@
    ]
   },
   {
-   "id": "scenic-hill-farm",
+   "id": "scenic-hill",
    "name": "Scenic Hill Farm Nursery",
    "location": "Albany, OR",
    "state": "OR",
@@ -744,7 +744,7 @@
    "note": "Site states free shipping to most locations; orders are held when destination temperature is above 89°F or below 20°F. Pot size not listed."
   },
   {
-   "id": "fedco-trees",
+   "id": "fedco",
    "name": "Fedco Trees",
    "location": "Waterville, ME",
    "state": "ME",
@@ -5021,9 +5021,9 @@
    "ships": "Local pickup only, Plainfield VT"
   },
   {
-   "id": "northeast-edible-nursery--issai",
+   "id": "northeast-edible--issai",
    "variety": "issai",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
@@ -5043,9 +5043,9 @@
    ]
   },
   {
-   "id": "northeast-edible-nursery--anna",
+   "id": "northeast-edible--anna",
    "variety": "anna",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
@@ -5065,9 +5065,9 @@
    ]
   },
   {
-   "id": "northeast-edible-nursery--geneva",
+   "id": "northeast-edible--geneva",
    "variety": "geneva",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
@@ -5087,9 +5087,9 @@
    ]
   },
   {
-   "id": "northeast-edible-nursery--meader",
+   "id": "northeast-edible--meader",
    "variety": "meader",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
@@ -5309,9 +5309,9 @@
    "sold_as": "pair (2 plants)"
   },
   {
-   "id": "cornell-farm--issai",
+   "id": "cornell-farms--issai",
    "variety": "issai",
-   "nursery": "cornell-farm",
+   "nursery": "cornell-farms",
    "status": "in_stock",
    "price": 39.95,
    "price_from": false,
@@ -5337,9 +5337,9 @@
    "sold_as": "5-gallon vine"
   },
   {
-   "id": "hand-picked-nursery--issai",
+   "id": "handpicked-nursery--issai",
    "variety": "issai",
-   "nursery": "hand-picked-nursery",
+   "nursery": "handpicked-nursery",
    "status": "sold_out",
    "price": 16.95,
    "price_from": false,
@@ -6660,9 +6660,9 @@
    ]
   },
   {
-   "id": "scenic-hill-farm--issai",
+   "id": "scenic-hill--issai",
    "variety": "issai",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -6682,9 +6682,9 @@
    ]
   },
   {
-   "id": "fedco-trees--michigan-state",
+   "id": "fedco--michigan-state",
    "variety": "michigan-state",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6716,9 +6716,9 @@
    "sold_as": "bare-root, well-rooted vine"
   },
   {
-   "id": "fedco-trees--geneva-3",
+   "id": "fedco--geneva-3",
    "variety": "geneva-3",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6745,9 +6745,9 @@
    "sold_as": "bare-root, well-rooted vine"
   },
   {
-   "id": "fedco-trees--meader",
+   "id": "fedco--meader",
    "variety": "meader",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6774,9 +6774,9 @@
    "sold_as": "bare-root, well-rooted vine"
   },
   {
-   "id": "fedco-trees--anna",
+   "id": "fedco--anna",
    "variety": "anna",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,

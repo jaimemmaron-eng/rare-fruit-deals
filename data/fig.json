@@ -278,7 +278,7 @@
    "note": "Free shipping over $79; cost under that not published. Chicago Hardy won't ship to AZ, CA or OR. Other named figs on the collection page show sold out."
   },
   {
-   "id": "scenic-hill-farm",
+   "id": "scenic-hill",
    "name": "Scenic Hill Farm Nursery",
    "location": "Albany, OR",
    "state": "OR",
@@ -3373,9 +3373,9 @@
    "was_price": null
   },
   {
-   "id": "scenic-hill-farm--hardy-chicago",
+   "id": "scenic-hill--hardy-chicago",
    "variety": "hardy-chicago",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -3397,9 +3397,9 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--desert-king",
+   "id": "scenic-hill--desert-king",
    "variety": "desert-king",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -3421,9 +3421,9 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--lattarula",
+   "id": "scenic-hill--lattarula",
    "variety": "lattarula",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -3445,9 +3445,9 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--little-ruby",
+   "id": "scenic-hill--little-ruby",
    "variety": "little-ruby",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -3469,9 +3469,9 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--lsu-purple",
+   "id": "scenic-hill--lsu-purple",
    "variety": "lsu-purple",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -3493,9 +3493,9 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--olympian",
+   "id": "scenic-hill--olympian",
    "variety": "olympian",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
@@ -3517,9 +3517,9 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--marseilles",
+   "id": "scenic-hill--marseilles",
    "variety": "marseilles",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
