@@ -1,19 +1,19 @@
 {
  "fruit": "gooseberry",
- "updated": "2026-12-19",
+ "updated": "2026-12-31",
  "scope": "Named gooseberry cultivars for zone 6b: American (Ribes hirtellum-type), European (R. uva-crispa) and American × European hybrids, plus gooseberry × currant hybrids (jostaberry and similar). Plain currants and unnamed species plants are left out. NJ allows gooseberries into Hunterdon County; only a few Sussex, Passaic and Morris County townships are closed to them.",
  "last_run": {
-  "date": "2026-12-19",
-  "summary": "Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula.",
+  "date": "2026-12-31",
+  "summary": "Catalog deep dive added 14 gooseberries: Russian cultivars Shershnevsky, Northern Captain, Kooperator, Konfetny, Ural Pink, Nekrasovsky, Russkiy and Smena, plus Lady Late, Spinefree, Lady Delamene, Silvia, White Eagle and White Lion.",
   "gaps": [
-   "Old American cultivars (Columbus, Chautauqua, Mountain) not researched tonight; Hedrick's Small Fruits of New York PDF too large to read.",
-   "Further UK heritage names seen at Chris Bowers (Hedgehog, Green Gem, White Eagle, White Lion, Silvia, Lady Delamene) left for a later run.",
-   "Maiherzog is likely May Duke but no source states it; not added as alias."
+   "Wikipedia list of gooseberries could not be opened tonight",
+   "Pankiw, Abundance, Speedwell, Colossal, Consort and Fucsia appear on a Cornell nursery list but no descriptive source was found",
+   "Worcesterberry skipped: a Ribes divaricatum selection rather than a gooseberry cultivar or hybrid"
   ],
   "checked": [],
   "held": [],
   "notes": [
-   "Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula"
+   "Catalog deep dive added 14 gooseberries: Russian cultivars Shershnevsky, Northern Captain, Kooperator, Konfetny, Ural Pink, Nekrasovsky, Russkiy and Smena, plus Lady Late, Spinefree, Lady Delamene, Silvia, White Eagle and White Lion"
   ]
  },
  "history_log": [
@@ -50,7 +50,8 @@
   "Nov 19: Price changes at Restoring Eden: Hinnonmaki Red $14.99 → $22.99",
   "Nov 25: Catalog deep dive added 15 gooseberry cultivars: Houghton, Downing, Clark, Hinnonmaki Green, Achilles, Careless, Langley Gage, Greenfinch, Martlet, Xenia, Rokula, Rolonda, Jogranda, Rikö, Krasnoslavyansky",
   "Dec 7: Catalog deep dive added 15 gooseberries: English heirlooms (Pax, Lancashire Lad, Keepsake, Crown Bob, Early Sulphur, Golden Drop, Lord Derby, Howard's Lancer, May Duke, London), Fredonia, and Russian cultivars Kolobok, Ural Emerald, Senator and Russian Yellow",
-  "Dec 19: Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula"
+  "Dec 19: Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula",
+  "Dec 31: Catalog deep dive added 14 gooseberries: Russian cultivars Shershnevsky, Northern Captain, Kooperator, Konfetny, Ural Pink, Nekrasovsky, Russkiy and Smena, plus Lady Late, Spinefree, Lady Delamene, Silvia, White Eagle and White Lion"
  ],
  "sources": {
   "directories": [
@@ -119,7 +120,9 @@
   "to_check": [
    "Whitman Farms: 'Lepaa Red' gooseberry listed, not on file",
    "Planting Justice: 'Houghton' listed (sold out, pre-order), not on file",
-   "Whitman Farms: 'Hoenings Earliest' and 'Achilles' reportedly carried, not on file"
+   "Whitman Farms: 'Hoenings Earliest' and 'Achilles' reportedly carried, not on file",
+   "Thompson & Morgan (UK): 'Easycrisp Lady Late' listed, UK only",
+   "Chris Bowers (UK): Lady Delamene, Silvia, White Eagle, White Lion listed, UK only"
   ]
  },
  "nurseries": [
@@ -2496,6 +2499,357 @@
    "breeder": null,
    "fruit": "gooseberry",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "shershnevsky",
+   "name": "Shershnevsky",
+   "aliases": [
+    "Shershnevskiy"
+   ],
+   "summary": "Self-fertile Russian gooseberry from the South Urals with dark pink to red berries.",
+   "description": "Bred at the South Ural fruit research institute from 'Seyanets Lefora' and added to the Russian State Register in 2006. The medium, round berries are dark pink to red and sweet with a mild tang, ripening mid- to late season. The tall bush is self-fertile, very cold-hardy (rated to about -35°C) and resistant to powdery mildew.",
+   "one_liner": "The very cold-hardy Ural red that shrugs off mildew",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-shershnevskiy-4738.html",
+    "https://agronom.info/en/p/agrus-shershnevskij-68778.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (V.S. Ilyin)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "northern-captain",
+   "name": "Northern Captain",
+   "aliases": [
+    "Severny Kapitan"
+   ],
+   "summary": "Russian black-fruited gooseberry with few thorns, bred for juice and wine.",
+   "description": "Bred at VSTISP in Moscow by I.V. Popova and listed in the Russian State Register in 2007. The medium, round berries are black with a waxy bloom and a sour-sweet taste, ripening mid-season and holding on the bush. The dense bush has few, short thorns, is winter-hardy and is highly resistant to powdery mildew; sources rate it best for juice, wine and dye rather than fresh eating.",
+   "one_liner": "The near-thornless black one for juice and wine",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-northern-captain-4719.html"
+   ],
+   "breeder": {
+    "name": "VSTISP, Moscow (I.V. Popova)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "black",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "kooperator",
+   "name": "Kooperator",
+   "aliases": [
+    "Cooperator"
+   ],
+   "summary": "Large-fruited, low-thorn Russian dessert gooseberry with dark cherry-red berries.",
+   "description": "Bred at the South Ural fruit research institute from 'Smena' x 'Chelyabinsk Green' and registered in 1999. The medium to large, pear-shaped berries are dark cherry to maroon with thin, smooth skin and a pleasant sweet-tart dessert flavor, ripening mid-season. The bush has few thorns, is very cold-hardy and self-fertile, and is highly resistant to powdery mildew.",
+   "one_liner": "The big dark-red dessert berry on a low-thorn bush",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-cooperator-4691.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (V.S. Ilyin)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "konfetny",
+   "name": "Konfetny",
+   "aliases": [
+    "Candy",
+    "Konfetnyi"
+   ],
+   "summary": "Late-ripening pink Russian gooseberry with aromatic dessert flavor.",
+   "description": "Bred at the South Ural fruit research institute from form 3-65 x 'Smena' and added to the Russian State Register in 2008. The medium to large, round-oval berries are pink and sweet with a light tang and aroma, ripening late. The bush is very cold-hardy, self-fertile and resistant to powdery mildew and anthracnose.",
+   "one_liner": "The late pink 'candy' gooseberry with an aromatic dessert taste",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-candy-4690.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (V.S. Ilyin)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "pink",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "ural-pink",
+   "name": "Ural Pink",
+   "aliases": [
+    "Uralsky Rozovy"
+   ],
+   "summary": "Productive self-fertile Russian gooseberry with bright pink berries.",
+   "description": "Bred at the South Ural fruit research institute from 'Murovets' x 'Lyvyonok' and registered in 2004. The medium to large, round-oval berries are bright pink and sweet with a slight tang, ripening mid- to late season. The vigorous, dense bush is strongly thorny, very cold-hardy (rated to about -35°C) and self-fertile, with moderate powdery mildew resistance.",
+   "one_liner": "The heavy-cropping bright pink from the Urals",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-ural-pink-4730.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (V.S. Ilyin)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "pink",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "nekrasovsky",
+   "name": "Nekrasovsky",
+   "aliases": [
+    "Nekrasovskiy"
+   ],
+   "summary": "Russian mid-season gooseberry with near-black red berries and a plum-like taste.",
+   "description": "Bred at the All-Russian Research Institute of Fruit Crop Breeding by O.V. Kurashev from 'Afrikanets' x 'Kolobok' and submitted for state trials in 2008. The medium to large berries are dark red, nearly black, with a waxy bloom and a sour-sweet, plum-like flavor, ripening mid-season. The bush is self-fertile, winter-hardy and highly resistant to powdery mildew, with thorns only on the lower shoots.",
+   "one_liner": "The near-black red with a plum-like flavor",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-nekrasovsky-4705.html"
+   ],
+   "breeder": {
+    "name": "All-Russian Research Institute of Fruit Crop Breeding (O.V. Kurashev)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "russkiy",
+   "name": "Russkiy",
+   "aliases": [
+    "Russian",
+    "Russky"
+   ],
+   "summary": "Old Russian red gooseberry, hardy and drought-tolerant, registered in 1959.",
+   "description": "Bred at the Michurin horticulture institute by K.D. Sergeeva from 'Careless' crossed with a pollen mix including 'Houghton' and 'Oregon', and on the Russian State Register since 1959. The medium, oval berries are dark red, smooth and sour-sweet, ripening mid- to late season. The spreading bush is very winter-hardy, drought-tolerant, self-fertile and resistant to American powdery mildew. Not the same variety as Russian Yellow.",
+   "one_liner": "The tough old Russian red that handles cold and drought",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-russian-4716.html"
+   ],
+   "breeder": {
+    "name": "Michurin All-Union Institute of Horticulture (K.D. Sergeeva)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "smena",
+   "name": "Smena",
+   "aliases": [
+    "Change"
+   ],
+   "summary": "Early-bearing 1930s Moscow gooseberry with small dark red berries.",
+   "description": "Bred in 1933 at the Moscow Fruit and Berry Experimental Station by M.N. Simonova from 'Houghton' x 'Green Bottle', and on the Russian State Register since 1959. The small to medium berries are dark red with a waxy bloom and a tart-sweet taste, ripening mid-season. The productive bush starts bearing young and is highly resistant to powdery mildew, though it crowds quickly and its berries are modest in size.",
+   "one_liner": "The early-bearing Moscow red, parent of many Russian varieties",
+   "refs": [
+    "https://agronom.info/en/p/gooseberry-change-4725.html"
+   ],
+   "breeder": {
+    "name": "Moscow Fruit and Berry Experimental Station (M.N. Simonova)",
+    "kind": "university"
+   },
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "lady-late",
+   "name": "Lady Late",
+   "aliases": [
+    "Easycrisp Lady Late"
+   ],
+   "summary": "Late, nearly thornless red gooseberry with very large smooth berries.",
+   "description": "A modern gooseberry sold in the Easycrisp series. It carries exceptionally large, smooth, dark red berries with a balanced, aromatic flavor, ripening late (from the end of July in the UK) to stretch the season into August. The vigorous, upright bush is nearly thornless with excellent mildew resistance; the seller rates it hardy to about -15°C.",
+   "one_liner": "The late, nearly thornless red that stretches your season",
+   "refs": [
+    "https://www.thompson-morgan.com/p/gooseberry-easycrisp-lady-late/WKJ3466TM",
+    "https://promessedefleurs.ie/fruit-trees/berries/gooseberry-bush/ribes-uva-crispa-easycrisp-lady-late.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "spinefree",
+   "name": "Spinefree",
+   "aliases": [],
+   "summary": "Red gooseberry with little to no thorns and powdery mildew resistance.",
+   "description": "A gooseberry selected for stems with little or no thorns, making picking easier. The red berries start sour and sweeten as they ripen, with harvest around the start of July in the UK. The upright bush is hardy and resistant to powdery mildew.",
+   "one_liner": "The thornless red for pain-free picking",
+   "refs": [
+    "https://www.gardenersdream.co.uk/products/gooseberry-spinefree"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "red",
+   "tags": [
+    "European",
+    "Few thorns"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "lady-delamene",
+   "name": "Lady Delamene",
+   "aliases": [
+    "Lady Delameen"
+   ],
+   "summary": "Compact English gooseberry, green turning yellow then red, with apricot notes.",
+   "description": "A dual-purpose gooseberry for cooking or dessert. The medium to large berries start light green, turn pale yellow and then red, with a rich apricot note when fully ripe, ripening early to mid-season. The bush is compact and upright and can be planted about 4 feet apart.",
+   "one_liner": "The compact dual-purpose one with apricot notes",
+   "refs": [
+    "https://www.chrisbowers.co.uk/product/lady-delamene-gooseberry-bushes/",
+    "https://promessedefleurs.ie/fruit-trees/berries/gooseberry-bush/gooseberry-lady-delameen-ribes-uva-crispa.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "yellow",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "silvia",
+   "name": "Silvia",
+   "aliases": [
+    "Sylvia"
+   ],
+   "summary": "Mid-season exhibition gooseberry with very large olive-green, red-flushed berries.",
+   "description": "A gooseberry with very large olive-green berries flushed red on the sunny side, ripening mid-season with good flavor. It is not a heavy cropper but has useful mildew resistance and suits exhibition growing.",
+   "one_liner": "The big red-cheeked green for showing",
+   "refs": [
+    "https://www.chrisbowers.co.uk/category/gooseberries/page/2/",
+    "https://plantlust.com/plants/22201/sylvia-gooseberry/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "green",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "white-eagle",
+   "name": "White Eagle",
+   "aliases": [],
+   "summary": "Old white gooseberry with long, almost translucent berries, good for cordons.",
+   "description": "An English white gooseberry with long, pale, almost transparent berries. It crops heavily along the full length of the branch, is good for all purposes and suits cordon training.",
+   "one_liner": "The heavy-cropping translucent white for cordons",
+   "refs": [
+    "https://www.chrisbowers.co.uk/category/gooseberries/page/2/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "white",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "white-lion",
+   "name": "White Lion",
+   "aliases": [],
+   "summary": "Late English white gooseberry with large, well-flavored berries.",
+   "description": "A vigorous English white gooseberry listed in Hogg's Fruit Manual. It bears large white berries with excellent flavor and ripens late.",
+   "one_liner": "The late white with large, well-flavored berries",
+   "refs": [
+    "https://www.chrisbowers.co.uk/category/gooseberries/page/2/",
+    "https://chestofbooks.com/gardening-horticulture/Robert-Hogg/The-Fruit-Manual-Great-Britain/Gooseberries-Synopsis-of-Gooseberries-Part-2.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "type": "european",
+   "color": "white",
+   "tags": [
+    "European"
+   ],
+   "fruit": "gooseberry",
+   "first_seen": "2026-12-31"
   }
  ],
  "listings": [
