@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 UA = "FruitHoundPriceCheck/1.0 (+https://fruithound.com/about/)"
 CHECKABLE = {"in_stock", "sold_out", "unconfirmed", "season_closed"}
-DELAY = 0.6            # seconds between requests to the same shop
+DELAY = 1.5            # seconds between requests to the same shop (several shops answer 429 "too many requests" faster)
 TIMEOUT = 25
 
 def ny_today():
@@ -29,7 +29,16 @@ def ny_today():
     except Exception:
         return (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).date().isoformat()
 
-def get_json(url):
+def get_json(url, tries=4):
+    """fetch JSON; on 429 "too many requests" wait (Retry-After, or longer each time) and try again"""
+    for t in range(tries):
+        try: return _get_json(url)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or t == tries - 1: raise
+            ra = e.headers.get("Retry-After", "")
+            time.sleep(min(60, int(ra)) if ra.isdigit() else 10 * (t + 1))
+
+def _get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         if r.status != 200: raise RuntimeError(f"HTTP {r.status}")
@@ -43,12 +52,10 @@ def kind_of(url):
     """('shopify', host, handle) | ('woo', host, slug) | None"""
     u = urlparse(url or ""); host = u.netloc.lower(); parts = [p for p in u.path.split("/") if p]
     if not host: return None
-    if "products" in parts:
-        i = parts.index("products")
-        if i + 1 < len(parts): return ("shopify", host, re.sub(r"\.(js|json)$", "", parts[i + 1]))
-    if "product" in parts:
-        i = parts.index("product")
-        if i + 1 < len(parts): return ("woo", host, parts[i + 1])
+    # Shopify product pages end in /products/<handle> (sometimes under /collections/<x>/); other carts that use a
+    # /products/<category>/<...>/ path (Stark Bro's, Nature Hills) are not Shopify and stay with the twice-weekly check
+    if len(parts) >= 2 and parts[-2] == "products": return ("shopify", host, re.sub(r"\.(js|json)$", "", parts[-1]))
+    if len(parts) >= 2 and parts[-2] == "product": return ("woo", host, parts[-1])
     return None
 
 def read_shopify(host, handle):
@@ -57,6 +64,57 @@ def read_shopify(host, handle):
     if not vs: raise RuntimeError("no variants")
     out = [dict(price=(v.get("price") or 0) / 100, was=((v.get("compare_at_price") or 0) / 100) or None, ok=bool(v.get("available"))) for v in vs]
     return dict(available=any(v["ok"] for v in out) or (bool(j.get("available")) and not any("available" in v for v in vs)), variants=out)
+
+_HTML = {}
+def get_html(url):
+    if url not in _HTML: _HTML[url] = _get_html(url)
+    return _HTML[url]
+
+def _get_html(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+    for t in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r: return r.read(4_000_000).decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or t == 3: raise
+            time.sleep(10 * (t + 1))
+
+def _products(x):
+    if isinstance(x, list):
+        for y in x: yield from _products(y)
+    elif isinstance(x, dict):
+        t = x.get("@type"); t = t if isinstance(t, list) else [t]
+        if "Product" in t or "ProductGroup" in t: yield x
+        for k in ("@graph", "hasVariant"):
+            if k in x: yield from _products(x[k])
+
+def read_jsonld(url, name):
+    """a product page's own schema.org data (offers, price, availability); only when exactly one product on the page
+    matches the variety's name, so a category page with many products is never read as one"""
+    html = get_html(url)
+    blocks = re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html, re.S | re.I)
+    prods = []
+    for b in blocks:
+        try: prods += list(_products(json.loads(b.strip())))
+        except Exception: continue
+    words = [w for w in re.findall(r"[a-z0-9]+", name.lower().replace("'", "")) if len(w) > 2] or re.findall(r"[a-z0-9]+", name.lower())
+    norm = lambda t: re.sub(r"[^a-z0-9 ]", "", str(t or "").lower().replace("'", ""))
+    hit = [p for p in prods if p.get("offers") and all(w in norm(p.get("name")) for w in words[:2])]
+    names = {norm(p.get("name")) for p in hit}
+    if len(names) != 1: raise RuntimeError("no single matching product")
+    offers = []
+    for p in hit:
+        o = p.get("offers"); o = o if isinstance(o, list) else [o]
+        for x in o:
+            if not isinstance(x, dict): continue
+            if x.get("@type") == "AggregateOffer" and isinstance(x.get("offers"), list): o += x["offers"]; continue
+            pr = x.get("price", x.get("lowPrice"))
+            try: pr = float(str(pr).replace(",", ""))
+            except Exception: continue
+            av = str(x.get("availability", "")).lower()
+            offers.append(dict(price=pr, was=None, ok=any(k in av for k in ("instock", "preorder", "backorder", "limitedavailability", "onlineonly"))))
+    if not offers: raise RuntimeError("no offer price")
+    return dict(available=any(v["ok"] for v in offers), variants=offers)
 
 def read_woo(host, slug):
     j = get_json(f"https://{host}/wp-json/wc/store/v1/products?slug={quote(slug)}")
@@ -106,6 +164,9 @@ def main(dd, out, report_path=None, only_host=None):
         for l in d["listings"]:
             if l.get("status") not in CHECKABLE: continue
             k = kind_of(l.get("url"))
+            if not k and l.get("url", "").startswith("http"):
+                vn = next((v["name"] for v in d["varieties"] if v["id"] == l["variety"]), l["variety"])
+                k = ("jsonld", urlparse(l["url"]).netloc.lower(), l["url"], vn)
             if not k or (only_host and k[1] != only_host): continue
             jobs.setdefault(k, []).append((fruit, l))
     by_host = {}
@@ -117,7 +178,7 @@ def main(dd, out, report_path=None, only_host=None):
             if i: time.sleep(DELAY)
             if bad >= 5 and bad > i // 2: res = ("skip", "too many errors at this shop")
             else:
-                try: res = ("ok", read_shopify(host, k[2]) if k[0] == "shopify" else read_woo(host, k[2]))
+                try: res = ("ok", read_shopify(host, k[2]) if k[0] == "shopify" else read_woo(host, k[2]) if k[0] == "woo" else read_jsonld(k[2], k[3]))
                 except urllib.error.HTTPError as e: res = ("err", f"HTTP {e.code}"); bad += 1
                 except Exception as e: res = ("err", str(e)[:80]); bad += 1
             with lock: results[k] = res
