@@ -576,7 +576,8 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + var(--nav-h) + 12px)
 .morewrap{position:relative}
 .moremenu{position:absolute;right:0;top:calc(100% + 8px);width:260px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:6px;display:grid;gap:2px;z-index:50}
 .moremenu button{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:1px 10px;align-items:center;text-align:left;background:none;border:0;border-radius:6px;padding:9px 10px;cursor:pointer;font-weight:750;font-size:14px;color:var(--ink)}
-.moremenu button:hover,.moremenu button[aria-current="page"]{background:var(--card2)}
+.moremenu a{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:1px 10px;align-items:center;border-radius:6px;padding:9px 10px;font-weight:750;font-size:14px;color:var(--ink);text-decoration:none}
+.moremenu a:hover,.moremenu button:hover,.moremenu button[aria-current="page"]{background:var(--card2)}
 .moremenu svg{width:20px;height:20px;color:var(--deal);grid-row:1/3}
 .moremenu small{grid-column:2/-1;font-weight:500;font-size:12px;color:var(--soft)}
 .moremenu .ct{font-size:11.5px;font-weight:800;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:0 7px}
@@ -1208,6 +1209,7 @@ body{overflow-x:clip}
   .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:31;box-shadow:0 2px 6px rgba(0,0,0,.18)}
   .bar{padding:8px 16px}
   .wg-top{display:inline-flex}
+  #wagonBtn{display:none}
   .mainnav{position:static;box-shadow:none}
   .mainnav-in{padding:3px 16px}
   .nv{min-height:34px;padding:5px 11px;font-size:13.5px}
@@ -1330,9 +1332,14 @@ small.paid{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;c
   <button class="nv" id="dealsBtn" data-go="home"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15z" fill="currentColor"/></svg><span class="lbl">Fruit</span></button>
   <button class="nv" id="vegBtn" data-fruit="perennial"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21V9M8 21l1.4-8M16 21l-1.4-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M12 9c-1.6-1.4-1.6-4.2 0-6 1.6 1.8 1.6 4.6 0 6zM9.4 13c-1.9-.6-3-2.9-2.3-5.2 2 .9 3 3.1 2.3 5.2zM14.6 13c1.9-.6 3-2.9 2.3-5.2-2 .9-3 3.1-2.3 5.2z" fill="currentColor"/></svg><span class="lbl"><span class="lbl-l">Perennial veg</span><span class="lbl-s">Veggies</span></span></button>
   <button class="nv" id="salesBtn" data-go="sales"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12.6V4.5A1.5 1.5 0 014.5 3h8.1a1.5 1.5 0 011.06.44l7.4 7.4a1.5 1.5 0 010 2.12l-8.1 8.1a1.5 1.5 0 01-2.12 0l-7.4-7.4A1.5 1.5 0 013 12.6z" stroke="currentColor" stroke-width="2"/><path d="M8.5 15.5l7-7M9 9.2h.01M15 14.8h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="lbl">Sales</span><span class="ct" id="salesCt" data-n="0">0</span></button>
-  <button class="nv" id="histBtn" data-go="prices"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4v16h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.5 9.5h4v4h3.5v3H20" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="lbl">Price tracker</span></button>
-  <button class="nv" id="aboutBtn" data-go="about"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M9.6 9.3a2.5 2.5 0 114 2c-.9.7-1.6 1.2-1.6 2.4M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">How it works</span></button>
   <button class="nv wg" id="wagonBtn" data-go="wagon" aria-label="Wagon"><svg viewBox="0 0 30 23" fill="none" aria-hidden="true"><path d="M2.5 6.5h18.5l-2.2 9.2H4.7z" fill="currentColor"/><path d="M21 6.5l6.5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="7.5" cy="19" r="3" fill="currentColor"/><circle cx="16.5" cy="19" r="3" fill="currentColor"/></svg><span class="lbl">Wagon</span><span class="ct" data-n="0">0</span></button>
+  <div class="morewrap"><button class="nv" id="moreBtn" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/></svg><span class="lbl">More</span></button>
+    <div class="moremenu" id="moreMenu" hidden>
+      <button data-go="prices"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4v16h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.5 9.5h4v4h3.5v3H20" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Price tracker</span><small>Price history for every variety</small></button>
+      <button data-go="about"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M9.6 9.3a2.5 2.5 0 114 2c-.9.7-1.6 1.2-1.6 2.4M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>How it works</span><small>How prices and shipping are worked out</small></button>
+      <a href="/about/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.2-4.2 4.3-6 8-6s6.8 1.8 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>About FruitHound</span><small>Who runs the site</small></a>
+      <a href="/privacy/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 018 0v3" stroke="currentColor" stroke-width="2"/></svg><span>Privacy policy</span><small>What the site collects</small></a>
+    </div></div>
 </div></nav>
 <div class="fruitbar" id="fruitbar" hidden><label class="catpick"><span>Category</span><select id="catsel" aria-label="Category"></select></label><div class="tabs-in" id="tabs" role="tablist" aria-label="Categories"></div></div>
 
@@ -2987,7 +2994,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { if (tipFor
 // ---------------------------------------------------------------- navigation, paging, filters
 S.crop = ""; S.vsold = "all"; S.vnamed = "all";
 S.lims = {}; S.limSig = ""; S.filtersOpen = false; S.soldOpen = false; S.soldKey = null; S.allOffers = null; S.intro = store.get("rfd.intro", true);
-const NAV_OF = { variety: "dealsBtn", compare: "dealsBtn", board: "dealsBtn", sales: "salesBtn", seeds: "seedsBtn", wagon: "wagonBtn", prices: "histBtn", about: "aboutBtn", updates: "aboutBtn" };
+const NAV_OF = { variety: "dealsBtn", compare: "dealsBtn", board: "dealsBtn", sales: "salesBtn", seeds: "seedsBtn", wagon: "wagonBtn", prices: "moreBtn", about: "moreBtn", updates: "moreBtn" };
 const SUB_OF = {};
 function navState() {
   for (const id of ["dealsBtn", "salesBtn", "seedsBtn", "wagonBtn", "moreBtn", "histBtn", "aboutBtn"]) {
