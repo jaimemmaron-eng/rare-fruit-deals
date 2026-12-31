@@ -1,6 +1,6 @@
 # FruitHound
 
-> FruitHound compares prices for rare named fruit plants and perennial vegetables across 166+ US nurseries. Every price includes estimated or published shipping (to ZIP 08801 on these pages), prices and stock are re-checked every few days, and each variety page lists every seller cheapest first, with growing details and price history.
+> FruitHound compares prices for rare named fruit plants and perennial vegetables across 133+ US nurseries. Every price includes estimated or published shipping (to ZIP 08801 on these pages), prices and stock are re-checked every few days, and each variety page lists every seller cheapest first, with growing details and price history.
 
 Some links to nurseries may be paid (affiliate) links; they never change prices or the order sellers are shown in.
 

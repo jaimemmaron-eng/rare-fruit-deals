@@ -80,14 +80,17 @@ const onPlantsPath = () => /\/plants\//.test(location.pathname);
 const BOARD_URL = f => f === "all" ? (onPlantsPath() ? "./" : location.pathname) : PATH(f);
 const newTabClick = e => e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (e.button || 0) > 0;
 // referral links: data/affiliates.json maps a nursery id to its program's link format. Rankings never look at it.
-const AFF = { n: {} };
+// An entry's "domains" also match by website, so a nursery filed under a second id still gets its referral link.
+const AFF = { n: {}, host: {} };
+const affHost = u => { try { return new URL(u).hostname.replace(/^www\./, "").toLowerCase(); } catch { return ""; } };
+const affFor = o => AFF.n[o?.n?.id] || AFF.host[affHost(o?.url)] || null;
 function affURL(o) {
-  const a = AFF.n[o?.n?.id]; if (!a || !o.url) return o?.url;
+  const a = affFor(o); if (!a || !o.url) return o?.url;
   if (a.template) return a.template.replace("{url}", encodeURIComponent(o.url)).replace("{rawurl}", o.url);
   if (a.params) { try { const u = new URL(o.url); for (const [k, v] of Object.entries(a.params)) u.searchParams.set(k, v); return u.href; } catch { return o.url; } }
   return o.url;
 }
-const isPaid = o => !!(o?.url && AFF.n[o.n?.id] && affURL(o) !== o.url);
+const isPaid = o => !!(o?.url && affFor(o) && affURL(o) !== o.url);
 const outA = (o, vkey) => `href="${esc(affURL(o))}" target="_blank" rel="${isPaid(o) ? "sponsored noopener" : "noopener"}" data-out="${esc(o?.n?.id || "")}"${vkey ? ` data-ov="${esc(vkey)}"` : ""}${o?.price != null ? ` data-op="${o.price}"` : ""}`;
 const paidTag = o => isPaid(o) ? `<small class="paid" title="FruitHound may earn a commission if you buy through this link">Paid link</small>` : "";
 const affDisclose = () => Object.keys(AFF.n).length ? `<p class="disc">Some links to nurseries are paid links. If you buy through one, FruitHound may earn a commission at no extra cost to you. It never changes prices or the order sellers are shown in.</p>` : "";
@@ -421,6 +424,9 @@ function prepare(fruit, fd) {
   for (const o of [...fd.varieties, ...fd.listings, ...(fd.nurseries || [])]) { if (o.notes != null) o.notes = asList(o.notes); }
   for (const v of fd.varieties) { for (const k of ["aliases", "awards", "tags"]) if (v[k] != null) v[k] = asList(v[k]); }
   const today = fd.last_run?.date || fd.updated;
+  // when prices were really checked: the median last_checked of in-stock listings (a catalog run adds varieties but checks no prices)
+  const ckd = fd.listings.filter(l => l.status === "in_stock" && l.last_checked).map(l => l.last_checked).sort();
+  const checked = ckd.length ? ckd[Math.floor(ckd.length / 2)] : null;
   const nurseries = Object.fromEntries((fd.nurseries || []).map(n => [n.id, n]));
   const vs = fd.varieties.map(v => ({ ...v, fruit: fruit.id, F: fruit, key: `${fruit.id}.${v.id}`, offers: [], out: [] }));
   const byId = Object.fromEntries(vs.map(v => [v.id, v]));
@@ -476,7 +482,7 @@ function prepare(fruit, fd) {
     if (v.offers.length === 1) v.why.push("Only 1 seller");
   }
   const liveVs = vs.filter(v => v.inStock);
-  D.meta[fruit.id] = { fd, median: allMids[Math.floor(allMids.length / 2)] || 50, today, nurseries, allFresh: liveVs.length > 5 && liveVs.every(v => v.fresh) };
+  D.meta[fruit.id] = { fd, median: allMids[Math.floor(allMids.length / 2)] || 50, today, checked, nurseries, allFresh: liveVs.length > 5 && liveVs.every(v => v.fresh) };
   return vs;
 }
 
@@ -592,7 +598,7 @@ function offerHTML(o, best, unit) {
   return `<div class="offer${best ? " is-best" : ""}">
     <div class="o-main">${best ? `<span class="o-tag">Lowest delivered price</span>` : ""}
       <span class="n">${esc(o.n.name)}</span>
-      ${meta ? `<span class="loc">${esc(meta)}</span>` : ""}${timingHTML(o)}</div>
+      ${meta ? `<span class="loc">${esc(meta)}</span>` : ""}${timingHTML(o)}${o.last_checked ? `<span class="o-chk">Price checked ${fmtDate(o.last_checked)}</span>` : ""}</div>
     <div class="o-price">${o.lo == null ? `<span class="total t-est">Ask seller</span>` : `<span class="total ${o.ok ? "t-ok" : "t-est"}">${o.ok ? "" : "~"}${moneyR(o.lo, o.hi)}</span>`}
       <small>${esc(breakdown(o, unit))}</small>
       ${flags.length ? `<span class="fl">${flags.join("")}</span>` : ""}
@@ -1433,12 +1439,24 @@ function statusHTML(runs) {
   const bits = [t.back && pl(t.back, "back in stock", "back in stock"), t.out && pl(t.out, "sold out", "sold out"),
                 t.price && pl(t.price, "price change", "price changes"), t.added && pl(t.added, "new listing", "new listings")].filter(Boolean);
   return `<details class="status" id="nightly"${S.statusOpen ? " open" : ""}>
-    <summary><span class="dot"></span><span><b>Last price check</b>${last ? ` · ${fmtDate(last)}` : ""}${bits.length ? ` · ${bits.join(", ")}` : " · no stock or price changes"}</span><span class="more-lbl">${S.statusOpen ? "Hide" : "Details"}</span></summary>
+    <summary><span class="dot"></span><span><b>Latest update</b>${last ? ` · ${fmtDate(last)}` : ""}${bits.length ? ` · ${bits.join(", ")}` : " · no stock or price changes"}</span><span class="more-lbl">${S.statusOpen ? "Hide" : "Details"}</span></summary>
     ${runs.map(({ f, r }) => `<p class="run"><b>${esc(f.plural)}</b> checked <b>${fmtDate(r.date)}</b><span class="run-sum">${esc(r.summary || "")}</span></p>`).join("")}
-    <p class="run muted">Prices and stock are re-checked every few days; each fruit also gets a fresh search for new sellers about every 9 days.</p>
+    <p class="run muted">This box lists each fruit's latest catalog or price run. Each seller's own check date shows on the variety page.</p>
   </details>`;
 }
 
+// nurseries counted as businesses: two ids for the same website count once
+function nurseryCount(fds) {
+  const used = new Set();
+  for (const fd of fds) { const N = Object.fromEntries((fd.nurseries || []).map(n => [n.id, n]));
+    for (const l of fd.listings || []) { const n = N[l.nursery]; let h = ""; try { h = new URL(n?.url || "").hostname.replace(/^www\./, ""); } catch {} used.add(h || l.nursery); } }
+  return used.size;
+}
+// the date most in-stock prices were last checked, across every fruit
+function pricesCheckedLabel() {
+  const ds = D.fruits.filter(f => D.meta[f.id]).flatMap(f => D.meta[f.id].fd.listings.filter(l => l.status === "in_stock" && l.last_checked).map(l => l.last_checked)).sort();
+  return ds.length ? `Most prices checked ${fmtDate(ds[Math.floor(ds.length / 2)])}` : "Prices checked regularly";
+}
 const HOME_TITLE = "FruitHound — Compare Rare Fruit Tree & Berry Prices (Delivered)";
 // one short line from a run summary: drop the cultivar list after the colon, cap the length
 function updLine(txt) {
@@ -1469,7 +1487,7 @@ function updatesView() {
   items.sort((a, b) => b.iso.localeCompare(a.iso) || a.f.plural.localeCompare(b.f.plural));
   const byDay = []; for (const it of items) { const g = byDay[byDay.length - 1]; if (g && g.iso === it.iso) g.list.push(it); else byDay.push({ iso: it.iso, list: [it] }); }
   const runs = fs.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
-  return `<div class="wg-head"><div><h1>Catalog updates</h1><p>Every change to the catalog, newest first: new varieties, new sellers and corrections. Prices and stock are re-checked every few days.</p></div><a href="#" data-go="home">← All plants</a></div>
+  return `<div class="wg-head"><div><h1>Catalog updates</h1><p>Every change to the catalog, newest first: new varieties, new sellers and corrections. Each seller's price check date shows on its variety page.</p></div><a href="#" data-go="home">← All plants</a></div>
   ${statusHTML(runs)}
   ${byDay.length ? byDay.map(g => `<section class="updday" aria-labelledby="d-${g.iso}"><h2 class="h2" id="d-${g.iso}">${fmtDate(g.iso)}${g.iso.slice(0, 4) !== String(ly) ? `, ${g.iso.slice(0, 4)}` : ""}</h2>
     ${g.list.map(it => `<p class="updrow"><b>${esc(it.f.plural)}</b> ${esc(it.txt)}</p>`).join("")}</section>`).join("") : `<div class="empty">No catalog changes recorded yet.</div>`}`;
@@ -1611,7 +1629,7 @@ function boardView() {
   const nF = S.f.size + S.forms.size, searching = !!S.q.trim(), filtering = searching || nF > 0 || vegFiltering();
   const home = !one && !filtering;
   const top = filtering ? [] : frontpage(live.filter(v => !owns(v.key)), one ? 3 : 6);
-  const nNurs = new Set(listings.map(l => l.nursery)).size;
+  const nNurs = nurseryCount(D.fruits.filter(f => D.meta[f.id]).map(f => D.meta[f.id].fd));
   const watchedBack = live.filter(v => S.starred.has(v.key));
   const runs = fruitsInView.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
   const budgetNote = fruitsInView.map(f => `${f.plural.toLowerCase()} under $${f.budget_under}`).join(", ");
@@ -1675,7 +1693,7 @@ function boardView() {
 function aboutView() {
   const fs = D.fruits.filter(f => D.meta[f.id]);
   const listings = fs.flatMap(f => D.meta[f.id].fd.listings);
-  const nIn = listings.filter(l => l.status === "in_stock").length, nNurs = new Set(listings.map(l => l.nursery)).size;
+  const nIn = listings.filter(l => l.status === "in_stock").length, nNurs = nurseryCount(D.fruits.filter(f => D.meta[f.id]).map(f => D.meta[f.id].fd));
   const live = D.all.filter(v => v.inStock).length;
   const runs = fs.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
   return `<div class="wg-head"><div><h1>How it works</h1>
@@ -2009,14 +2027,14 @@ const isHome = () => S.view === "board" && S.fruit === "all" && !S.q.trim() && !
 function needCounts(vs) { const c = {}; for (const [k] of NEEDS) c[k] = vs.filter(v => v.inStock && v.tr.k.has(k)).length; return c; }
 function homeView() {
   const live = D.all.filter(v => v.inStock);
-  const nNurs = new Set(D.fruits.filter(f => D.meta[f.id]).flatMap(f => D.meta[f.id].fd.listings.map(l => l.nursery))).size;
+  const nNurs = nurseryCount(D.fruits.filter(f => D.meta[f.id]).map(f => D.meta[f.id].fd));
   const back = live.filter(v => v.ph?.badges.includes("back")).length, sales = saleDeals().length;
   const cnt = needCounts(D.all), needs = NEEDS.filter(([k]) => cnt[k] >= 3).sort((a, b) => cnt[b[0]] - cnt[a[0]]).slice(0, 10);
   const top = frontpage(live, 8), watchedBack = live.filter(v => S.starred.has(v.key));
   const runs = D.fruits.filter(f => D.meta[f.id]).map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
   return `<section class="hx dark bleed" aria-labelledby="hero-h">
     <div class="hx-main">
-      <p class="kicker"><span class="livedot"></span>Prices checked ${fmtDate(runs.map(x => x.r.date).filter(Boolean).sort().pop()) || "regularly"} · ${nNurs} nurseries</p>
+      <p class="kicker"><span class="livedot"></span>${pricesCheckedLabel()} · ${nNurs} nurseries</p>
       <h1 id="hero-h">Rare fruit plants, priced to your door.</h1>
       <p class="lead">Every named variety, every nursery that has it, and what it really costs with shipping to <span class="hzip"><label class="sr" for="heroZip">Your ZIP code</label><input id="heroZip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" value="${esc(D.shipTo)}" aria-describedby="heroZipMsg"><button type="button" class="hzip-go" data-herozip>Update prices</button></span>. <span class="lead-more">Find the one that fits your yard, then grab the best deal.</span></p>
       <p class="hzip-msg" id="heroZipMsg" role="status"></p>
@@ -2114,6 +2132,7 @@ function fruitView() {
     </section>
   </div>
   ${one && !filtering && !isVegF(one) ? growNote() : ""}
+  ${one && !filtering ? azHTML(one, vs) : ""}
   ${one && !filtering ? qaHTML(one) : ""}
   ${statusHTML(runs)}
   <div class="foot"><p>Prices don't include sales tax, and stock can change during the day, so check the nursery's page before you order.</p>${affDisclose()}<p><a href="#about" data-go="about">How prices and checks work</a> · <a href="about/">About FruitHound</a> · <a href="privacy/">Privacy policy</a></p></div>`;
@@ -2149,7 +2168,7 @@ function profileView() {
       ${chipsHTML(v, 8, true)}
       <div class="px-buy">
         ${v.inStock ? `<span><small>Lowest delivered · ${esc(b.n.name)}</small><span class="big">${b.lo == null ? "Ask" : `${b.ok ? "" : "~"}${moneyR(b.lo, b.hi)}`}</span>${v.savings >= 3 ? `<span class="sv">${money(Math.round(v.savings))} less than the next seller</span>` : ""}</span>`
-          : neverSold(v) ? `<span><small>Not sold by any nursery we check yet</small><span class="big" style="font-size:26px">Watch for it</span><span class="sv">We check new sellers every night</span></span>` : `<span><small>Sold out everywhere right now</small><span class="big">${v.lastSeen ? money(v.lastSeen.price) : "—"}</span><span class="sv">${v.lastSeen ? `last seen at ${esc(v.lastSeen.n.name)}` : "no price seen yet"}</span></span>`}
+          : neverSold(v) ? `<span><small>Not sold by any nursery we track</small><span class="big" style="font-size:26px">Watch for it</span><span class="sv">We keep looking for sellers</span></span>` : `<span><small>Sold out everywhere right now</small><span class="big">${v.lastSeen ? money(v.lastSeen.price) : "—"}</span><span class="sv">${v.lastSeen ? `last seen at ${esc(v.lastSeen.n.name)}` : "no price seen yet"}</span></span>`}
         <span class="px-acts">${goURL(b) ? `<a class="px-go" ${outA(b, v.key)}>Buy at ${esc(b.n.name)} ↗</a>` : ""}${wagonBtn(v, "big")}${starBtn(v)}${cmpBtn(v)}</span>
       </div>
       ${goURL(b) && isPaid(b) ? `<p class="px-paid">Paid link: FruitHound may earn a commission, at no extra cost to you.</p>` : ""}${offers.length > 1 ? `<a class="px-all" href="#p-buy" data-jump="p-buy">Compare all ${offers.length} sellers ↓</a>` : ""}
@@ -2159,7 +2178,7 @@ function profileView() {
     <a href="#p-buy" data-jump="p-buy">Where to buy</a><a href="#p-fit" data-jump="p-fit">Right for you?</a><a href="#p-grow" data-jump="p-grow">Growing profile</a>${h && h.changed !== undefined ? `<a href="#p-price" data-jump="p-price">Price history</a>` : ""}${pr.list.length ? `<a href="#p-pair" data-jump="p-pair">${esc(pr.title)}</a>` : ""}
   </div></nav>
   <section class="psec" id="p-buy"><h2 class="h2">Where to buy</h2>
-    <p class="lead2">${offers.length ? `${offers.length} nurser${offers.length > 1 ? "ies have" : "y has"} ${esc(v.name)} in stock${b && b.mid != null ? `, from about ${money(Math.round(b.mid))} delivered` : ""} (checked ${fmtDate(D.meta[v.fruit].today)}). Cheapest first. Prices include the plant and shipping to ${esc(D.shipTo)}.${tip("delivered")}` : neverSold(v) ? "No nursery we check sells it yet. The nightly search looks for new sellers, and it will show up here when one turns up." : "No nursery we check has it in stock right now."}</p>
+    <p class="lead2">${offers.length ? `${offers.length} nurser${offers.length > 1 ? "ies have" : "y has"} ${esc(v.name)} in stock${b && b.mid != null ? `, from about ${money(Math.round(b.mid))} delivered` : ""}${offers.some(o => o.last_checked) ? ` (checked ${fmtDate(offers.map(o => o.last_checked).filter(Boolean).sort().pop())})` : ""}. Cheapest first. Prices include the plant and shipping to ${esc(D.shipTo)}.${tip("delivered")}` : neverSold(v) ? "No nursery we track sells it right now. We keep looking for new sellers, and it will show up here when one turns up." : "No nursery we check has it in stock right now."}</p>
     ${offers.length ? `<div class="pf-sellers">${offers.slice(0, 3).map((o, i) => offerHTML(o, i === 0, unit)).join("")}</div>` : ""}
     ${offers.length > 3 ? `<details class="fold moresell"><summary>Show all ${offers.length} sellers</summary><div class="pf-sellers">${offers.slice(3).map(o => offerHTML(o, false, unit)).join("")}</div></details>` : ""}
     ${notes.length ? `<details class="fold"><summary>Notes on sizes and sellers (${notes.length})</summary><ul>${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>` : ""}
@@ -2281,7 +2300,7 @@ const listAnd = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " a
 function qaList(f) {
   const vs = D.all.filter(v => v.fruit === f.id), live = vs.filter(v => v.inStock), P = PRIMER[f.id];
   const pl = f.plural.toLowerCase(), nm = f.name.toLowerCase(), u = f.unit || "plant", out = [];
-  const day = fmtDate(D.meta[f.id].today);
+  const day = fmtDate(D.meta[f.id].checked || D.meta[f.id].today);
   const priced = live.filter(v => v.best && v.best.mid != null && !v.best.suspect && !v.best.pickup).sort((a, b) => a.best.mid - b.best.mid);
   if (priced.length) { const v = priced[0], b = v.best; out.push([`What's the cheapest ${nm} ${u} you can get delivered right now?`, `${v.name}, at about ${money(Math.round(b.mid))} from ${b.n.name}, including shipping to ZIP ${D.shipTo}. Prices were last checked ${day}.`, v]); }
   const most = [...live].sort((a, b) => b.offers.length - a.offers.length).filter(v => v.offers.length > 1).slice(0, 3);
@@ -2295,6 +2314,14 @@ function qaList(f) {
   out.push([`How many ${pl} does FruitHound track?`, `${vs.length} named varieties from ${nN} nurseries. ${live.length} are in stock right now, and prices were last checked ${day}.`]);
   return out;
 }
+// every variety of a fruit as a plain link, so each variety page is one click from its guide (and crawlable)
+function azHTML(f, vs) {
+  const all = [...vs].sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true }));
+  const nIn = all.filter(v => v.inStock).length;
+  return `<section class="az" aria-labelledby="az-h"><h2 class="h2" id="az-h">All ${all.length} ${esc(f.plural.toLowerCase())}, A to Z</h2>
+    <p>${nIn} in stock right now. Each one has its own page with its story, growing notes and every seller we track.</p>
+    <ul class="az-l">${all.map(v => `<li><a href="${vhref(v)}" data-open="${v.key}">${esc(v.name)}</a>${v.inStock ? ` <small>in stock</small>` : ""}</li>`).join("")}</ul></section>`;
+}
 function qaHTML(f) {
   const qs = qaList(f); if (!qs.length) return "";
   return `<section class="qa" aria-labelledby="qa-h"><h2 class="h2" id="qa-h">Quick answers about ${esc(f.plural.toLowerCase())}</h2>
@@ -2304,6 +2331,8 @@ const HOME_DESC = document.querySelector('meta[name="description"]')?.content ||
 const setAttr = (sel, attr, val) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, val); };
 const crumbLD = items => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
 const endDot = t => /[.!?…]$/.test(t) ? t : t + ".";
+// a page title search engines show in full (about 60 characters): add the site name only when it fits
+const withBrand = t => (t + " | FruitHound").length <= 60 ? t + " | FruitHound" : t;
 function setSEO() {
   let url = SITE, desc = HOME_DESC; const ld = [];
   const v = S.view === "variety" ? D.byKey[S.vkey] : null;
@@ -2311,8 +2340,11 @@ function setSEO() {
   if (v) {
     url = SITE + vhref(v);
     const n = v.offers.length, b = v.best, fn = v.F.name.toLowerCase(), u = v.F.unit || "plant";
-    document.title = `${v.name} ${fn} ${u}: ${n ? `compare ${n} seller${n > 1 ? "s" : ""}, delivered prices` : "sellers and restock watch"} | FruitHound`;
-    desc = `${v.name} ${fn}${v.breeder ? ` from ${v.breeder.name}` : ""}: ${n ? `in stock at ${n} nurser${n > 1 ? "ies" : "y"}${b?.mid != null ? `, from about ${money(Math.round(b.mid))} delivered` : ""}.` : "sold out right now. Watch it to hear when it's back."} ${endDot(lineOf(v))}`.slice(0, 300);
+    document.title = withBrand(n > 1 ? `${v.name} ${fn} ${u} for sale: ${n} nurseries compared` : n === 1 ? `${v.name} ${fn} ${u} for sale: where to buy`
+      : neverSold(v) ? `${v.name} ${fn}: history and where to find it` : `${v.name} ${fn} ${u}: sold out, restock watch`);
+    desc = `${v.name} ${fn}${v.breeder ? ` from ${v.breeder.name}` : ""}: ${n ? `in stock at ${n} nurser${n > 1 ? "ies" : "y"}${b?.mid != null ? `, from about ${money(Math.round(b.mid))} delivered` : ""}.`
+      : neverSold(v) ? "not sold by any nursery we track right now. Watch it to be told if one turns up." : "sold out at every nursery we track right now. Watch it to see when it's back."} ${endDot(lineOf(v))}`;
+    desc = desc.length > 160 ? desc.slice(0, 157).replace(/\s+\S*$/, "") + "…" : desc;
     ld.push(crumbLD([["Home", SITE], [v.F.plural, SITE + PATH(v.fruit)], [v.name, url]]));
     const ps = v.offers.filter(o => o.price != null).map(o => o.price);
     if (ps.length) ld.push({ "@context": "https://schema.org", "@type": "Product", name: `${v.name} ${fn} ${u}`, description: v.summary || v.description || lineOf(v), url, category: v.F.plural,
@@ -2322,8 +2354,9 @@ function setSEO() {
     url = SITE + PATH(f.id);
     const live = D.all.filter(x => x.fruit === f.id && x.inStock).sort(SORTS.deal);
     const nN = new Set(live.flatMap(x => x.offers.map(o => o.n?.id))).size;
-    document.title = `Buy ${f.name.toLowerCase()} ${f.units || "plants"} online: ${live.length} varieties in stock, prices compared | FruitHound`;
-    desc = `Compare delivered prices for ${live.length} ${f.noun || f.plural.toLowerCase()} in stock at ${nN} nurseries. ${PRIMER[f.id]?.intro || ""}`.slice(0, 300);
+    document.title = withBrand(`${cap(f.name.toLowerCase())} ${f.units || "plants"} for sale: compare ${live.length} varieties`);
+    desc = `Compare delivered prices for ${live.length} ${f.noun || f.plural.toLowerCase()} in stock at ${nN} nurseries. ${PRIMER[f.id]?.intro || ""}`;
+    desc = desc.length > 160 ? desc.slice(0, 157).replace(/\s+\S*$/, "") + "…" : desc;
     ld.push(crumbLD([["Home", SITE], [f.plural, url]]));
     ld.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: qaList(f).map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
     ld.push({ "@context": "https://schema.org", "@type": "ItemList", name: `${f.plural} in stock`, itemListElement: live.slice(0, 30).map((x, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + vhref(x), name: x.name })) });
@@ -2516,7 +2549,7 @@ async function load() {
     STATUS.no_ship = `Doesn't ship to ${D.shipState}`;
     if (D.shipTo !== HOME_ZIP) { try { const sj = await get("shipping.json"); for (const rec of Object.values(sj.nurseries || {})) for (const id of rec.board_ids || []) D.ship[id] = rec; } catch {} }
     try { D.timing = (await get("ship_timing.json")).nurseries || {}; } catch { D.timing = {}; }
-    try { const af = await get("affiliates.json"); for (const [id, a] of Object.entries(af.nurseries || {})) if (a && (a.template || a.params) && a.active !== false) AFF.n[id] = a; } catch {}
+    try { const af = await get("affiliates.json"); for (const [id, a] of Object.entries(af.nurseries || {})) if (a && (a.template || a.params) && a.active !== false) { AFF.n[id] = a; for (const d of a.domains || []) AFF.host[String(d).replace(/^www\./, "").toLowerCase()] = a; } } catch {}
     const live = D.fruits.filter(f => f.status === "live" && f.data);
     // one fruit's file failing to load hides only that fruit
     const files = await Promise.all(live.map(f => (f.inline ? Promise.resolve(INLINE_FRUITS[f.id].data) : get(f.data)).then(fd => [f, fd]).catch(() => [f, null])));
