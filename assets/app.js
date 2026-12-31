@@ -1529,7 +1529,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { if (tipFor
 // ---------------------------------------------------------------- navigation, paging, filters
 S.crop = ""; S.vsold = "all"; S.vnamed = "all";
 S.lims = {}; S.limSig = ""; S.filtersOpen = false; S.soldOpen = false; S.soldKey = null; S.allOffers = null; S.intro = store.get("rfd.intro", true);
-const NAV_OF = { variety: "dealsBtn", compare: "dealsBtn", board: "dealsBtn", sales: "salesBtn", seeds: "seedsBtn", wagon: "wagonBtn", prices: "histBtn", about: "aboutBtn", updates: "aboutBtn" };
+const NAV_OF = { variety: "dealsBtn", compare: "dealsBtn", board: "dealsBtn", sales: "salesBtn", seeds: "seedsBtn", wagon: "wagonBtn", prices: "moreBtn", about: "moreBtn", updates: "moreBtn" };
 const SUB_OF = {};
 function navState() {
   for (const id of ["dealsBtn", "salesBtn", "seedsBtn", "wagonBtn", "moreBtn", "histBtn", "aboutBtn"]) {
