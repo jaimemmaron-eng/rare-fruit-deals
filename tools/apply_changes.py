@@ -7,7 +7,8 @@ suspicious for review instead of publishing it.
 
     python3 apply_changes.py brief  data.json                 # compact view of one fruit's data to work from
     python3 apply_changes.py apply  data.json changes.json out.json
-    python3 apply_changes.py vendors DATA_DIR [--batch A|B]   # every nursery website across ALL fruits, one block per site
+    python3 apply_changes.py vendors DATA_DIR [--batch A|B] [--fresh-days N]   # every nursery website across ALL fruits, one block per site
+                                                              # (--fresh-days: skip listings checked in the last N days)
     python3 apply_changes.py apply-batch DATA_DIR batch.json OUT_DIR   # apply one run's changes to several fruits at once
     python3 apply_changes.py alerts DATA_DIR watch.json                # tonight's alerts for the owner's watched varieties
     python3 apply_changes.py rotation today [fruit_rules.json]          # tonight's fruit (New York date) for the seller search, with its rules
@@ -394,6 +395,7 @@ def site_of(n):
 
 def batch_of(site): return "AB"[zlib.crc32(site.encode()) % 2]
 
+FRESH_DAYS = 0
 def vendors(dd, want=None):
     data = load_dir(dd); sites = {}
     for fruit, d in data.items():
@@ -410,6 +412,10 @@ def vendors(dd, want=None):
     due, rest = [], []
     for site, s in sorted(sites.items()):
         if want and batch_of(site) != want: continue
+        if FRESH_DAYS:   # leave out listings the daily store check already read in the last FRESH_DAYS days
+            for f in s["fruits"].values(): f["listings"] = [l for l in f["listings"] if age(l.get("last_checked")) >= FRESH_DAYS]
+            s["fruits"] = {k: f for k, f in s["fruits"].items() if f["listings"]}
+            if not s["fruits"]: continue
         ls = [l for f in s["fruits"].values() for l in f["listings"]]
         live = sum(l["status"] == "in_stock" for l in ls)
         oldest = max(age(l.get("last_checked")) for l in ls)
@@ -522,6 +528,7 @@ if __name__ == "__main__":
         print(f"\nWROTE {sys.argv[4]}: {len(r.applied)} applied, {len(r.held)} held, {len(r.rejected)} rejected")
     elif cmd == "vendors":
         want = sys.argv[sys.argv.index("--batch") + 1].upper() if "--batch" in sys.argv else None
+        FRESH_DAYS = int(sys.argv[sys.argv.index("--fresh-days") + 1]) if "--fresh-days" in sys.argv else 0
         vendors(sys.argv[2], want)
     elif cmd == "rotation":   # which fruit tonight's seller search covers: rotation DATE [fruit_rules.json]
         rp = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3].endswith(".json") else os.path.join(os.path.dirname(os.path.abspath(__file__)), "fruit_rules.json")
