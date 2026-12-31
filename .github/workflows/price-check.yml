@@ -1,0 +1,24 @@
+name: Store price check
+# Every morning, reads stock and prices straight from Shopify and WooCommerce nursery shops (tools/check_stores.py),
+# applies them through tools/apply_changes.py (which holds big price moves and mass sell-outs for review),
+# rebuilds the static pages and publishes to main. Shops that don't publish data stay with the twice-weekly check.
+on:
+  schedule:
+    - cron: "23 10 * * *"   # about 5:23 AM in New York
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prerender
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: bash tools/price_check_publish.sh
