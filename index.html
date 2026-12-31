@@ -3182,7 +3182,7 @@ function aboutView() {
   const live = D.all.filter(v => v.inStock).length;
   const runs = fs.map(f => ({ f, r: D.meta[f.id].fd.last_run || {} }));
   return `<div class="wg-head"><div><h1>How it works</h1>
-    <p>FruitHound finds who has a specific named variety in stock and what it costs delivered. Nothing is sold here: you buy from the nursery.</p></div></div>
+    <p>FruitHound finds who has a specific named variety in stock and what it costs delivered. Nothing is sold here: you buy from the nursery. <a href="about/">Who runs FruitHound →</a></p></div></div>
   <div class="about">
     <div class="box"><h3>Three steps</h3><ol>
       <li><b>Pick a fruit or vegetable</b> or search for a variety. Each row shows the lowest delivered price we found.</li>
