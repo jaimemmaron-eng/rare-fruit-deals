@@ -1,20 +1,19 @@
 {
  "fruit": "gooseberry",
- "updated": "2026-12-19",
+ "updated": "2026-12-31",
  "scope": "Named gooseberry cultivars for zone 6b: American (Ribes hirtellum-type), European (R. uva-crispa) and American × European hybrids, plus gooseberry × currant hybrids (jostaberry and similar). Plain currants and unnamed species plants are left out. NJ allows gooseberries into Hunterdon County; only a few Sussex, Passaic and Morris County townships are closed to them.",
  "last_run": {
-  "date": "2026-12-19",
-  "summary": "Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula.",
-  "gaps": [
-   "Old American cultivars (Columbus, Chautauqua, Mountain) not researched tonight; Hedrick's Small Fruits of New York PDF too large to read.",
-   "Further UK heritage names seen at Chris Bowers (Hedgehog, Green Gem, White Eagle, White Lion, Silvia, Lady Delamene) left for a later run.",
-   "Maiherzog is likely May Duke but no source states it; not added as alias."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Restoring Eden: Welcome $14.99. Back in stock at Pixie's Gardens: Pixwell $107.99. Back in stock at Secret Orchard Nursery: Jostaberry (Josta) $14.99. Sold out at Raintree Nursery: Invicta. Sold out at One Green World: Little Ben, Jostaberry (Josta). Sold out at Northeast Edible Fruit Trees: Black Velvet, Captivator, Invicta, Tixia, Hinnonmaki Red, Hinnonmaki Yellow. Sold out at Restoring Eden: Shefford. Sold out at Cornell Farms: Hinnonmaki Yellow. Price changes at Shrubs & Trees Depot: Oregon Champion $49.95 → $29.95. Montana Fruit Trees: Black Velvet now sold out, Captivator now sold out, Hinnonmaki Red now sold out, Invicta now sold out, Jahn's Prairie now sold out, Jeanne now sold out.",
+  "gaps": [],
   "checked": [],
-  "held": [],
-  "notes": [
-   "Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula"
-  ]
+  "held": [
+   "edible-landscaping--invicta: price 7.0 -> 48.0 is a 586% move",
+   "one-green-world--friend: price 14.95 -> 24.95 is a 67% move",
+   "one-green-world--hinnonmaki-red: price 14.95 -> 24.95 is a 67% move",
+   "one-green-world--pixwell: price 14.95 -> 24.95 is a 67% move"
+  ],
+  "notes": []
  },
  "history_log": [
   "Sep 25: gooseberries added to Rare Fruit Deals; seeded from 15 sellers.",
@@ -50,7 +49,8 @@
   "Nov 19: Price changes at Restoring Eden: Hinnonmaki Red $14.99 → $22.99",
   "Nov 25: Catalog deep dive added 15 gooseberry cultivars: Houghton, Downing, Clark, Hinnonmaki Green, Achilles, Careless, Langley Gage, Greenfinch, Martlet, Xenia, Rokula, Rolonda, Jogranda, Rikö, Krasnoslavyansky",
   "Dec 7: Catalog deep dive added 15 gooseberries: English heirlooms (Pax, Lancashire Lad, Keepsake, Crown Bob, Early Sulphur, Golden Drop, Lord Derby, Howard's Lancer, May Duke, London), Fredonia, and Russian cultivars Kolobok, Ural Emerald, Senator and Russian Yellow",
-  "Dec 19: Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula"
+  "Dec 19: Catalog deep dive added 15 gooseberries: Malachite (Mucurines), Komandor, Remarka, Redeva, Rixanta, Risulfa, Larell, Peggy, Reflamba, Hönings Früheste, Broom Girl, Jubilee, Lady Sun, Early Green Haire and Gunner, plus aliases Rote Triumph, Rafzicta and Rocula",
+  "Dec 31: Back in stock at Restoring Eden: Welcome $14.99; Back in stock at Pixie's Gardens: Pixwell $107.99; Back in stock at Secret Orchard Nursery: Jostaberry (Josta) $14.99; Sold out at Raintree Nursery: Invicta; Sold out at One Green World: Little Ben, Jostaberry (Josta); Sold out at Northeast Edible Fruit Trees: Black Velvet, Captivator, Invicta, Tixia, Hinnonmaki Red, Hinnonmaki Yellow; Sold out at Restoring Eden: Shefford; Sold out at Cornell Farms: Hinnonmaki Yellow; Price changes at Shrubs & Trees Depot: Oregon Champion $49.95 → $29.95; Montana Fruit Trees: Black Velvet now sold out, Captivator now sold out, Hinnonmaki Red now sold out, Invicta now sold out, Jahn's Prairie now sold out, Jeanne now sold out"
  ],
  "sources": {
   "directories": [
@@ -213,7 +213,7 @@
    "note": "“All prices include shipping.” Potted plants shipped rooted in soil; add a ship date in the order notes."
   },
   {
-   "id": "double-a",
+   "id": "double-a-vineyards",
    "name": "Double A Vineyards",
    "location": "Fredonia, NY",
    "state": "NY",
@@ -228,7 +228,7 @@
    "note": "Shipping cost isn't published; “other restrictions may apply.”"
   },
   {
-   "id": "nourse",
+   "id": "nourse-farms",
    "name": "Nourse Farms",
    "location": "Whately, MA",
    "state": "MA",
@@ -422,7 +422,7 @@
    "note": "$19.99 flat for 1–5 potted plants; free with 6+."
   },
   {
-   "id": "food-forest",
+   "id": "food-forest-nursery",
    "name": "Food Forest Nursery",
    "location": "Arkansas Ozarks, AR",
    "state": "AR",
@@ -737,7 +737,7 @@
   },
   {
    "id": "buy-shrubs-and-trees",
-   "name": "Buy Shrubs and Trees",
+   "name": "Shrubs & Trees Depot",
    "location": "",
    "state": null,
    "url": "https://www.buyshrubsandtrees.com/gooseberry-plant",
@@ -2509,7 +2509,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/glenndale-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2530,7 +2530,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/leepared-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2551,7 +2551,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/poorman-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2572,7 +2572,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/sabine-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2593,7 +2593,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 5."
    ],
@@ -2621,7 +2621,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/jeanne-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2642,7 +2642,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/jahns-prairie-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2668,7 +2668,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/black-velvet-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2683,13 +2683,13 @@
    "id": "raintree--invicta",
    "variety": "invicta",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 19.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/invicta-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2706,6 +2706,11 @@
      "date": "2026-11-09",
      "price": 19.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.99,
+     "status": "sold_out"
     }
    ],
    "ships": "Bare-root; ships in the bare-root season"
@@ -2720,7 +2725,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/orus-8-goose-x-currant",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2741,7 +2746,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/little-ben-currant",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "1-gallon pot."
    ],
@@ -2763,7 +2768,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/hinnomaki-yellow-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2783,7 +2788,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/tixia-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2803,7 +2808,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/welcome-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2823,7 +2828,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/whitesmith-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2843,7 +2848,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/captivator-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2863,7 +2868,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/hinnomaki-red-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2883,7 +2888,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/giant-jostaberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2903,7 +2908,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/jostaberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2987,7 +2992,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/hinnomaki-red-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Only the 1-gallon size available Sep 25."
    ],
@@ -3009,7 +3014,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/jahns-prairie-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Only the 1-gallon size available Sep 25."
    ],
@@ -3031,7 +3036,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/jeanne-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Only the 1-gallon size available Sep 25."
    ],
@@ -3053,7 +3058,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/black-josta",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3073,7 +3078,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/black-velvet-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3093,7 +3098,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/glenndale-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 2."
    ],
@@ -3140,7 +3145,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/red-josta",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3333,9 +3338,9 @@
    ]
   },
   {
-   "id": "double-a--hinnonmaki-red",
+   "id": "double-a-vineyards--hinnonmaki-red",
    "variety": "hinnonmaki-red",
-   "nursery": "double-a",
+   "nursery": "double-a-vineyards",
    "status": "in_stock",
    "price": 10.0,
    "price_from": false,
@@ -3355,9 +3360,9 @@
    ]
   },
   {
-   "id": "nourse--hinnonmaki-red",
+   "id": "nourse-farms--hinnonmaki-red",
    "variety": "hinnonmaki-red",
-   "nursery": "nourse",
+   "nursery": "nourse-farms",
    "status": "season_closed",
    "price": 13.0,
    "price_from": false,
@@ -3382,9 +3387,9 @@
    ]
   },
   {
-   "id": "nourse--invicta",
+   "id": "nourse-farms--invicta",
    "variety": "invicta",
-   "nursery": "nourse",
+   "nursery": "nourse-farms",
    "status": "season_closed",
    "price": 17.0,
    "price_from": false,
@@ -3409,9 +3414,9 @@
    ]
   },
   {
-   "id": "nourse--tixia",
+   "id": "nourse-farms--tixia",
    "variety": "tixia",
-   "nursery": "nourse",
+   "nursery": "nourse-farms",
    "status": "season_closed",
    "price": 17.0,
    "price_from": false,
@@ -3445,7 +3450,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jahns-prairie-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -3466,13 +3471,13 @@
    "id": "one-green-world--little-ben",
    "variety": "little-ben",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 17.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/little-ben-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked by Oct 8; og:availability instock."
    ],
@@ -3496,6 +3501,11 @@
      "date": "2026-10-08",
      "price": 17.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 17.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -3509,7 +3519,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/selby-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked by Oct 8; og:availability instock."
    ],
@@ -3546,7 +3556,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/amish-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -3569,7 +3579,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/black-velvet-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -3591,7 +3601,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/captivator-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Still sold out (waitlist); price range now $24.95-$29.95, up from $19.95 base."
    ],
@@ -3694,7 +3704,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/hinnomaki-yellow-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked by Oct 8; og:availability instock."
    ],
@@ -3731,7 +3741,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/invicta-white-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -3754,7 +3764,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jeanne-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -3776,7 +3786,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jewel-gooseberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked by Oct 8; og:availability instock."
    ],
@@ -3808,13 +3818,13 @@
    "id": "one-green-world--josta",
    "variety": "josta",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 19.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/black-jostaberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked by Oct 8; og:availability instock."
    ],
@@ -3828,6 +3838,11 @@
      "date": "2026-10-08",
      "price": 19.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.95,
+     "status": "sold_out"
     }
    ],
    "sold_as": "Black Jostaberry"
@@ -3842,7 +3857,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jostine-jostaberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -3869,7 +3884,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/red-jostaberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -4345,7 +4360,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/hinnonmaki-red-gooseberry",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as \"Pre-Order Today!\" with a working Add to Cart button, no sold-out notice."
    ],
@@ -4391,9 +4406,9 @@
    ]
   },
   {
-   "id": "food-forest--josta",
+   "id": "food-forest-nursery--josta",
    "variety": "josta",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 14.95,
    "price_from": false,
@@ -4418,9 +4433,9 @@
    ]
   },
   {
-   "id": "food-forest--pixwell",
+   "id": "food-forest-nursery--pixwell",
    "variety": "pixwell",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 19.95,
    "price_from": false,
@@ -4445,9 +4460,9 @@
    ]
   },
   {
-   "id": "food-forest--captivator",
+   "id": "food-forest-nursery--captivator",
    "variety": "captivator",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 19.95,
    "price_from": false,
@@ -4472,9 +4487,9 @@
    ]
   },
   {
-   "id": "food-forest--hinnonmaki-red",
+   "id": "food-forest-nursery--hinnonmaki-red",
    "variety": "hinnonmaki-red",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "no_ship",
    "price": 19.95,
    "price_from": false,
@@ -4499,16 +4514,16 @@
    ]
   },
   {
-   "id": "food-forest--jeanne",
+   "id": "food-forest-nursery--jeanne",
    "variety": "jeanne",
-   "nursery": "food-forest",
+   "nursery": "food-forest-nursery",
    "status": "sold_out",
    "price": 19.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/jeanne-gooseberry/",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Spring 2027 inventory drops in June."
    ],
@@ -4678,13 +4693,13 @@
    "id": "northeast-edible--black-velvet",
    "variety": "black-velvet",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/gooseberry-plants/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to cart shown on shared product page; ships spring/fall (Nov)"
    ],
@@ -4698,6 +4713,11 @@
      "date": "2026-10-15",
      "price": 25.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "sold_out"
     }
    ],
    "ships": "Spring mid-Mar to early May; later orders ship fall (Nov)"
@@ -4706,13 +4726,13 @@
    "id": "northeast-edible--captivator",
    "variety": "captivator",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/gooseberry-plants/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to cart shown on shared product page; ships spring/fall (Nov)"
    ],
@@ -4726,6 +4746,11 @@
      "date": "2026-10-15",
      "price": 25.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4733,13 +4758,13 @@
    "id": "northeast-edible--invicta",
    "variety": "invicta",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/gooseberry-plants/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to cart shown on shared product page; ships spring/fall (Nov)"
    ],
@@ -4753,6 +4778,11 @@
      "date": "2026-10-15",
      "price": 25.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4760,13 +4790,13 @@
    "id": "northeast-edible--tixia",
    "variety": "tixia",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/gooseberry-plants/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to cart shown on shared product page; ships spring/fall (Nov)"
    ],
@@ -4780,6 +4810,11 @@
      "date": "2026-10-15",
      "price": 25.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4787,13 +4822,13 @@
    "id": "northeast-edible--hinnonmaki-red",
    "variety": "hinnonmaki-red",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/gooseberry-plants/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to cart shown on shared product page; ships spring/fall (Nov)"
    ],
@@ -4807,6 +4842,11 @@
      "date": "2026-10-15",
      "price": 25.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4814,13 +4854,13 @@
    "id": "northeast-edible--hinnonmaki-yellow",
    "variety": "hinnonmaki-yellow",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/gooseberry-plants/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to cart shown on shared product page; ships spring/fall (Nov)"
    ],
@@ -4834,6 +4874,11 @@
      "date": "2026-10-15",
      "price": 25.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4847,7 +4892,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-captivator/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4878,7 +4923,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-hinnomaki-yellow/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4898,7 +4943,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-amish-red/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -4936,7 +4981,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-black-velvet/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -4963,7 +5008,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-friend/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -5022,7 +5067,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-invicta/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock true"
    ],
@@ -5060,7 +5105,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-jahns-prairie/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock true"
    ],
@@ -5099,7 +5144,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-jeanne/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -5126,7 +5171,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-orus-8/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock true"
    ],
@@ -5164,7 +5209,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-pixwell/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -5202,7 +5247,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-poorman/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -5240,7 +5285,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-sabine/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock true"
    ],
@@ -5278,7 +5323,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-selby/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock true"
    ],
@@ -5311,13 +5356,13 @@
    "id": "restoring-eden--shefford",
    "variety": "shefford",
    "nursery": "restoring-eden",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 22.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-shefford/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock true"
    ],
@@ -5341,22 +5386,26 @@
      "date": "2026-10-22",
      "price": 22.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 22.99,
+     "status": "sold_out"
     }
    ],
-   "was_price": null,
-   "on_sale": false
+   "was_price": null
   },
   {
    "id": "restoring-eden--welcome",
    "variety": "welcome",
    "nursery": "restoring-eden",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 14.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/gooseberry-welcome/",
    "first_seen": "2026-09-28",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "WC store API is_in_stock false"
    ],
@@ -5380,6 +5429,11 @@
      "date": "2026-10-22",
      "price": 14.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 14.99,
+     "status": "in_stock"
     }
    ],
    "was_price": null
@@ -5416,7 +5470,7 @@
    "price_confirmed": true,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out for spring 2027."
    ],
@@ -5437,13 +5491,13 @@
    "id": "montana-fruit-trees--black-velvet",
    "variety": "black-velvet",
    "nursery": "montana-fruit-trees",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as a bundle of 2 plants; price and stock not confirmed."
    ],
@@ -5452,6 +5506,11 @@
      "date": "2026-09-29",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": null,
+     "status": "sold_out"
     }
    ]
   },
@@ -5459,13 +5518,13 @@
    "id": "montana-fruit-trees--captivator",
    "variety": "captivator",
    "nursery": "montana-fruit-trees",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as a bundle of 2 plants; price and stock not confirmed."
    ],
@@ -5474,6 +5533,11 @@
      "date": "2026-09-29",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": null,
+     "status": "sold_out"
     }
    ]
   },
@@ -5481,13 +5545,13 @@
    "id": "montana-fruit-trees--hinnonmaki-red",
    "variety": "hinnonmaki-red",
    "nursery": "montana-fruit-trees",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as a bundle of 2 plants; price and stock not confirmed."
    ],
@@ -5496,6 +5560,11 @@
      "date": "2026-09-29",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": null,
+     "status": "sold_out"
     }
    ]
   },
@@ -5503,13 +5572,13 @@
    "id": "montana-fruit-trees--invicta",
    "variety": "invicta",
    "nursery": "montana-fruit-trees",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as a bundle of 2 plants; price and stock not confirmed."
    ],
@@ -5518,6 +5587,11 @@
      "date": "2026-09-29",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": null,
+     "status": "sold_out"
     }
    ]
   },
@@ -5525,13 +5599,13 @@
    "id": "montana-fruit-trees--jahns-prairie",
    "variety": "jahns-prairie",
    "nursery": "montana-fruit-trees",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as a bundle of 2 plants; price and stock not confirmed."
    ],
@@ -5540,6 +5614,11 @@
      "date": "2026-09-29",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": null,
+     "status": "sold_out"
     }
    ]
   },
@@ -5547,13 +5626,13 @@
    "id": "montana-fruit-trees--jeanne",
    "variety": "jeanne",
    "nursery": "montana-fruit-trees",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.montanafruittrees.com/products/pixwell-gooseberry",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as a bundle of 2 plants; price and stock not confirmed."
    ],
@@ -5562,6 +5641,11 @@
      "date": "2026-09-29",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": null,
+     "status": "sold_out"
     }
    ]
   },
@@ -5569,13 +5653,13 @@
    "id": "pixies-gardens--pixwell",
    "variety": "pixwell",
    "nursery": "pixies-gardens",
-   "status": "sold_out",
-   "price": 89.99,
+   "status": "in_stock",
+   "price": 107.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://www.pixiesgardens.com/products/pixwell-gooseberry-for-sale",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "2-gallon $89.99, 3-gallon $99.99; all sizes sold out."
    ],
@@ -5584,9 +5668,14 @@
      "date": "2026-09-29",
      "price": 89.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 107.99,
+     "status": "in_stock"
     }
    ],
-   "was_price": null
+   "was_price": 171.41
   },
   {
    "id": "stark-bros--invicta",
@@ -5721,7 +5810,7 @@
    "price_confirmed": true,
    "url": "https://www.canopynursery.com/products/gooseberry-bare-root",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only in bundles of 25 plants, not as a single plant."
    ],
@@ -5743,7 +5832,7 @@
    "price_confirmed": true,
    "url": "https://www.canopynursery.com/products/gooseberry-bare-root",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only in bundles of 25 plants, not as a single plant."
    ],
@@ -5765,7 +5854,7 @@
    "price_confirmed": true,
    "url": "https://www.canopynursery.com/products/gooseberry-bare-root",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only in bundles of 25 plants, not as a single plant."
    ],
@@ -5787,7 +5876,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/shefford-gooseberry/",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Back in stock as of Oct 9, 2026."
    ],
@@ -5829,7 +5918,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/red-george-gooseberry/",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Still sold out; price range now $24.95-$29.95, up from $19.95."
    ],
@@ -5856,7 +5945,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/siewka-k1-gooseberry/",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -5878,7 +5967,7 @@
    "price_confirmed": true,
    "url": "https://www.slngrow.com/products/black-velvet-gooseberry",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5898,7 +5987,7 @@
    "price_confirmed": true,
    "url": "https://www.slngrow.com/products/captivator-gooseberry",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5918,7 +6007,7 @@
    "price_confirmed": true,
    "url": "https://www.slngrow.com/products/jahn-s-prairie-gooseberry",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Corrected product URL (old slug 404s); in stock $12."
    ],
@@ -5962,7 +6051,7 @@
    "price_confirmed": true,
    "url": "https://plantaddicts.com/jostaberry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold as unnamed Jostaberry; #3 pot (3-gallon), much higher price than other sellers."
    ],
@@ -5985,7 +6074,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/oregon-champ-gooseberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -6036,7 +6125,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/poorman-gooseberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -6058,7 +6147,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/sabine-pink-gooseberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -6081,7 +6170,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/welcome-gooseberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Email-me-when-available list open."
    ],
@@ -6103,7 +6192,7 @@
    "price_confirmed": true,
    "url": "https://plantdetectives.com/products/pixwell-gooseberry",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [
     "2-gallon pot size."
    ],
@@ -6125,7 +6214,7 @@
    "price_confirmed": true,
    "url": "https://migardener.com/collections/gooseberry/products/hinnomaki-red-gooseberry",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6229,7 +6318,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/jostaberry/products/red-jostaberry",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6249,7 +6338,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/orus-8-gooseberry/",
    "first_seen": "2026-10-08",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6284,13 +6373,13 @@
    "id": "secret-orchard--josta",
    "variety": "josta",
    "nursery": "secret-orchard",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 14.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.secretorchardfarms.com/products/jostaberry",
    "first_seen": "2026-10-10",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6307,6 +6396,11 @@
      "date": "2026-11-09",
      "price": 14.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 14.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -6498,12 +6592,12 @@
    "variety": "oregon-champion",
    "nursery": "buy-shrubs-and-trees",
    "status": "in_stock",
-   "price": 49.95,
+   "price": 29.95,
    "price_from": true,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://www.buyshrubsandtrees.com/product-page/oregon-champion-gooseberry",
    "first_seen": "2026-10-16",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page metadata shows InStock; size dropdown shows no options, so $49.95 is the listed starting price"
    ],
@@ -6511,6 +6605,11 @@
     {
      "date": "2026-10-16",
      "price": 49.95,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 29.95,
      "status": "in_stock"
     }
    ],
@@ -6527,7 +6626,7 @@
    "price_confirmed": true,
    "url": "https://www.buyshrubsandtrees.com/product-page/gooseberry-pixwell",
    "first_seen": "2026-10-16",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page metadata shows InStock; size dropdown shows no options, so $49.95 is the listed starting price"
    ],
@@ -6572,13 +6671,13 @@
    "id": "cornell-farms--hinnonmaki-yellow",
    "variety": "hinnonmaki-yellow",
    "nursery": "cornell-farms",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 24.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/gooseberry-hinnomaki-yellow-1gal",
    "first_seen": "2026-11-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page: Low stock - 2 items left",
     "Shipping is case by case; email sales@cornellfarms.com"
@@ -6588,6 +6687,11 @@
      "date": "2026-11-06",
      "price": 24.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 24.99,
+     "status": "sold_out"
     }
    ],
    "sold_as": "1 gal pot"
@@ -6602,7 +6706,7 @@
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/copy-of-gooseberry-little-ben-qrt",
    "first_seen": "2026-11-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Search listing shows Sold Out; 2 gal ($39.99) also sold out"
    ],
@@ -6625,7 +6729,7 @@
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/gooseberry-black-velvet-2-gal",
    "first_seen": "2026-11-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Search listing shows Sold Out"
    ],
@@ -6648,7 +6752,7 @@
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/gooseberry-jahns-prairie-pink-2-5-gal",
    "first_seen": "2026-11-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Search listing shows Sold Out"
    ],
@@ -6671,7 +6775,7 @@
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/gooseberry-selby-gal-purple",
    "first_seen": "2026-11-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Search listing shows Sold Out"
    ],
@@ -6694,7 +6798,7 @@
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/currant-jostaberry-1gal",
    "first_seen": "2026-11-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Search listing shows Sold Out; 2 gal ($19.99) also sold out"
    ],

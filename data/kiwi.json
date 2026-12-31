@@ -1,22 +1,14 @@
 {
  "fruit": "kiwi",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "scope": "Named hardy kiwi cultivars: Actinidia arguta (kiwiberry), A. kolomikta and A. polygama (silver vine), including named male pollinators. Fuzzy kiwi (A. deliciosa: Hayward, Saanichton, Elmwood, Jenny and similar) is left out because it isn't reliably hardy in zone 6b. Most hardy kiwis need a male vine nearby; each variety is tagged female, male or self-fertile.",
  "last_run": {
-  "date": "2026-12-29",
-  "summary": "Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets.",
-  "gaps": [
-   "Skipped Leningradskaya Krupnoplodnaya: may be the same Pavlovsk selection as 'Krupnoplodnaya' already on file",
-   "Skipped Nadezhda and Chempion (sources disagree on species or ripening), Tuzemka and Taezhny Izumrud (seller pages show identical copied data)",
-   "VSTISP's VK cultivar catalogue (vk.ru/@vstisp-aktinidii) could not be fetched; sad-i-ogorod.com was rate-limited by the fetch service for some pages (Priusadebnaya, Prelestnaya not read)",
-   "Italian VIP Green / VIP Red kiwiberries found in one review only; left for a later run",
-   "Skipped the silver vine Abrikosovaya (Kolbasina): named in two sources but neither gives its sex or fruit details"
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at East Hill Tree Farm: Anna $35, Chang Bai $35, Dumbarton Oaks $35, Michigan State $35, Red Beauty $35, September Sun $35, Arctic Beauty $35, Clark $35. Back in stock at Humble Abode Nursery: Anna $25, Geneva 3 $25, Prolific $25, Chang Bai $25, Clark $25. Back in stock at Sarvodaya Farms & Nursery: Ken's Red $60. Back in stock at Planting Justice: Hot Pepper $19, Pavel $17, Vera's Pride $19. Sold out at One Green World: Prolific, USDA Male. Sold out at Blessings Grow Meadows: Anna, Meader. Price changes at Tripple Brook Farm: Prolific $24 → $18, Dumbarton Oaks $24 → $18, Geneva 3 $24 → $18, Meader $24 → $18, Michigan State $24 → $18, Chang Bai $24 → $18, Clark $24 → $18, Opitz $24 → $18 and 5 more. Price changes at Wellspring Gardens: Issai $15.99 → $16.99.",
+  "gaps": [],
   "checked": [],
   "held": [],
-  "notes": [
-   "Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets"
-  ]
+  "notes": []
  },
  "history_log": [
   "Sep 25: seeded from Edible Landscaping, Logee's, Stark Bro's, Raintree, Tripple Brook Farm, One Green World, Ison's, Burnt Ridge and Willis Orchards.",
@@ -53,7 +45,8 @@
   "Nov 23: Catalog: added Dr; Szymanowski, Adam, Vitakola and Bailey's (kolomikta), Weiki and Weiki Male, Bingo, Purpurna Sadowa, Rogow, Scarlet September and Vitikiwi (European arguta), and New Zealand's Hortgem Tahi, Rua and Wha",
   "Dec 5: Added the Russian kolomikta Aromatnaya, four Lithuanian kolomiktas (Landė, Paukštės Šakarva, Laiba, Lankė) and eight Kyiv-bred kiwiberries plus their male pollinator Don-Juan; September Sun now also answers to Sentyabrskaya; Catalog: added Aromatnaya, Landė, Paukštės Šakarva, Laiba, Lankė, Kievskaya Krupnoplodnaya, Kievskaya Gibridnaya, Figurnaya, Lasunka, Perlyna Sadu, Juvileyna, Smaragdova, Originalnaya, Don-Juan",
   "Dec 17: Added 15 kiwiberries and arctic kiwis: Broadmore, Frost, Kokuwa, Super Issai, Super Jumbo, Fresh Jumbo, Red Jumbo, Pink Jumbo, Hortgem Toru, Autumn Sense, Saehan, Daebo, Krasunia, Nadiya, Zagadkova",
-  "Dec 29: Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets"
+  "Dec 29: Added eleven Russian hardy kiwis: the kolomiktas Lakomka, Vafelnaya, Pamyati Kolbasinoy, Koroleva Sada, Nakhodka, Prelestnaya, Universitetskaya and Ella, the kolomikta male Festivalny, and the silver vine Krasna Devitsa with its male Dobry Molodets",
+  "Dec 31: Back in stock at East Hill Tree Farm: Anna $35, Chang Bai $35, Dumbarton Oaks $35, Michigan State $35, Red Beauty $35, September Sun $35, Arctic Beauty $35, Clark $35; Back in stock at Humble Abode Nursery: Anna $25, Geneva 3 $25, Prolific $25, Chang Bai $25, Clark $25; Back in stock at Sarvodaya Farms & Nursery: Ken's Red $60; Back in stock at Planting Justice: Hot Pepper $19, Pavel $17, Vera's Pride $19; Sold out at One Green World: Prolific, USDA Male; Sold out at Blessings Grow Meadows: Anna, Meader; Price changes at Tripple Brook Farm: Prolific $24 → $18, Dumbarton Oaks $24 → $18, Geneva 3 $24 → $18, Meader $24 → $18, Michigan State $24 → $18, Chang Bai $24 → $18, Clark $24 → $18, Opitz $24 → $18 and 5 more; Price changes at Wellspring Gardens: Issai $15.99 → $16.99"
  ],
  "sources": {
   "directories": [
@@ -311,7 +304,7 @@
   },
   {
    "id": "willis-orchards",
-   "name": "Willis Orchards",
+   "name": "Willis Orchard Company",
    "location": "Cartersville, GA",
    "state": "GA",
    "url": "https://www.willisorchards.com/category/kiwi",
@@ -381,7 +374,7 @@
    "note": "Local pickup only in Plainfield, VT — does not ship plants."
   },
   {
-   "id": "northeast-edible-nursery",
+   "id": "northeast-edible",
    "name": "Northeast Edible Nursery",
    "location": "unknown, NJ",
    "state": "NJ",
@@ -423,8 +416,8 @@
    "note": "Sells 'Ogden Point' hardy kiwi only as a female + unnamed male pollinator pair ($39.99/pair); no per-plant price. Free shipping on orders $125+."
   },
   {
-   "id": "cornell-farm",
-   "name": "Cornell Farm",
+   "id": "cornell-farms",
+   "name": "Cornell Farms",
    "location": "Portland, OR",
    "state": "OR",
    "url": "https://cornellfarms.com/products/kiwi-arguta-issai-5gal-actinidia",
@@ -437,7 +430,7 @@
    "note": "Primarily store pickup/local delivery (Portland Metro); mail-order shipping terms not clearly published."
   },
   {
-   "id": "hand-picked-nursery",
+   "id": "handpicked-nursery",
    "name": "Hand Picked Nursery",
    "location": "Benson, NC",
    "state": "NC",
@@ -731,7 +724,7 @@
    ]
   },
   {
-   "id": "scenic-hill-farm",
+   "id": "scenic-hill",
    "name": "Scenic Hill Farm Nursery",
    "location": "Albany, OR",
    "state": "OR",
@@ -744,7 +737,7 @@
    "note": "Site states free shipping to most locations; orders are held when destination temperature is above 89°F or below 20°F. Pot size not listed."
   },
   {
-   "id": "fedco-trees",
+   "id": "fedco",
    "name": "Fedco Trees",
    "location": "Waterville, ME",
    "state": "ME",
@@ -3726,12 +3719,12 @@
    "variety": "prolific",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3739,6 +3732,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3749,12 +3747,12 @@
    "variety": "dumbarton-oaks",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3762,6 +3760,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3772,12 +3775,12 @@
    "variety": "geneva-3",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3785,6 +3788,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3795,12 +3803,12 @@
    "variety": "meader",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3808,6 +3816,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3818,12 +3831,12 @@
    "variety": "michigan-state",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3831,6 +3844,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3841,12 +3859,12 @@
    "variety": "chang-bai",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3854,6 +3872,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3864,12 +3887,12 @@
    "variety": "clark",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3877,6 +3900,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3887,12 +3915,12 @@
    "variety": "opitz",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3900,6 +3928,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3910,12 +3943,12 @@
    "variety": "74-49",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3923,6 +3956,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3933,12 +3971,12 @@
    "variety": "anna",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3946,6 +3984,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3956,12 +3999,12 @@
    "variety": "issai",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3969,6 +4012,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -3979,12 +4027,12 @@
    "variety": "kens-red",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -3992,6 +4040,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -4002,12 +4055,12 @@
    "variety": "fairchild",
    "nursery": "tripple-brook",
    "status": "in_stock",
-   "price": 24.0,
+   "price": 18.0,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-actinidia-arguta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $18–$24 price range for every cultivar; stock per cultivar not shown."
    ],
@@ -4015,6 +4068,11 @@
     {
      "date": "2026-09-25",
      "price": 24.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
      "status": "in_stock"
     }
    ],
@@ -4030,7 +4088,7 @@
    "price_confirmed": false,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-kolomikta-vine-actinidia-kolomikta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $24–$32 price range for every kolomikta; stock per cultivar not shown."
    ],
@@ -4053,7 +4111,7 @@
    "price_confirmed": false,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-kolomikta-vine-actinidia-kolomikta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $24–$32 price range for every kolomikta; stock per cultivar not shown."
    ],
@@ -4076,7 +4134,7 @@
    "price_confirmed": false,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-kolomikta-vine-actinidia-kolomikta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $24–$32 price range for every kolomikta; stock per cultivar not shown."
    ],
@@ -4099,7 +4157,7 @@
    "price_confirmed": false,
    "url": "https://tripplebrookfarm.com/product/hardy-kiwi-fruit-kolomikta-vine-actinidia-kolomikta/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "One $24–$32 price range for every kolomikta; stock per cultivar not shown."
    ],
@@ -4319,7 +4377,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/meader-female-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Waitlist open."
    ],
@@ -4340,13 +4398,13 @@
    "id": "one-green-world--prolific",
    "variety": "prolific",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 19.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/prolific-female-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked by Oct 11, 2026; price range $19.95–$32.95 by pot size."
    ],
@@ -4360,6 +4418,11 @@
      "date": "2026-10-11",
      "price": 19.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -4428,7 +4491,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/michigan-state-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Waitlist open."
    ],
@@ -4455,7 +4518,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/natasha-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Waitlist open."
    ],
@@ -4487,7 +4550,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/rossana-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Waitlist open."
    ],
@@ -4519,7 +4582,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/silver-lining-variegated-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Waitlist open."
    ],
@@ -4541,7 +4604,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/tatyana-russian-hardy-kiwi/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Waitlist open."
    ],
@@ -4765,7 +4828,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/issai-hardy-kiwi-female/",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out; Spring 2027 inventory drop opens for signup in June."
    ],
@@ -4787,7 +4850,7 @@
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4808,7 +4871,7 @@
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4829,7 +4892,7 @@
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4844,19 +4907,24 @@
    "id": "east-hill-tree-farm--anna",
    "variety": "anna",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-26",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -4865,13 +4933,13 @@
    "id": "east-hill-tree-farm--chang-bai",
    "variety": "chang-bai",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 10, 2026 (1st-year potted size, the only size this nursery offers for it, is now unavailable)."
    ],
@@ -4890,6 +4958,11 @@
      "date": "2026-10-10",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -4898,19 +4971,24 @@
    "id": "east-hill-tree-farm--dumbarton-oaks",
    "variety": "dumbarton-oaks",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-26",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -4919,19 +4997,24 @@
    "id": "east-hill-tree-farm--michigan-state",
    "variety": "michigan-state",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-26",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -4940,19 +5023,24 @@
    "id": "east-hill-tree-farm--red-beauty",
    "variety": "red-beauty",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-26",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -4961,19 +5049,24 @@
    "id": "east-hill-tree-farm--september-sun",
    "variety": "september-sun",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-26",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -4982,19 +5075,24 @@
    "id": "east-hill-tree-farm--arctic-beauty",
    "variety": "arctic-beauty",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-26",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
@@ -5003,34 +5101,39 @@
    "id": "east-hill-tree-farm--clark",
    "variety": "clark",
    "nursery": "east-hill-tree-farm",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 35.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://easthilltreefarm.com/products/hardy-kiwi-potted-vine",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-27",
      "price": 35.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.0,
+     "status": "in_stock"
     }
    ],
    "ships": "Local pickup only, Plainfield VT"
   },
   {
-   "id": "northeast-edible-nursery--issai",
+   "id": "northeast-edible--issai",
    "variety": "issai",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.northeastediblenursery.com/product/hardy-kiwi-bundle/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only as part of a 4-plant bundle ($50) with Issai, Anna, Geneva and Meader; bundle currently out of stock."
    ],
@@ -5043,16 +5146,16 @@
    ]
   },
   {
-   "id": "northeast-edible-nursery--anna",
+   "id": "northeast-edible--anna",
    "variety": "anna",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.northeastediblenursery.com/product/hardy-kiwi-bundle/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only as part of a 4-plant bundle ($50) with Issai, Anna, Geneva and Meader; bundle currently out of stock."
    ],
@@ -5065,16 +5168,16 @@
    ]
   },
   {
-   "id": "northeast-edible-nursery--geneva",
+   "id": "northeast-edible--geneva",
    "variety": "geneva",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.northeastediblenursery.com/product/hardy-kiwi-bundle/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only as part of a 4-plant bundle ($50) with Issai, Anna, Geneva and Meader; bundle currently out of stock."
    ],
@@ -5087,16 +5190,16 @@
    ]
   },
   {
-   "id": "northeast-edible-nursery--meader",
+   "id": "northeast-edible--meader",
    "variety": "meader",
-   "nursery": "northeast-edible-nursery",
+   "nursery": "northeast-edible",
    "status": "sold_out",
    "price": null,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://www.northeastediblenursery.com/product/hardy-kiwi-bundle/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only as part of a 4-plant bundle ($50) with Issai, Anna, Geneva and Meader; bundle currently out of stock."
    ],
@@ -5118,7 +5221,7 @@
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5142,13 +5245,13 @@
    "id": "humble-abode--anna",
    "variety": "anna",
    "nursery": "humble-abode",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "No longer listed as a purchasable option (removed from the variety dropdown) as of Oct 4."
    ],
@@ -5167,6 +5270,11 @@
      "date": "2026-10-04",
      "price": 25.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -5174,19 +5282,24 @@
    "id": "humble-abode--geneva-3",
    "variety": "geneva-3",
    "nursery": "humble-abode",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-27",
      "price": 25.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -5200,7 +5313,7 @@
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5219,19 +5332,24 @@
    "id": "humble-abode--prolific",
    "variety": "prolific",
    "nursery": "humble-abode",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-27",
      "price": 25.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -5239,19 +5357,24 @@
    "id": "humble-abode--chang-bai",
    "variety": "chang-bai",
    "nursery": "humble-abode",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-27",
      "price": 25.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -5259,19 +5382,24 @@
    "id": "humble-abode--clark",
    "variety": "clark",
    "nursery": "humble-abode",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 25.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://humbleabodenursery.com/product/hardy-kiwi/",
    "first_seen": "2026-09-27",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-27",
      "price": 25.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 25.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -5309,16 +5437,16 @@
    "sold_as": "pair (2 plants)"
   },
   {
-   "id": "cornell-farm--issai",
+   "id": "cornell-farms--issai",
    "variety": "issai",
-   "nursery": "cornell-farm",
+   "nursery": "cornell-farms",
    "status": "in_stock",
    "price": 39.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://cornellfarms.com/products/kiwi-arguta-issai-5gal-actinidia",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Low stock, 2 left."
    ],
@@ -5337,16 +5465,16 @@
    "sold_as": "5-gallon vine"
   },
   {
-   "id": "hand-picked-nursery--issai",
+   "id": "handpicked-nursery--issai",
    "variety": "issai",
-   "nursery": "hand-picked-nursery",
+   "nursery": "handpicked-nursery",
    "status": "sold_out",
    "price": 16.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.handpickednursery.com/products/hardy-kiwi-actinidia-arguta-issai-pre-sale",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Pre-sale listing, sold out as of Oct 5, 2026. Single-plant price now $16.95 (previously $22.95+)."
    ],
@@ -5378,7 +5506,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/andrey-hardy-male-russian-kiwi/",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked as of Oct 8, 2026 — this listing has cycled between in stock and waitlist-only several times since late Sep; check before ordering."
    ],
@@ -5415,7 +5543,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/red-princess-hardy-kiwi/",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "In stock again as of Oct 8, 2026 (at least the fifth flip since Sep 30) — availability has been swinging frequently; check before ordering."
    ],
@@ -5457,17 +5585,22 @@
    "variety": "issai",
    "nursery": "wellspring-gardens",
    "status": "in_stock",
-   "price": 15.99,
+   "price": 16.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://wellspringgardens.com/products/kiwi-actinidia-arguta-issai",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-30",
      "price": 15.99,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 16.99,
      "status": "in_stock"
     }
    ],
@@ -5483,7 +5616,7 @@
    "price_confirmed": true,
    "url": "https://newearthnursery.com/products/kens-red-hardy-kiwi-actinidia-arguta-kens-red",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5503,7 +5636,7 @@
    "price_confirmed": true,
    "url": "https://hirts.com/issai-kiwi-vine-hardy-self-fruitful-female-variety-easy-to-grow-2-5-pot/",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as reduced from $17.99."
    ],
@@ -5515,7 +5648,7 @@
     }
    ],
    "sold_as": "2.5-inch pot",
-   "was_price": 17.99
+   "was_price": null
   },
   {
    "id": "pixies-gardens--issai",
@@ -5527,7 +5660,7 @@
    "price_confirmed": true,
    "url": "https://www.pixiesgardens.com/products/issai-hardy-kiwi-vine-grown-for-its-attractive-foliage-and-edible-grape-sized-fruit",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Both Liner/Starter and 1-gallon sizes sold out."
    ],
@@ -5661,7 +5794,7 @@
    "price_confirmed": true,
    "url": "https://plantingjustice.org/products/cherry-bomb-organic",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [
     "Pre-order; ships when back in stock."
    ],
@@ -5683,7 +5816,7 @@
    "price_confirmed": true,
    "url": "https://plantingjustice.org/products/chico-organic",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [
     "Pre-order; ships when back in stock."
    ],
@@ -5705,7 +5838,7 @@
    "price_confirmed": true,
    "url": "https://plantdetectives.com/products/kens-red-hardy-kiwi",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5752,13 +5885,13 @@
    "id": "blessings-grow-meadows--anna",
    "variety": "anna",
    "nursery": "blessings-grow-meadows",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 8.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://blessingsgrowmeadows.com/products/hardy-kiwi-live-plants-actinidia-arguta-anna-female-meader-male-edible-fruit-vine",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Single starter plants (4\"+) from $9.50; Anna+Meader pair (8\"+) $22, (10\"+) $24."
    ],
@@ -5787,6 +5920,11 @@
      "date": "2026-11-09",
      "price": 8.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 8.0,
+     "status": "sold_out"
     }
    ],
    "sold_as": "mini plants under 4 in from $8; 4 in+ starters $10 (sold out)"
@@ -5795,13 +5933,13 @@
    "id": "blessings-grow-meadows--meader",
    "variety": "meader",
    "nursery": "blessings-grow-meadows",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 8.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://blessingsgrowmeadows.com/products/hardy-kiwi-live-plants-actinidia-arguta-anna-female-meader-male-edible-fruit-vine",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Single starter plants (4\"+) from $9.50; Anna+Meader pair (8\"+) $22, (10\"+) $24."
    ],
@@ -5830,6 +5968,11 @@
      "date": "2026-11-09",
      "price": 8.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 8.0,
+     "status": "sold_out"
     }
    ],
    "sold_as": "mini plants under 4 in from $8; 4 in+ starters $10"
@@ -5838,13 +5981,13 @@
    "id": "sarvodaya-nursery--kens-red",
    "variety": "kens-red",
    "nursery": "sarvodaya-nursery",
-   "status": "sold_out",
-   "price": 40.0,
+   "status": "in_stock",
+   "price": 60.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://sarvodayainstitute.org/products/kiwi-kens-red-hardy",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shippable size sold out; a 5-gallon in-store-only option is available at $60."
    ],
@@ -5853,6 +5996,11 @@
      "date": "2026-10-04",
      "price": 40.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 60.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -6337,7 +6485,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/collections/kiwi-vines/products/kiwi-iissai-hardy-kiwi-potted-vine",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Temporarily unavailable (\"sign up for notification\"). Ships to NJ; excludes HI, AK, PR, GU, VI."
    ],
@@ -6576,7 +6724,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/meader-male-hardy-kiwi/",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as \"Meader Male\"; sold out, waitlist available."
    ],
@@ -6660,16 +6808,16 @@
    ]
   },
   {
-   "id": "scenic-hill-farm--issai",
+   "id": "scenic-hill--issai",
    "variety": "issai",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/issai-kiwi-actinidia-arguta-issai-1",
    "first_seen": "2026-10-14",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows an Add to Cart button; price is for 1 plant with shipping included (2 plants $42.95). Pot size not stated."
    ],
@@ -6682,9 +6830,9 @@
    ]
   },
   {
-   "id": "fedco-trees--michigan-state",
+   "id": "fedco--michigan-state",
    "variety": "michigan-state",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6716,9 +6864,9 @@
    "sold_as": "bare-root, well-rooted vine"
   },
   {
-   "id": "fedco-trees--geneva-3",
+   "id": "fedco--geneva-3",
    "variety": "geneva-3",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6745,9 +6893,9 @@
    "sold_as": "bare-root, well-rooted vine"
   },
   {
-   "id": "fedco-trees--meader",
+   "id": "fedco--meader",
    "variety": "meader",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6774,9 +6922,9 @@
    "sold_as": "bare-root, well-rooted vine"
   },
   {
-   "id": "fedco-trees--anna",
+   "id": "fedco--anna",
    "variety": "anna",
-   "nursery": "fedco-trees",
+   "nursery": "fedco",
    "status": "in_stock",
    "price": 28.9,
    "price_from": false,
@@ -6812,7 +6960,7 @@
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/hardy-kiwi-actinidia-arguta/products/tatyana-russian-conventional",
    "first_seen": "2026-11-04",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6827,13 +6975,13 @@
    "id": "one-green-world--usda-male",
    "variety": "usda-male",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 24.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/usda-male-arctic-beauty-kiwi/",
    "first_seen": "2026-11-17",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows both Add to cart and Email me when available; listed as a fall preorder."
    ],
@@ -6842,6 +6990,11 @@
      "date": "2026-11-17",
      "price": 24.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 24.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Fall preorder",
@@ -6851,13 +7004,13 @@
    "id": "planting-justice--hot-pepper",
    "variety": "hot-pepper",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 17.0,
+   "status": "in_stock",
+   "price": 19.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/products/hot-pepper-conventional",
    "first_seen": "2026-11-17",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [
     "Silver vine (A. polygama), female."
    ],
@@ -6866,6 +7019,11 @@
      "date": "2026-11-17",
      "price": 17.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -6873,13 +7031,13 @@
    "id": "planting-justice--pavel",
    "variety": "pavel",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 15.0,
+   "status": "in_stock",
+   "price": 17.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/products/pavel-conventional",
    "first_seen": "2026-11-17",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [
     "Silver vine (A. polygama), male."
    ],
@@ -6888,6 +7046,11 @@
      "date": "2026-11-17",
      "price": 15.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 17.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -6895,13 +7058,13 @@
    "id": "planting-justice--veras-pride",
    "variety": "veras-pride",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 17.0,
+   "status": "in_stock",
+   "price": 19.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/products/veras-pride-conventional",
    "first_seen": "2026-11-17",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-31",
    "notes": [
     "Silver vine (A. polygama), female."
    ],
@@ -6910,6 +7073,11 @@
      "date": "2026-11-17",
      "price": 17.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.0,
+     "status": "in_stock"
     }
    ]
   },

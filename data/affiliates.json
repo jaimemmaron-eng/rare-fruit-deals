@@ -11,16 +11,6 @@
   }
  },
  "nurseries": {
-  "food-forest": {
-   "network": "own",
-   "params": {
-    "sld": "fruithound"
-   },
-   "active": true,
-   "domains": [
-    "foodforestnursery.com"
-   ]
-  },
   "food-forest-nursery": {
    "network": "own",
    "params": {

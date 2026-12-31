@@ -1,19 +1,16 @@
 {
  "fruit": "chestnut",
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "scope": "Named chestnut cultivars for zone 6b/7a sold as grafted, layered, tissue-culture or self-rooted trees, which come true to name: Chinese, Japanese, European, European × Japanese and complex hybrids, plus the Dunstan line, which is sold only as seedlings and tagged so. Seedlings grown from a named cultivar, unnamed seedlings, horse chestnut (Aesculus) and water chestnut are left out. Prices are for one grafted tree, the 2–4 ft size where a seller offers it. Every chestnut needs a second, pollen-producing tree nearby; pollen-sterile types are tagged.",
  "last_run": {
-  "date": "2026-12-24",
-  "summary": "Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol.",
-  "gaps": [
-   "Myoka, Fowler and Montesol rest on one source (UC Cooperative Extension variety list); Laguépie, Marlhac and Vignols descriptions are thin (FAO catalogue scores without legend).",
-   "Candidates left for later: Long Street, Serr, Regis Montis, Yixian Good Flavor, Royalmark, Pandora (TACF 2021 list), Kuling, Mahogany, Kelsey, Ishizuchi, Rihei, Bisalta #3, Rochester, Scott."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at One Green World: Nevada $59.95. Back in stock at Spencer Creek Nursery: Bouche de Bétizac $40, Gillet $40, Marron Comballe $40, Marrone di Val di Susa $40, Marrone di Chiusa Pesio $40.",
+  "gaps": [],
   "checked": [],
-  "held": [],
-  "notes": [
-   "Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol"
-  ]
+  "held": [
+   "spencer-creek--colossal: price 50 -> 10.0 is a 80% move"
+  ],
+  "notes": []
  },
  "history_log": [
   "Oct 22: New listings at Burnt Ridge Nursery: Belle Épine ($35), Bergantz ($35), Bisalta No. 2 ($35), Bouche de Bétizac ($35), Colossal ($35), Gillet ($35), Judia ($35), Layeroka ($25) and 19 more; New listings at Chestnut Hill Nursery: Dunstan ($35.95); New listings at Stark Bro's Nurseries: Dunstan (sold out), Sleeping Giant (sold out), Gideon (sold out), Mossbarger (sold out); New listings at One Green World: Nevada (sold out), Colossal (sold out); New listings at Raintree Nursery: Colossal (sold out); New listings at Nature Hills Nursery: Dunstan (sold out)",
@@ -26,7 +23,8 @@
   "Nov 11: New listings at Spencer Creek Nursery: Colossal (sold out), Bouche de Bétizac (sold out), Gillet (sold out), Layeroka (sold out), Marron Comballe (sold out), Marrone di Val di Susa (sold out), Marrone di Chiusa Pesio (sold out), Marsol (sold out); Found Spencer Creek Nursery (Oregon), which sells grafted trees of many named chestnuts; Eight are tracked, all out of stock until new orders open; EBB Farms had only seedlings; Nolin River and England's Orchard still block automated reading; New seller Spencer Creek Nursery (OR) added with 8 grafted cultivars (all out of stock)",
   "Nov 30: Catalog added 15 chestnuts: Qing, Peach, Eaton, AU Homestead, Revival, Willamette, Heritage, AU Buck II, AU Gobbler I, Bournette, Bellefer, Maridonne, Black Satin, Jenny and Crane",
   "Dec 12: Catalog deep dive added 15 chestnuts: the USDA releases Nanking, Orrin and Meiling, Henry VIII, Auburn's AU Cropper and AU Leader, Connecticut's Lockwood and Little Giant, Chandler, Emalyn's Purple, Ness, Payne, Yixian Large, Mipung and Black Pearl",
-  "Dec 24: Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol"
+  "Dec 24: Catalog: added Ginyose, Porotan, Bouche Rouge, Marron de Lyon, Laguépie, Marlhac, Vignols, Paragon, Ridgely, Numbo, Myoka, Skookum, Marrone di Marradi, Fowler and Montesol",
+  "Dec 31: Back in stock at One Green World: Nevada $59.95; Back in stock at Spencer Creek Nursery: Bouche de Bétizac $40, Gillet $40, Marron Comballe $40, Marrone di Val di Susa $40, Marrone di Chiusa Pesio $40"
  ],
  "sources": {
   "directories": [
@@ -209,7 +207,7 @@
   },
   {
    "id": "willis-orchards",
-   "name": "Willis Orchards",
+   "name": "Willis Orchard Company",
    "location": "Cartersville, GA",
    "state": "GA",
    "url": "https://willisorchards.com/category/chestnut-trees",
@@ -2576,19 +2574,24 @@
    "id": "one-green-world--nevada",
    "variety": "nevada",
    "nursery": "one-green-world",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/nevada-chestnut/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-22",
      "price": 59.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "grafted, bare-root (on Colossal rootstock)",
@@ -2604,7 +2607,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/colossal-chestnut-tc-tree/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2626,7 +2629,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/colossal-chestnut",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2711,13 +2714,13 @@
    "id": "spencer-creek--bouche-de-betizac",
    "variety": "bouche-de-betizac",
    "nursery": "spencer-creek",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 40,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/bdb-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2726,6 +2729,11 @@
      "date": "2026-11-11",
      "price": 40,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 40,
+     "status": "in_stock"
     }
    ],
    "ships": "Early spring (late Feb on); West/South from November",
@@ -2735,13 +2743,13 @@
    "id": "spencer-creek--gillet",
    "variety": "gillet",
    "nursery": "spencer-creek",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 40,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/gillet-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2750,6 +2758,11 @@
      "date": "2026-11-11",
      "price": 40,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 40,
+     "status": "in_stock"
     }
    ],
    "ships": "Early spring (late Feb on); West/South from November",
@@ -2765,7 +2778,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/layeroka-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2783,13 +2796,13 @@
    "id": "spencer-creek--marron-comballe",
    "variety": "marron-comballe",
    "nursery": "spencer-creek",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 40,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marron-comballe-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2798,6 +2811,11 @@
      "date": "2026-11-11",
      "price": 40,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 40,
+     "status": "in_stock"
     }
    ],
    "ships": "Early spring (late Feb on); West/South from November",
@@ -2807,13 +2825,13 @@
    "id": "spencer-creek--marron-di-val-di-susa",
    "variety": "marron-di-val-di-susa",
    "nursery": "spencer-creek",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 40,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marrone-della-valle-di-susa-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2822,6 +2840,11 @@
      "date": "2026-11-11",
      "price": 40,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 40,
+     "status": "in_stock"
     }
    ],
    "ships": "Early spring (late Feb on); West/South from November",
@@ -2831,13 +2854,13 @@
    "id": "spencer-creek--marron-di-chiusa-pesio",
    "variety": "marron-di-chiusa-pesio",
    "nursery": "spencer-creek",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 40,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marrone-di-chiusa-pesio-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2846,6 +2869,11 @@
      "date": "2026-11-11",
      "price": 40,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 40,
+     "status": "in_stock"
     }
    ],
    "ships": "Early spring (late Feb on); West/South from November",
@@ -2861,7 +2889,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marsol-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-11-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],

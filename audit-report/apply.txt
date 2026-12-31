@@ -1,0 +1,332 @@
+APPLIED  [apple] ~ grow-organic--arkansas-black: sold_out 69.99 -> in_stock 69.99
+APPLIED  [apple] ~ roots-to-fruits--bramleys-seedling: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--campfield: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--chisel-jersey: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--claygate-pearmain: in_stock 41.0 -> in_stock 65.0
+APPLIED  [apple] ~ grow-organic--coxs-orange-pippin: sold_out 64.99 -> in_stock 64.99
+APPLIED  [apple] ~ trees-of-antiquity--darcy-spice: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--dabinett: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--dabinett: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ grow-organic--dolgo: sold_out 69.99 -> in_stock 69.99
+APPLIED  [apple] ~ trees-of-antiquity--eden: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--egremont-russet: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--einshimer: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--ernst-bosch: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ grow-organic--esopus-spitzenburg: sold_out 69.99 -> in_stock 69.99
+APPLIED  [apple] ~ trees-of-antiquity--etters-gold: in_stock 59.95 -> sold_out 59.95
+APPLIED  [apple] ~ trees-of-antiquity--fameuse: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--fireside: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--foxwhelp: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--golden-noble: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--golden-pearmain: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--golden-reinette: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--grenadine: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--grimes-golden: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--grimes-golden: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ roots-to-fruits--harrison: in_stock 41.0 -> in_stock 45.0
+APPLIED  [apple] ~ trees-of-antiquity--hawkeye: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--hewes-virginia-crab: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--hooples-antique-gold: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--hudsons-golden-gem: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--hunt-russet: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--karmijn-de-sonnaville: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--kingston-black: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ grow-organic--liberty: sold_out 69.99 -> in_stock 69.99
+APPLIED  [apple] ~ roots-to-fruits--major: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--michelin: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--monark: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--mountain-rose: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--mountaineer: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--newtown-pippin: in_stock 41.0 -> in_stock 65.0
+APPLIED  [apple] ~ roots-to-fruits--northern-spy: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ roots-to-fruits--northwest-greening: in_stock 25.0 -> in_stock 29.0
+APPLIED  [apple] ~ trees-of-antiquity--opalescent: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ roots-to-fruits--orange-winter: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ trees-of-antiquity--orenco: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--pomme-grise: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ trees-of-antiquity--porters-perfection: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ roots-to-fruits--pound-sweet: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--pumpkin-sweet: in_stock 59.95 -> sold_out 59.95
+APPLIED  [apple] ~ trees-of-antiquity--red-berlepsch: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--red-devil: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--red-gravenstein: in_stock 47.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--red-june: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ roots-to-fruits--red-spy: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--red-winter-pearmain: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--redfield: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--redfield: in_stock 35.0 -> in_stock 47.0
+APPLIED  [apple] ~ roots-to-fruits--rhode-island-greening: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--rome-beauty: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--roxbury-russet: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ roots-to-fruits--rubaiyat: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--rubinette: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ grow-organic--sierra-beauty: sold_out 69.99 -> in_stock 69.99
+APPLIED  [apple] ~ roots-to-fruits--sierra-beauty: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ roots-to-fruits--smokehouse: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ roots-to-fruits--somerset-redstreak: in_stock 41.0 -> in_stock 47.0
+APPLIED  [apple] ~ roots-to-fruits--st-martin: in_stock 41.0 -> in_stock 65.0
+APPLIED  [apple] ~ trees-of-antiquity--stearns: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ roots-to-fruits--stoke-red: in_stock 41.0 -> in_stock 65.0
+APPLIED  [apple] ~ trees-of-antiquity--strawberry-parfait: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ roots-to-fruits--tolman-sweet: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ roots-to-fruits--twenty-ounce: in_stock 41.0 -> in_stock 59.0
+APPLIED  [apple] ~ trees-of-antiquity--waltana: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--wealthy: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ trees-of-antiquity--westfield-seek-no-further: sold_out 58.95 -> in_stock 58.95
+APPLIED  [apple] ~ trees-of-antiquity--white-limbertwig: in_stock 58.95 -> sold_out 58.95
+APPLIED  [apple] ~ food-forest-nursery--arkansas-black: in stock, but NJ is on the nursery's excluded list -> no_ship
+HELD     [apple] roots-to-fruits--akane: price 25.0 -> 59.0 is a 136% move
+HELD     [apple] roots-to-fruits--arkansas-black: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--belle-de-boskoop: price 25.0 -> 65.0 is a 160% move
+HELD     [apple] roots-to-fruits--black-twig: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--brown-snout: price 25.0 -> 59.0 is a 136% move
+HELD     [apple] roots-to-fruits--browns: price 25.0 -> 59.0 is a 136% move
+HELD     [apple] roots-to-fruits--coxs-orange-pippin: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--ellis-bitter: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--elstar: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--esopus-spitzenburg: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--fameuse: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--golden-russet: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--kickapoo-spice: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--king-david: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--milton: price 25.0 -> 59.0 is a 136% move
+HELD     [apple] roots-to-fruits--monarch: price 25.0 -> 45.0 is a 80% move
+HELD     [apple] roots-to-fruits--nova-spy: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--royal-limbertwig: price 25.0 -> 47.0 is a 88% move
+HELD     [apple] roots-to-fruits--wealthy: price 25.0 -> 45.0 is a 80% move
+HELD     [apple] roots-to-fruits--whitney-crab: price 25.0 -> 59.0 is a 136% move
+HELD     [apple] roots-to-fruits--winter-banana: price 25.0 -> 59.0 is a 136% move
+HELD     [apple] roots-to-fruits--yellow-transparent: price 25.0 -> 45.0 is a 80% move
+APPLIED  [asianpear] ~ one-green-world--shinko: in_stock 34.95 -> sold_out 34.95
+APPLIED  [asianpear] ~ one-green-world--shinseiki: in_stock 34.95 -> sold_out 34.95
+APPLIED  [asianpear] ~ one-green-world--juicy-jewel: sold_out 39.95 -> in_stock 39.95
+APPLIED  [asianpear] ~ roots-to-fruits--hosui: in_stock 59.0 -> in_stock 85.0
+APPLIED  [asianpear] ~ hudson-valley-seed--hosui: sold_out 42.95 -> in_stock 42.95
+APPLIED  [asianpear] ~ one-green-world--niitaka: sold_out 39.95 -> in_stock 39.95
+APPLIED  [asianpear] ~ hudson-valley-seed--chojuro: sold_out 42.95 -> in_stock 42.95
+APPLIED  [asianpear] ~ plant-me-green--shinko: unconfirmed 69.95 -> in_stock 69.95
+APPLIED  [asianpear] ~ plant-me-green--shinseiki: unconfirmed 69.95 -> in_stock 69.95
+HELD     [asianpear] plant-me-green--korean-giant: price 39.95 -> 69.95 is a 75% move
+APPLIED  [chestnut] ~ one-green-world--nevada: sold_out 59.95 -> in_stock 59.95
+APPLIED  [chestnut] ~ spencer-creek--bouche-de-betizac: sold_out 40 -> in_stock 40
+APPLIED  [chestnut] ~ spencer-creek--gillet: sold_out 40 -> in_stock 40
+APPLIED  [chestnut] ~ spencer-creek--marron-comballe: sold_out 40 -> in_stock 40
+APPLIED  [chestnut] ~ spencer-creek--marron-di-val-di-susa: sold_out 40 -> in_stock 40
+APPLIED  [chestnut] ~ spencer-creek--marron-di-chiusa-pesio: sold_out 40 -> in_stock 40
+HELD     [chestnut] spencer-creek--colossal: price 50 -> 10.0 is a 80% move
+APPLIED  [cornelian] ~ one-green-world--yellow: in_stock 39.95 -> sold_out 39.95
+APPLIED  [cornelian] ~ cricket-hill--sunrise: sold_out 52 -> in_stock 52
+APPLIED  [cornelian] ~ cricket-hill--juliusz: sold_out 52 -> in_stock 52
+APPLIED  [cornelian] ~ cricket-hill--exotica: sold_out 52 -> in_stock 52
+APPLIED  [cornelian] ~ planting-justice--elegant: sold_out 32.0 -> in_stock 36.0
+APPLIED  [cornelian] ~ planting-justice--pioneer: sold_out 32.0 -> in_stock 36.0
+APPLIED  [cornelian] ~ planting-justice--red-dawn: sold_out 32.0 -> in_stock 36.0
+APPLIED  [cornelian] ~ planting-justice--red-star: sold_out 32.0 -> in_stock 36.0
+APPLIED  [cornelian] ~ planting-justice--sunrise: sold_out 32.0 -> in_stock 36.0
+APPLIED  [cornelian] ~ planting-justice--yellow: sold_out 32.0 -> in_stock 36.0
+APPLIED  [fig] ~ raintree--hardy-chicago: in_stock 30.99 -> sold_out 30.99
+APPLIED  [fig] ~ raintree--little-ruby: in_stock 28.99 -> sold_out 28.99
+APPLIED  [fig] ~ raintree--olympian: in_stock 32.99 -> sold_out 32.99
+APPLIED  [fig] ~ raintree--brown-turkey: in_stock 27.99 -> sold_out 27.99
+APPLIED  [fig] ~ raintree--madeleine-des-deux-saisons: in_stock 30.99 -> sold_out 30.99
+APPLIED  [fig] ~ raintree--sultane: in_stock 32.99 -> sold_out 32.99
+APPLIED  [fig] ~ edible-landscaping--violette-de-bordeaux: sold_out 34.0 -> in_stock 34.0
+APPLIED  [fig] ~ one-green-world--hardy-chicago: in_stock 29.95 -> sold_out 29.95
+APPLIED  [fig] ~ one-green-world--blanche-dargenteuil: in_stock 39.95 -> sold_out 39.95
+APPLIED  [fig] ~ one-green-world--atreano: in_stock 29.95 -> sold_out 29.95
+APPLIED  [fig] ~ epic-gardening--hardy-chicago: sold_out 74.95 -> in_stock 74.95
+APPLIED  [fig] ~ gurneys--fignomenal: in_stock 34.99 -> in_stock 44.99
+APPLIED  [fig] ~ gurneys--violette-de-bordeaux: sold_out 44.99 -> in_stock 59.99
+APPLIED  [fig] ~ perfect-plants--hardy-chicago: in_stock 27.99 -> sold_out 27.99
+APPLIED  [fig] ~ perfect-plants--black-mission: sold_out 29.99 -> in_stock 29.99
+HELD     [fig] edible-landscaping--hardy-chicago: price 34.0 -> 7.0 is a 79% move
+APPLIED  [gooseberry] ~ raintree--invicta: in_stock 19.99 -> sold_out 19.99
+APPLIED  [gooseberry] ~ one-green-world--little-ben: in_stock 17.95 -> sold_out 17.95
+APPLIED  [gooseberry] ~ one-green-world--josta: in_stock 19.95 -> sold_out 19.95
+APPLIED  [gooseberry] ~ northeast-edible--black-velvet: in_stock 25.0 -> sold_out 25.0
+APPLIED  [gooseberry] ~ northeast-edible--captivator: in_stock 25.0 -> sold_out 25.0
+APPLIED  [gooseberry] ~ northeast-edible--invicta: in_stock 25.0 -> sold_out 25.0
+APPLIED  [gooseberry] ~ northeast-edible--tixia: in_stock 25.0 -> sold_out 25.0
+APPLIED  [gooseberry] ~ northeast-edible--hinnonmaki-red: in_stock 25.0 -> sold_out 25.0
+APPLIED  [gooseberry] ~ northeast-edible--hinnonmaki-yellow: in_stock 25.0 -> sold_out 25.0
+APPLIED  [gooseberry] ~ restoring-eden--shefford: in_stock 22.99 -> sold_out 22.99
+APPLIED  [gooseberry] ~ restoring-eden--welcome: sold_out 14.99 -> in_stock 14.99
+APPLIED  [gooseberry] ~ montana-fruit-trees--black-velvet: unconfirmed None -> sold_out None
+APPLIED  [gooseberry] ~ montana-fruit-trees--captivator: unconfirmed None -> sold_out None
+APPLIED  [gooseberry] ~ montana-fruit-trees--hinnonmaki-red: unconfirmed None -> sold_out None
+APPLIED  [gooseberry] ~ montana-fruit-trees--invicta: unconfirmed None -> sold_out None
+APPLIED  [gooseberry] ~ montana-fruit-trees--jahns-prairie: unconfirmed None -> sold_out None
+APPLIED  [gooseberry] ~ montana-fruit-trees--jeanne: unconfirmed None -> sold_out None
+APPLIED  [gooseberry] ~ pixies-gardens--pixwell: sold_out 89.99 -> in_stock 107.99
+APPLIED  [gooseberry] ~ secret-orchard--josta: sold_out 14.99 -> in_stock 14.99
+APPLIED  [gooseberry] ~ buy-shrubs-and-trees--oregon-champion: in_stock 49.95 -> in_stock 29.95
+APPLIED  [gooseberry] ~ cornell-farms--hinnonmaki-yellow: in_stock 24.99 -> sold_out 24.99
+HELD     [gooseberry] edible-landscaping--invicta: price 7.0 -> 48.0 is a 586% move
+HELD     [gooseberry] one-green-world--friend: price 14.95 -> 24.95 is a 67% move
+HELD     [gooseberry] one-green-world--hinnonmaki-red: price 14.95 -> 24.95 is a 67% move
+HELD     [gooseberry] one-green-world--pixwell: price 14.95 -> 24.95 is a 67% move
+APPLIED  [grape] ~ double-a-vineyards--concord-seedless: in_stock 12.75 -> sold_out 12.75
+APPLIED  [grape] ~ double-a-vineyards--delaware: in_stock 12.75 -> sold_out 12.75
+APPLIED  [grape] ~ one-green-world--valiant: in_stock 14.95 -> in_stock 19.95
+APPLIED  [grape] ~ one-green-world--marquis: in_stock 22.95 -> in_stock 24.95
+APPLIED  [grape] ~ one-green-world--jupiter: in_stock 14.95 -> sold_out 14.95
+APPLIED  [grape] ~ one-green-world--venus: in_stock 14.95 -> sold_out 14.95
+APPLIED  [grape] ~ roots-to-fruits--somerset-seedless: sold_out 25.0 -> in_stock 25.0
+APPLIED  [grape] ~ roots-to-fruits--marquette: sold_out 25.0 -> in_stock 25.0
+APPLIED  [grape] ~ maya-gardens--concord: sold_out 69.99 -> in_stock 69.99
+APPLIED  [grape] ~ maya-gardens--niagara: sold_out 69.99 -> in_stock 69.99
+HELD     [grape] one-green-world--canadice: price 14.95 -> 29.95 is a 100% move
+HELD     [grape] one-green-world--himrod: price 15.95 -> 29.95 is a 88% move
+HELD     [grape] one-green-world--neptune: price 14.95 -> 24.95 is a 67% move
+HELD     [grape] tn-nursery--concord: price 19.0 -> 70.99 is a 274% move
+HELD     [grape] tn-nursery--catawba: price 19.0 -> 70.99 is a 274% move
+HELD     [grape] tn-nursery--fredonia: price 19.0 -> 70.99 is a 274% move
+HELD     [grape] tn-nursery--niagara: price 19.0 -> 70.99 is a 274% move
+APPLIED  [honeyberry] ~ one-green-world--aurora: in_stock 24.95 -> sold_out 24.95
+APPLIED  [honeyberry] ~ one-green-world--berry-blue: sold_out 24.95 -> in_stock 24.95
+APPLIED  [honeyberry] ~ one-green-world--pirika: in_stock 24.95 -> sold_out 24.95
+APPLIED  [honeyberry] ~ weaver-family-farms--aurora: in_stock 39.99 -> sold_out 39.99
+APPLIED  [honeyberry] ~ weaver-family-farms--tundra: in_stock 39.99 -> sold_out 39.99
+APPLIED  [kiwi] ~ tripple-brook--prolific: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--dumbarton-oaks: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--geneva-3: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--meader: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--michigan-state: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--chang-bai: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--clark: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--opitz: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--74-49: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--anna: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--issai: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--kens-red: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ tripple-brook--fairchild: in_stock 24.0 -> in_stock 18.0
+APPLIED  [kiwi] ~ one-green-world--prolific: in_stock 19.95 -> sold_out 19.95
+APPLIED  [kiwi] ~ east-hill-tree-farm--anna: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--chang-bai: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--dumbarton-oaks: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--michigan-state: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--red-beauty: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--september-sun: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--arctic-beauty: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ east-hill-tree-farm--clark: sold_out 35.0 -> in_stock 35.0
+APPLIED  [kiwi] ~ humble-abode--anna: sold_out 25.0 -> in_stock 25.0
+APPLIED  [kiwi] ~ humble-abode--geneva-3: sold_out 25.0 -> in_stock 25.0
+APPLIED  [kiwi] ~ humble-abode--prolific: sold_out 25.0 -> in_stock 25.0
+APPLIED  [kiwi] ~ humble-abode--chang-bai: sold_out 25.0 -> in_stock 25.0
+APPLIED  [kiwi] ~ humble-abode--clark: sold_out 25.0 -> in_stock 25.0
+APPLIED  [kiwi] ~ wellspring-gardens--issai: in_stock 15.99 -> in_stock 16.99
+APPLIED  [kiwi] ~ blessings-grow-meadows--anna: in_stock 8.0 -> sold_out 8.0
+APPLIED  [kiwi] ~ blessings-grow-meadows--meader: in_stock 8.0 -> sold_out 8.0
+APPLIED  [kiwi] ~ sarvodaya-nursery--kens-red: sold_out 40.0 -> in_stock 60.0
+APPLIED  [kiwi] ~ one-green-world--usda-male: in_stock 24.95 -> sold_out 24.95
+APPLIED  [kiwi] ~ planting-justice--hot-pepper: sold_out 17.0 -> in_stock 19.0
+APPLIED  [kiwi] ~ planting-justice--pavel: sold_out 15.0 -> in_stock 17.0
+APPLIED  [kiwi] ~ planting-justice--veras-pride: sold_out 17.0 -> in_stock 19.0
+APPLIED  [pawpaw] ~ northeast-edible--allegheny: in_stock 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ northeast-edible--ksu-atwood: in_stock 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ northeast-edible--ksu-benson: unconfirmed 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ northeast-edible--potomac: in_stock 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ northeast-edible--shenandoah: in_stock 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ northeast-edible--sunflower: in_stock 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ northeast-edible--susquehanna: in_stock 75.0 -> sold_out 75.0
+APPLIED  [pawpaw] ~ beautiful-beginnings--bennys-favorite: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ rock-bridge-trees--dale: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--green-river-belle: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--jerrys-big-girl: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--kentucky-champion: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--ksu-atwood: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--ksu-benson: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--ksu-chappell: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--ksu-dunnigan: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--ksu-pompers-choice: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--ky-legend-titan: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--lehmans-delight-275-48: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--marias-joy-166-13: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--nyomis-delicious: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--overleese: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--sunflower: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ rock-bridge-trees--tropical-treat: in_stock 89.0 -> sold_out 89.0
+APPLIED  [pawpaw] ~ beautiful-beginnings--green-river-belle: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--honeydew: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--ixl: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--jerrys-big-girl: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--nc-1: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--quaker-delight: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--regulus: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ beautiful-beginnings--valley-east-ve-21: sold_out 59.99 -> in_stock 59.99
+APPLIED  [pawpaw] ~ one-green-world--ksu-atwood: sold_out 32.95 -> in_stock 32.95
+APPLIED  [pawpaw] ~ one-green-world--ksu-benson: in_stock 32.95 -> in_stock 39.95
+APPLIED  [pawpaw] ~ one-green-world--marias-joy-166-13: in_stock 32.95 -> sold_out 32.95
+APPLIED  [pawpaw] ~ territorial-seed--pennsylvania-golden: sold_out 34.95 -> in_stock 34.95
+APPLIED  [pawpaw] ~ restoring-eden--valley-east-ve-21: in_stock 39.99 -> sold_out 39.99
+APPLIED  [pawpaw] ~ one-green-world--valley-east-ve-21: in_stock 39.95 -> sold_out 39.95
+APPLIED  [perennial] ~ one-green-world--sea-kale: in_stock 13.95 -> in_stock 16.95
+APPLIED  [perennial] ~ one-green-world--sunchoke: in_stock 12.95 -> in_stock 17.95
+APPLIED  [perennial] ~ one-green-world--purple-passion-asparagus: in_stock 19.95 -> sold_out 19.95
+APPLIED  [perennial] ~ planting-justice--horseradish: in_stock 8 -> in_stock 9.0
+APPLIED  [perennial] ~ planting-justice--red-welsh-onion: in_stock 9 -> in_stock 10.0
+APPLIED  [perennial] ~ planting-justice--welsh-onion: in_stock 8 -> in_stock 9.0
+APPLIED  [perennial] ~ planting-justice--nettle: in_stock 8 -> in_stock 9.0
+APPLIED  [perennial] ~ planting-justice--mccullars-white-walking-onion: in_stock 10 -> in_stock 11.0
+APPLIED  [perennial] ~ planting-justice--han-chung-garlic-chives: in_stock 10 -> in_stock 11.0
+APPLIED  [perennial] ~ planting-justice--good-king-henry: sold_out 10 -> in_stock 11.0
+APPLIED  [perennial] ~ planting-justice--crosnes: sold_out 9 -> in_stock 10.0
+APPLIED  [perennial] ~ planting-justice--earth-chestnut: sold_out 9 -> in_stock 10.0
+APPLIED  [perennial] ~ strictly-medicinal--skirret: in_stock 13.6 -> sold_out 13.6
+APPLIED  [perennial] ~ strictly-medicinal--lovage-seed: sold_out 5.14 -> in_stock 5.14
+APPLIED  [perennial] ~ efn--turkish-rocket-seed: sold_out 4.0 -> in_stock 4.0
+APPLIED  [perennial] ~ efn--skirret-seed: sold_out 5.0 -> in_stock 5.0
+APPLIED  [perennial] ~ efn--nodding-onion-seed: in_stock 4.0 -> in_stock 4.5
+APPLIED  [perennial] ~ efn--lovage-seed: unconfirmed 3.75 -> sold_out 3.75
+APPLIED  [perennial] ~ efn--patience-dock-seed: sold_out 3.75 -> in_stock 3.75
+APPLIED  [perennial] ~ efn--billington-sea-kale: in_stock 18.0 -> sold_out 18.0
+APPLIED  [perennial] ~ efn--fuki: unconfirmed 12.0 -> in_stock 12.0
+APPLIED  [perennial] ~ truelove-seeds--skirret-seed: in_stock 5.0 -> sold_out 5.0
+APPLIED  [perennial] ~ sow-true-seed--sochan-seed: sold_out 3.95 -> in_stock 3.95
+APPLIED  [perennial] ~ plant-detectives--sochan: in_stock 19.99 -> sold_out 19.99
+HELD     [perennial] strictly-medicinal--nettle: price 13.6 -> 108.8 is a 700% move
+APPLIED  [persimmon] ~ one-green-world--saijo: in_stock 44.95 -> in_stock 69.95
+APPLIED  [persimmon] ~ farm-connection--nikitas-gift: in_stock 49.95 -> sold_out 49.95
+APPLIED  [persimmon] ~ advanced-nursery-growers--nikitas-gift: sold_out 39.0 -> in_stock 42.9
+APPLIED  [persimmon] ~ advanced-nursery-growers--deer-magnet: in_stock 49.0 -> in_stock 53.9
+APPLIED  [persimmon] ~ roots-to-fruits--deer-magnet: sold_out 47.0 -> in_stock 47.0
+APPLIED  [persimmon] ~ beautiful-beginnings--celebrity: in_stock 54.99 -> sold_out 54.99
+APPLIED  [persimmon] ~ beautiful-beginnings--early-jewel: sold_out 54.99 -> in_stock 54.99
+APPLIED  [persimmon] ~ beautiful-beginnings--dec-goliath: sold_out 54.99 -> in_stock 64.99
+APPLIED  [persimmon] ~ beautiful-beginnings--valeene-beauty: sold_out 54.99 -> in_stock 54.99
+APPLIED  [persimmon] ~ blue-hill--tin-cup: in_stock 39.95 -> sold_out 39.95
+APPLIED  [persimmon] ~ blue-hill--szukis: in_stock 39.95 -> sold_out 39.95
+APPLIED  [persimmon] ~ restoring-eden--meader: sold_out 39.99 -> in_stock 39.99
+APPLIED  [persimmon] ~ madison-citrus--prok: unconfirmed 34.99 -> sold_out 34.99
+APPLIED  [persimmon] ~ madison-citrus--zhima-khurma: unconfirmed 34.99 -> sold_out 34.99
+APPLIED  [persimmon] ~ madison-citrus--saijo: unconfirmed 34.99 -> sold_out 34.99
+APPLIED  [persimmon] ~ madison-citrus--kasandra: in_stock 59.99 -> sold_out 59.99
+APPLIED  [persimmon] ~ roots-to-fruits--rosseyanka: unconfirmed 47.0 -> in_stock 47.0
+APPLIED  [persimmon] ~ roots-to-fruits--prok: unconfirmed 47.0 -> in_stock 47.0
+APPLIED  [persimmon] ~ roots-to-fruits--meader: unconfirmed 47.0 -> in_stock 47.0
+APPLIED  [persimmon] ~ roots-to-fruits--early-golden: unconfirmed 47.0 -> in_stock 47.0
+APPLIED  [persimmon] ~ roots-to-fruits--deer-candy: unconfirmed 47.0 -> in_stock 47.0
+HELD     [persimmon] madison-citrus--nikitas-gift: price 34.99 -> 64.99 is a 86% move
+HELD     [persimmon] perfect-plants--saijo: price 49.95 -> 104.95 is a 110% move
+HELD     [persimmon] madison-citrus--sosnovskaya: price 34.99 -> 64.99 is a 86% move
+APPLIED  [raspberry] ~ greenwood--cumberland: sold_out 9.95 -> in_stock 9.95
+APPLIED  [raspberry] ~ isons--royalty: sold_out None -> in_stock 8.95
+APPLIED  [raspberry] ~ johnnys-seeds--royalty: unconfirmed None -> in_stock 72.45
+APPLIED  [raspberry] ~ waysidegardens--royalty: sold_out 35.95 -> in_stock 42.95
+
+STORY (tonight so far, per fruit):
+Apple: Back in stock at Grow Organic (Peaceful Valley): Arkansas Black $69.99, Cox's Orange Pippin $64.99, Dolgo $69.99, Esopus Spitzenburg $69.99, Liberty $69.99, Sierra Beauty $69.99; Back in stock at Trees of Antiquity: Campfield $58.95, D'Arcy Spice $58.95, Eden $58.95, Ernst Bosch $58.95, Fameuse $58.95, Fireside $58.95, Golden Pearmain $58.95, Grenadine $58.95 and 14 more; Sold out at Trees of Antiquity: Chisel Jersey, Dabinett, Egremont Russet, Etter's Gold, Foxwhelp, Golden Noble, Golden Reinette, Grimes Golden and 13 more; Price changes at Roots to Fruits Nursery: Bramley's Seedling $41 → $59, Claygate Pearmain $41 → $65, Dabinett $41 → $47, Einshimer $41 → $59, Grimes Golden $41 → $47, Harrison $41 → $45, Kingston Black $41 → $47, Major $41 → $59 and 19 more
+Asianpear: Back in stock at One Green World: Juicy Jewel $39.95, Niitaka $39.95; Back in stock at Hudson Valley Seed Company: Hosui $42.95, Chojuro $42.95; Back in stock at Plant Me Green: Shinko $69.95, Shinseiki $69.95; Sold out at One Green World: Shinko, Shinseiki; Price changes at Roots to Fruits Nursery: Hosui $59 → $85
+Chestnut: Back in stock at One Green World: Nevada $59.95; Back in stock at Spencer Creek Nursery: Bouche de Bétizac $40, Gillet $40, Marron Comballe $40, Marrone di Val di Susa $40, Marrone di Chiusa Pesio $40
+Cornelian: Back in stock at Cricket Hill Garden: Sunrise $52, Juliusz $52, Exotica $52; Back in stock at Planting Justice: Elegant $36, Pioneer $36, Red Dawn $36, Red Star $36, Sunrise $36, Yellow $36; Sold out at One Green World: Yellow
+Fig: Back in stock at Edible Landscaping: Violette de Bordeaux $34; Back in stock at Epic Gardening: Chicago Hardy $74.95; Back in stock at Gurney's: Violette de Bordeaux $59.99; Back in stock at Perfect Plants Nursery: Black Mission $29.99; Sold out at Raintree Nursery: Chicago Hardy, Little Ruby, Olympian, Brown Turkey, Madeleine des Deux Saisons, Sultane; Sold out at One Green World: Chicago Hardy, Blanche d'Argenteuil, Atreano; Sold out at Perfect Plants Nursery: Chicago Hardy; Price changes at Gurney's: Fignomenal $34.99 → $44.99
+Gooseberry: Back in stock at Restoring Eden: Welcome $14.99; Back in stock at Pixie's Gardens: Pixwell $107.99; Back in stock at Secret Orchard Nursery: Jostaberry (Josta) $14.99; Sold out at Raintree Nursery: Invicta; Sold out at One Green World: Little Ben, Jostaberry (Josta); Sold out at Northeast Edible Fruit Trees: Black Velvet, Captivator, Invicta, Tixia, Hinnonmaki Red, Hinnonmaki Yellow; Sold out at Restoring Eden: Shefford; Sold out at Cornell Farms: Hinnonmaki Yellow; Price changes at Shrubs & Trees Depot: Oregon Champion $49.95 → $29.95; Montana Fruit Trees: Black Velvet now sold out, Captivator now sold out, Hinnonmaki Red now sold out, Invicta now sold out, Jahn's Prairie now sold out, Jeanne now sold out
+Grape: Back in stock at Roots to Fruits Nursery: Somerset Seedless $25, Marquette $25; Back in stock at Maya Gardens: Concord $69.99, Niagara $69.99; Sold out at Double A Vineyards: Concord Seedless, Delaware; Sold out at One Green World: Jupiter, Venus; Price changes at One Green World: Valiant $14.95 → $19.95, Marquis $22.95 → $24.95
+Honeyberry: Back in stock at One Green World: Berry Blue $24.95; Sold out at One Green World: Aurora, Pirika; Sold out at Weaver Family Farms Nursery: Aurora, Tundra
+Kiwi: Back in stock at East Hill Tree Farm: Anna $35, Chang Bai $35, Dumbarton Oaks $35, Michigan State $35, Red Beauty $35, September Sun $35, Arctic Beauty $35, Clark $35; Back in stock at Humble Abode Nursery: Anna $25, Geneva 3 $25, Prolific $25, Chang Bai $25, Clark $25; Back in stock at Sarvodaya Farms & Nursery: Ken's Red $60; Back in stock at Planting Justice: Hot Pepper $19, Pavel $17, Vera's Pride $19; Sold out at One Green World: Prolific, USDA Male; Sold out at Blessings Grow Meadows: Anna, Meader; Price changes at Tripple Brook Farm: Prolific $24 → $18, Dumbarton Oaks $24 → $18, Geneva 3 $24 → $18, Meader $24 → $18, Michigan State $24 → $18, Chang Bai $24 → $18, Clark $24 → $18, Opitz $24 → $18 and 5 more; Price changes at Wellspring Gardens: Issai $15.99 → $16.99
+Pawpaw: Back in stock at Beautiful Beginnings Nursery: Benny's Favorite $59.99, Green River Belle $59.99, Honeydew $59.99, IXL $59.99, Jerry's Big Girl $59.99, NC-1 $59.99, Quaker Delight $59.99, Regulus $59.99 and 1 more; Back in stock at One Green World: KSU Atwood $32.95; Back in stock at Territorial Seed Company: Pennsylvania Golden $34.95; Sold out at Northeast Edible Nursery: Allegheny, KSU Atwood, Potomac, Shenandoah, Sunflower, Susquehanna; Sold out at Rock Bridge Trees: Dale, Green River Belle, Jerry's Big Girl, Kentucky Champion, KSU Atwood, KSU Benson, KSU Chappell, KSU Dunnigan and 8 more; Sold out at One Green World: Maria's Joy (166-13), Valley East (VE-21); Sold out at Restoring Eden: Valley East (VE-21); Price changes at One Green World: KSU Benson $32.95 → $39.95; Northeast Edible Nursery: KSU Benson now sold out
+Perennial: Back in stock at Planting Justice: Good King Henry $11, Crosnes $10, Earth chestnut $10; Back in stock at Strictly Medicinal Seeds: Lovage seeds $5.14; Back in stock at Experimental Farm Network: Turkish rocket seeds $4, Skirret seeds $5, Patience dock seeds $3.75, Fuki $12; Back in stock at Sow True Seed: Sochan seeds $3.95; Sold out at One Green World: Purple Passion asparagus; Sold out at Strictly Medicinal Seeds: Skirret; Sold out at Experimental Farm Network: Billington sea kale; Sold out at Truelove Seeds: Skirret seeds; Sold out at Plant Detectives: Sochan; Price changes at One Green World: Sea kale $13.95 → $16.95, Sunchoke $12.95 → $17.95; Price changes at Planting Justice: Horseradish $8 → $9, Red Welsh onion $9 → $10, Welsh onion $8 → $9, Stinging nettle $8 → $9, McCullar's White walking onion $10 → $11, Han Chung garlic chives $10 → $11; Price changes at Experimental Farm Network: Nodding onion seeds $4 → $4.50; Experimental Farm Network: Lovage seeds now sold out
+Persimmon: Back in stock at Advanced Nursery Growers: Nikita's Gift $42.90; Back in stock at Beautiful Beginnings Nursery: Early Jewel $54.99, DEC Goliath $64.99, Valeene Beauty $54.99; Back in stock at Restoring Eden: Meader $39.99; Back in stock at Roots to Fruits Nursery: Rosseyanka $47, Prok $47, Meader $47, Early Golden $47, Deer Candy $47; Sold out at The Farm Connection: Nikita's Gift; Sold out at Beautiful Beginnings Nursery: Celebrity (U20A); Sold out at Blue Hill Wildlife Nursery: Tin Cup, Szukis; Sold out at Madison Citrus Nursery: Kasandra; Price changes at One Green World: Saijo $44.95 → $69.95; Price changes at Advanced Nursery Growers: Deer Magnet $49 → $53.90; New listings at Roots to Fruits Nursery: Deer Magnet ($47); Madison Citrus Nursery: Prok now sold out, Zhima Khurma (NB-02) now sold out, Saijo now sold out
+Raspberry: Back in stock at Greenwood Nursery: Cumberland $9.95; Back in stock at Ison's Nursery & Vineyard: Royalty $8.95; Back in stock at Johnny's Selected Seeds: Royalty $72.45; Back in stock at Wayside Gardens: Royalty $42.95
+
+WROTE /tmp/out/apple.json, /tmp/out/asianpear.json, /tmp/out/chestnut.json, /tmp/out/cornelian.json, /tmp/out/fig.json, /tmp/out/gooseberry.json, /tmp/out/grape.json, /tmp/out/honeyberry.json, /tmp/out/kiwi.json, /tmp/out/pawpaw.json, /tmp/out/perennial.json, /tmp/out/persimmon.json, /tmp/out/raspberry.json

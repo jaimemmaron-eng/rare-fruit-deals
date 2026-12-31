@@ -1,0 +1,3592 @@
+{
+ "date": "2026-12-31",
+ "hosts": {
+  "fedcoseeds.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 131,
+   "errors": {
+    "too many errors at this shop": 126,
+    "no single matching product": 5
+   }
+  },
+  "www.treesofantiquity.com (shopify)": {
+   "kind": "shopify",
+   "read": 209,
+   "failed": 0,
+   "errors": {}
+  },
+  "raintreenursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 129,
+   "failed": 11,
+   "errors": {
+    "HTTP 404": 11
+   }
+  },
+  "rootstofruitsnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 100,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.groworganic.com (shopify)": {
+   "kind": "shopify",
+   "read": 25,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.foodforestnursery.com (woo)": {
+   "kind": "woo",
+   "read": 12,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.starkbros.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 89,
+   "errors": {
+    "too many errors at this shop": 84,
+    "no single matching product": 5
+   }
+  },
+  "onegreenworld.com (woo)": {
+   "kind": "woo",
+   "read": 139,
+   "failed": 0,
+   "errors": {}
+  },
+  "ediblelandscaping.com (shopify)": {
+   "kind": "shopify",
+   "read": 32,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "www.willisorchards.com (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 16,
+   "errors": {
+    "too many errors at this shop": 11,
+    "HTTP 403": 5
+   }
+  },
+  "bluehillwildlifenursery.com (woo)": {
+   "kind": "woo",
+   "read": 4,
+   "failed": 0,
+   "errors": {}
+  },
+  "sarah.fedcoseeds.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 2,
+   "errors": {
+    "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi": 2
+   }
+  },
+  "www.trees.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 10,
+   "errors": {
+    "HTTP 404": 5,
+    "too many errors at this shop": 5
+   }
+  },
+  "naturehills.com (shopify)": {
+   "kind": "shopify",
+   "read": 4,
+   "failed": 12,
+   "errors": {
+    "too many errors at this shop": 7,
+    "HTTP 404": 5
+   }
+  },
+  "naturehills.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "myperfectplants.com (shopify)": {
+   "kind": "shopify",
+   "read": 16,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.acnursery.com (woo)": {
+   "kind": "woo",
+   "read": 5,
+   "failed": 0,
+   "errors": {}
+  },
+  "restoringeden.co (woo)": {
+   "kind": "woo",
+   "read": 37,
+   "failed": 1,
+   "errors": {
+    "not found": 1
+   }
+  },
+  "www.burntridgenursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 10,
+   "errors": {
+    "HTTP 404": 9,
+    "too many errors at this shop": 1
+   }
+  },
+  "www.grandpasorchard.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.treepeony.com (shopify)": {
+   "kind": "shopify",
+   "read": 26,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.burntridgenursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 39,
+   "errors": {
+    "too many errors at this shop": 34,
+    "no single matching product": 5
+   }
+  },
+  "gurneys.com (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "HTTP 400": 3
+   }
+  },
+  "www.brighterblooms.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "shop.hudsonvalleyseed.com (shopify)": {
+   "kind": "shopify",
+   "read": 2,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.burpee.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "plantmegreen.com (shopify)": {
+   "kind": "shopify",
+   "read": 6,
+   "failed": 0,
+   "errors": {}
+  },
+  "spencercreeknursery.com (woo)": {
+   "kind": "woo",
+   "read": 8,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.brokenarrownursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 5,
+   "errors": {
+    "no single matching product": 5
+   }
+  },
+  "plantingjustice.org (shopify)": {
+   "kind": "shopify",
+   "read": 13,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.jungseed.com (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 400": 1
+   }
+  },
+  "gardenshop.symbiop.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "peacefulheritage.com (shopify)": {
+   "kind": "shopify",
+   "read": 9,
+   "failed": 0,
+   "errors": {}
+  },
+  "shop.arborday.org (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "HTTP 403": 3
+   }
+  },
+  "www.epicgardening.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "scenichillfarmnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 9,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.gurneys.com (shopify)": {
+   "kind": "shopify",
+   "read": 4,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.soonerplantfarm.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 4,
+   "errors": {
+    "HTTP 403": 4
+   }
+  },
+  "doubleavineyards.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 3,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.noursefarms.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "HTTP 404": 3
+   }
+  },
+  "hartmannsplantcompany.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 8,
+   "errors": {
+    "no single matching product": 5,
+    "too many errors at this shop": 3
+   }
+  },
+  "www.twisted-tree.net (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 8,
+   "errors": {
+    "no single matching product": 5,
+    "too many errors at this shop": 3
+   }
+  },
+  "www.northeastediblenursery.com (woo)": {
+   "kind": "woo",
+   "read": 17,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.naturehills.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "HTTP 404": 3
+   }
+  },
+  "www.montanafruittrees.com (shopify)": {
+   "kind": "shopify",
+   "read": 7,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.pixiesgardens.com (shopify)": {
+   "kind": "shopify",
+   "read": 3,
+   "failed": 0,
+   "errors": {}
+  },
+  "bobwellsnursery.com (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 6,
+   "errors": {
+    "HTTP 400": 5,
+    "too many errors at this shop": 1
+   }
+  },
+  "www.canopynursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 3,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.slngrow.com (shopify)": {
+   "kind": "shopify",
+   "read": 4,
+   "failed": 0,
+   "errors": {}
+  },
+  "plantaddicts.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 3,
+   "failed": 0,
+   "errors": {}
+  },
+  "plantdetectives.com (shopify)": {
+   "kind": "shopify",
+   "read": 3,
+   "failed": 0,
+   "errors": {}
+  },
+  "migardener.com (shopify)": {
+   "kind": "shopify",
+   "read": 2,
+   "failed": 0,
+   "errors": {}
+  },
+  "silverrunforestfarm.org (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "no single matching product": 3
+   }
+  },
+  "www.secretorchardfarms.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.buyshrubsandtrees.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 6,
+   "failed": 2,
+   "errors": {
+    "HTTP 404": 2
+   }
+  },
+  "cornellfarms.com (shopify)": {
+   "kind": "shopify",
+   "read": 7,
+   "failed": 0,
+   "errors": {}
+  },
+  "doubleavineyards.com (shopify)": {
+   "kind": "shopify",
+   "read": 39,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.tnnursery.net (shopify)": {
+   "kind": "shopify",
+   "read": 4,
+   "failed": 0,
+   "errors": {}
+  },
+  "mckaynursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 2,
+   "errors": {
+    "no single matching product": 2
+   }
+  },
+  "mayagardensinc.com (shopify)": {
+   "kind": "shopify",
+   "read": 3,
+   "failed": 0,
+   "errors": {}
+  },
+  "honeyberryusa.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 21,
+   "errors": {
+    "too many errors at this shop": 16,
+    "no single matching product": 5
+   }
+  },
+  "www.berriesunlimited.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 22,
+   "errors": {
+    "too many errors at this shop": 17,
+    "no single matching product": 5
+   }
+  },
+  "www.parkseed.com (shopify)": {
+   "kind": "shopify",
+   "read": 4,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.homedepot.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 403": 1
+   }
+  },
+  "www.logees.com (shopify)": {
+   "kind": "shopify",
+   "read": 8,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.indianaberry.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 19,
+   "errors": {
+    "too many errors at this shop": 14,
+    "HTTP 403": 5
+   }
+  },
+  "www.mckaynursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 2,
+   "errors": {
+    "no single matching product": 2
+   }
+  },
+  "weaverfamilyfarmsnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 4,
+   "failed": 0,
+   "errors": {}
+  },
+  "nativefoodsnursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "no single matching product": 3
+   }
+  },
+  "tripplebrookfarm.com (woo)": {
+   "kind": "woo",
+   "read": 17,
+   "failed": 0,
+   "errors": {}
+  },
+  "easthilltreefarm.com (shopify)": {
+   "kind": "shopify",
+   "read": 11,
+   "failed": 0,
+   "errors": {}
+  },
+  "humbleabodenursery.com (woo)": {
+   "kind": "woo",
+   "read": 7,
+   "failed": 0,
+   "errors": {}
+  },
+  "springhillnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 2,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "www.handpickednursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "wellspringgardens.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "newearthnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "hirts.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 1,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "sowexotic.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 402": 1
+   }
+  },
+  "classygroundcovers.com (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 2,
+   "errors": {
+    "HTTP 404": 2
+   }
+  },
+  "blessingsgrowmeadows.com (shopify)": {
+   "kind": "shopify",
+   "read": 3,
+   "failed": 0,
+   "errors": {}
+  },
+  "sarvodayainstitute.org (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "romencegardens.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "www.honeyberryusa.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "no single matching product": 3
+   }
+  },
+  "brokenarrownursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.folkrockfarm.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 3,
+   "errors": {
+    "no single matching product": 3
+   }
+  },
+  "www.tytyga.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 7,
+   "errors": {
+    "no single matching product": 5,
+    "too many errors at this shop": 2
+   }
+  },
+  "beautifulbeginningsnursery.com (woo)": {
+   "kind": "woo",
+   "read": 20,
+   "failed": 1,
+   "errors": {
+    "no price": 1
+   }
+  },
+  "rockbridgetrees.com (woo)": {
+   "kind": "woo",
+   "read": 17,
+   "failed": 0,
+   "errors": {}
+  },
+  "perrypawpaws.com (woo)": {
+   "kind": "woo",
+   "read": 15,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.catskillnativenursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "sites.google.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 42,
+   "errors": {
+    "too many errors at this shop": 37,
+    "no single matching product": 5
+   }
+  },
+  "beautifulbeginningsnursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 21,
+   "errors": {
+    "too many errors at this shop": 16,
+    "no single matching product": 5
+   }
+  },
+  "treesofjoy.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 5,
+   "errors": {
+    "no single matching product": 5
+   }
+  },
+  "www.perfectcircle.farm (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 11,
+   "errors": {
+    "too many errors at this shop": 6,
+    "no single matching product": 5
+   }
+  },
+  "trustyfarms.square.site (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 7,
+   "errors": {
+    "no single matching product": 5,
+    "too many errors at this shop": 2
+   }
+  },
+  "treeauthority.net (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 4,
+   "errors": {
+    "no single matching product": 4
+   }
+  },
+  "fieldstonenurseryinc.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 4,
+   "errors": {
+    "no single matching product": 4
+   }
+  },
+  "www.pawpawlist.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 36,
+   "errors": {
+    "too many errors at this shop": 25,
+    "no single matching product": 11
+   }
+  },
+  "www.waysidegardens.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 2,
+   "errors": {
+    "no single matching product": 1,
+    "HTTP 404": 1
+   }
+  },
+  "www.bobwellsnursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.whitmanfarms.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.nuttrees.net (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 15,
+   "errors": {
+    "too many errors at this shop": 10,
+    "no single matching product": 5
+   }
+  },
+  "www.greenmammothnursery.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 30,
+   "errors": {
+    "too many errors at this shop": 25,
+    "no single matching product": 5
+   }
+  },
+  "needmoretrees.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "territorialseed.com (shopify)": {
+   "kind": "shopify",
+   "read": 16,
+   "failed": 0,
+   "errors": {}
+  },
+  "treesofjoy.com (woo)": {
+   "kind": "woo",
+   "read": 5,
+   "failed": 0,
+   "errors": {}
+  },
+  "shop.plantingjustice.org (shopify)": {
+   "kind": "shopify",
+   "read": 28,
+   "failed": 0,
+   "errors": {}
+  },
+  "strictlymedicinalseeds.com (woo)": {
+   "kind": "woo",
+   "read": 22,
+   "failed": 0,
+   "errors": {}
+  },
+  "store.experimentalfarmnetwork.org (shopify)": {
+   "kind": "shopify",
+   "read": 16,
+   "failed": 0,
+   "errors": {}
+  },
+  "trueloveseeds.com (shopify)": {
+   "kind": "shopify",
+   "read": 2,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.prairiemoon.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "sowtrueseed.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.cultivariable.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.rareseeds.com (shopify)": {
+   "kind": "shopify",
+   "read": 5,
+   "failed": 0,
+   "errors": {}
+  },
+  "edibleacres.squarespace.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 9,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.johnnyseeds.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 2,
+   "failed": 2,
+   "errors": {
+    "no single matching product": 2
+   }
+  },
+  "madisoncitrusnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 8,
+   "failed": 0,
+   "errors": {}
+  },
+  "interwovenpermaculture.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 4,
+   "errors": {
+    "no single matching product": 4
+   }
+  },
+  "tfcnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 2,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.buypottedplants.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.advancednurserygrowers.com (shopify)": {
+   "kind": "shopify",
+   "read": 2,
+   "failed": 0,
+   "errors": {}
+  },
+  "treepeony.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "bowerandbranch.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "treesofantiquity.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "bambooplants.ca (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no price": 1
+   }
+  },
+  "shop.homesteadgardens.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "www.burpee.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 9,
+   "errors": {
+    "no single matching product": 5,
+    "too many errors at this shop": 4
+   }
+  },
+  "www.greenwoodnursery.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "isons.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "www.hollandbulbfarms.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "soonerplantfarm.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 403": 1
+   }
+  },
+  "www.superseeds.com (shopify)": {
+   "kind": "shopify",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 404": 1
+   }
+  },
+  "www.ufseeds.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "no single matching product": 1
+   }
+  },
+  "www.waysidegardens.com (shopify)": {
+   "kind": "shopify",
+   "read": 1,
+   "failed": 0,
+   "errors": {}
+  },
+  "myperfectplants.com (woo)": {
+   "kind": "woo",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 400": 1
+   }
+  },
+  "web.fedcoseeds.com (jsonld)": {
+   "kind": "jsonld",
+   "read": 0,
+   "failed": 1,
+   "errors": {
+    "HTTP 403": 1
+   }
+  }
+ },
+ "read": 1136,
+ "failed": 672,
+ "changes": [
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--akane",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--arkansas-black",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "grow-organic--arkansas-black",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--belle-de-boskoop",
+   "price": 65.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--black-twig",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--bramleys-seedling",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--brown-snout",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--browns",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--campfield",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--chisel-jersey",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--claygate-pearmain",
+   "price": 65.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "grow-organic--coxs-orange-pippin",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--coxs-orange-pippin",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--darcy-spice",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--dabinett",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--dabinett",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "grow-organic--dolgo",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--eden",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--egremont-russet",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--einshimer",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--ellis-bitter",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--elstar",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--ernst-bosch",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "grow-organic--esopus-spitzenburg",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--esopus-spitzenburg",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--etters-gold",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--fameuse",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--fameuse",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--fireside",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--foxwhelp",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--golden-noble",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--golden-pearmain",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--golden-reinette",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--golden-russet",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--grenadine",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--grimes-golden",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--grimes-golden",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--harrison",
+   "price": 45.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--hawkeye",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--hewes-virginia-crab",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--hooples-antique-gold",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--hudsons-golden-gem",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--hunt-russet",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--karmijn-de-sonnaville",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--kickapoo-spice",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--king-david",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--kingston-black",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "grow-organic--liberty",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--major",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--michelin",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--milton",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--monarch",
+   "price": 45.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--monark",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--mountain-rose",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--mountaineer",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--newtown-pippin",
+   "price": 65.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--northern-spy",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--northwest-greening",
+   "price": 29.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--nova-spy",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--opalescent",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--orange-winter",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--orenco",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--pomme-grise",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--porters-perfection",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--pound-sweet",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--pumpkin-sweet",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--red-berlepsch",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--red-devil",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 47.0
+   },
+   "id": "roots-to-fruits--red-gravenstein",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--red-june",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--red-spy",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--red-winter-pearmain",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--redfield",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 35.0
+   },
+   "id": "roots-to-fruits--redfield",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--rhode-island-greening",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--rome-beauty",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--roxbury-russet",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--royal-limbertwig",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--rubaiyat",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--rubinette",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "grow-organic--sierra-beauty",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--sierra-beauty",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--smokehouse",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--somerset-redstreak",
+   "price": 47.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--st-martin",
+   "price": 65.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--stearns",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--stoke-red",
+   "price": 65.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--strawberry-parfait",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--tolman-sweet",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 41.0
+   },
+   "id": "roots-to-fruits--twenty-ounce",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--waltana",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--wealthy",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--wealthy",
+   "price": 45.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "trees-of-antiquity--westfield-seek-no-further",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "trees-of-antiquity--white-limbertwig",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--whitney-crab",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "status": "sold_out",
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--winter-banana",
+   "status": "in_stock",
+   "price": 59.0
+  },
+  {
+   "fruit": "apple",
+   "before": {
+    "price": 25.0
+   },
+   "id": "roots-to-fruits--yellow-transparent",
+   "price": 45.0
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--shinko",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--shinseiki",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "one-green-world--juicy-jewel",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "price": 59.0
+   },
+   "id": "roots-to-fruits--hosui",
+   "price": 85.0
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "hudson-valley-seed--hosui",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "one-green-world--niitaka",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "hudson-valley-seed--chojuro",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "unconfirmed",
+    "price": 39.95
+   },
+   "id": "plant-me-green--korean-giant",
+   "status": "in_stock",
+   "price": 69.95
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "plant-me-green--shinko",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "asianpear",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "plant-me-green--shinseiki",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "one-green-world--nevada",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out",
+    "price": 50
+   },
+   "id": "spencer-creek--colossal",
+   "status": "in_stock",
+   "price": 10.0
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "spencer-creek--bouche-de-betizac",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "spencer-creek--gillet",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "spencer-creek--marron-comballe",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "spencer-creek--marron-di-val-di-susa",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "chestnut",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "spencer-creek--marron-di-chiusa-pesio",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--yellow",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "cricket-hill--sunrise",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "cricket-hill--juliusz",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "cricket-hill--exotica",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out",
+    "price": 32.0
+   },
+   "id": "planting-justice--elegant",
+   "status": "in_stock",
+   "price": 36.0
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out",
+    "price": 32.0
+   },
+   "id": "planting-justice--pioneer",
+   "status": "in_stock",
+   "price": 36.0
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out",
+    "price": 32.0
+   },
+   "id": "planting-justice--red-dawn",
+   "status": "in_stock",
+   "price": 36.0
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out",
+    "price": 32.0
+   },
+   "id": "planting-justice--red-star",
+   "status": "in_stock",
+   "price": 36.0
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out",
+    "price": 32.0
+   },
+   "id": "planting-justice--sunrise",
+   "status": "in_stock",
+   "price": 36.0
+  },
+  {
+   "fruit": "cornelian",
+   "before": {
+    "status": "sold_out",
+    "price": 32.0
+   },
+   "id": "planting-justice--yellow",
+   "status": "in_stock",
+   "price": 36.0
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--hardy-chicago",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--little-ruby",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--olympian",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--brown-turkey",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--madeleine-des-deux-saisons",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--sultane",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "price": 34.0
+   },
+   "id": "edible-landscaping--hardy-chicago",
+   "price": 7.0
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "edible-landscaping--violette-de-bordeaux",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--hardy-chicago",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--blanche-dargenteuil",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--atreano",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "sold_out",
+    "was_price": null
+   },
+   "id": "epic-gardening--hardy-chicago",
+   "status": "in_stock",
+   "was_price": 99.9
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "price": 34.99
+   },
+   "id": "gurneys--fignomenal",
+   "price": 44.99
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "sold_out",
+    "price": 44.99
+   },
+   "id": "gurneys--violette-de-bordeaux",
+   "status": "in_stock",
+   "price": 59.99
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "perfect-plants--hardy-chicago",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "fig",
+   "before": {
+    "status": "sold_out",
+    "was_price": null
+   },
+   "id": "perfect-plants--black-mission",
+   "status": "in_stock",
+   "was_price": 49.95
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "raintree--invicta",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "sold_out",
+    "price": 7.0
+   },
+   "id": "edible-landscaping--invicta",
+   "status": "in_stock",
+   "price": 48.0
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--little-ben",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "price": 14.95
+   },
+   "id": "one-green-world--friend",
+   "price": 24.95
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "price": 14.95
+   },
+   "id": "one-green-world--hinnonmaki-red",
+   "price": 24.95
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--josta",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--black-velvet",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--captivator",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--invicta",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--tixia",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--hinnonmaki-red",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--hinnonmaki-yellow",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "restoring-eden--shefford",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "restoring-eden--welcome",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "montana-fruit-trees--black-velvet",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "montana-fruit-trees--captivator",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "montana-fruit-trees--hinnonmaki-red",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "montana-fruit-trees--invicta",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "montana-fruit-trees--jahns-prairie",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "montana-fruit-trees--jeanne",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "sold_out",
+    "price": 89.99,
+    "was_price": null
+   },
+   "id": "pixies-gardens--pixwell",
+   "status": "in_stock",
+   "price": 107.99,
+   "was_price": 171.41
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "price": 14.95
+   },
+   "id": "one-green-world--pixwell",
+   "price": 24.95
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "secret-orchard--josta",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "price": 49.95
+   },
+   "id": "buy-shrubs-and-trees--oregon-champion",
+   "price": 29.95
+  },
+  {
+   "fruit": "gooseberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "cornell-farms--hinnonmaki-yellow",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "double-a-vineyards--concord-seedless",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "double-a-vineyards--delaware",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 14.95,
+    "was_price": null
+   },
+   "id": "one-green-world--valiant",
+   "price": 19.95,
+   "was_price": 24.95
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 14.95
+   },
+   "id": "one-green-world--canadice",
+   "price": 29.95
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 15.95
+   },
+   "id": "one-green-world--himrod",
+   "price": 29.95
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 22.95
+   },
+   "id": "one-green-world--marquis",
+   "price": 24.95
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 14.95
+   },
+   "id": "one-green-world--neptune",
+   "price": 24.95
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--jupiter",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--venus",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "roots-to-fruits--somerset-seedless",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "roots-to-fruits--marquette",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 19.0
+   },
+   "id": "tn-nursery--concord",
+   "price": 70.99
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 19.0
+   },
+   "id": "tn-nursery--catawba",
+   "price": 70.99
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 19.0
+   },
+   "id": "tn-nursery--fredonia",
+   "price": 70.99
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "price": 19.0
+   },
+   "id": "tn-nursery--niagara",
+   "price": 70.99
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "maya-gardens--concord",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "grape",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "maya-gardens--niagara",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "honeyberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--aurora",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "honeyberry",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "one-green-world--berry-blue",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "honeyberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--pirika",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "honeyberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "weaver-family-farms--aurora",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "honeyberry",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "weaver-family-farms--tundra",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--prolific",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--dumbarton-oaks",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--geneva-3",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--meader",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--michigan-state",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--chang-bai",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--clark",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--opitz",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--74-49",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--anna",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--issai",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--kens-red",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 24.0
+   },
+   "id": "tripple-brook--fairchild",
+   "price": 18.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--prolific",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--anna",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--chang-bai",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--dumbarton-oaks",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--michigan-state",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--red-beauty",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--september-sun",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--arctic-beauty",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "east-hill-tree-farm--clark",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "humble-abode--anna",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "humble-abode--geneva-3",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "humble-abode--prolific",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "humble-abode--chang-bai",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "humble-abode--clark",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "price": 15.99
+   },
+   "id": "wellspring-gardens--issai",
+   "price": 16.99
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "was_price": 17.99
+   },
+   "id": "hirts-gardens--issai",
+   "was_price": null
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "blessings-grow-meadows--anna",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "blessings-grow-meadows--meader",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out",
+    "price": 40.0
+   },
+   "id": "sarvodaya-nursery--kens-red",
+   "status": "in_stock",
+   "price": 60.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--usda-male",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out",
+    "price": 17.0
+   },
+   "id": "planting-justice--hot-pepper",
+   "status": "in_stock",
+   "price": 19.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out",
+    "price": 15.0
+   },
+   "id": "planting-justice--pavel",
+   "status": "in_stock",
+   "price": 17.0
+  },
+  {
+   "fruit": "kiwi",
+   "before": {
+    "status": "sold_out",
+    "price": 17.0
+   },
+   "id": "planting-justice--veras-pride",
+   "status": "in_stock",
+   "price": 19.0
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--allegheny",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--ksu-atwood",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "northeast-edible--ksu-benson",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--potomac",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--shenandoah",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--sunflower",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "northeast-edible--susquehanna",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--bennys-favorite",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--dale",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--green-river-belle",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--jerrys-big-girl",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--kentucky-champion",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--ksu-atwood",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--ksu-benson",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--ksu-chappell",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--ksu-dunnigan",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--ksu-pompers-choice",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--ky-legend-titan",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--lehmans-delight-275-48",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--marias-joy-166-13",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--nyomis-delicious",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--overleese",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--sunflower",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "rock-bridge-trees--tropical-treat",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--green-river-belle",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--honeydew",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--ixl",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--jerrys-big-girl",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--nc-1",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--quaker-delight",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--regulus",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--valley-east-ve-21",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "one-green-world--ksu-atwood",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "price": 32.95
+   },
+   "id": "one-green-world--ksu-benson",
+   "price": 39.95
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--marias-joy-166-13",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "territorial-seed--pennsylvania-golden",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "restoring-eden--valley-east-ve-21",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "pawpaw",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--valley-east-ve-21",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 13.95
+   },
+   "id": "one-green-world--sea-kale",
+   "price": 16.95
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 12.95,
+    "was_price": null
+   },
+   "id": "one-green-world--sunchoke",
+   "price": 17.95,
+   "was_price": 21.95
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "one-green-world--purple-passion-asparagus",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 8
+   },
+   "id": "planting-justice--horseradish",
+   "price": 9.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 9
+   },
+   "id": "planting-justice--red-welsh-onion",
+   "price": 10.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 8
+   },
+   "id": "planting-justice--welsh-onion",
+   "price": 9.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 8
+   },
+   "id": "planting-justice--nettle",
+   "price": 9.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 10
+   },
+   "id": "planting-justice--mccullars-white-walking-onion",
+   "price": 11.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 10
+   },
+   "id": "planting-justice--han-chung-garlic-chives",
+   "price": 11.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out",
+    "price": 10
+   },
+   "id": "planting-justice--good-king-henry",
+   "status": "in_stock",
+   "price": 11.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out",
+    "price": 9
+   },
+   "id": "planting-justice--crosnes",
+   "status": "in_stock",
+   "price": 10.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out",
+    "price": 9
+   },
+   "id": "planting-justice--earth-chestnut",
+   "status": "in_stock",
+   "price": 10.0
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "strictly-medicinal--skirret",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 13.6
+   },
+   "id": "strictly-medicinal--nettle",
+   "price": 108.8
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "strictly-medicinal--lovage-seed",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "efn--turkish-rocket-seed",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "efn--skirret-seed",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "price": 4.0
+   },
+   "id": "efn--nodding-onion-seed",
+   "price": 4.5
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "efn--lovage-seed",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "efn--patience-dock-seed",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "efn--billington-sea-kale",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "efn--fuki",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "truelove-seeds--skirret-seed",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "sow-true-seed--sochan-seed",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "perennial",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "plant-detectives--sochan",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "price": 44.95
+   },
+   "id": "one-green-world--saijo",
+   "price": 69.95
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out",
+    "price": 34.99
+   },
+   "id": "madison-citrus--nikitas-gift",
+   "status": "in_stock",
+   "price": 64.99
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "farm-connection--nikitas-gift",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out",
+    "price": 39.0
+   },
+   "id": "advanced-nursery-growers--nikitas-gift",
+   "status": "in_stock",
+   "price": 42.9
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "price": 49.0
+   },
+   "id": "advanced-nursery-growers--deer-magnet",
+   "price": 53.9
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out",
+    "was_price": null
+   },
+   "id": "roots-to-fruits--deer-magnet",
+   "status": "in_stock",
+   "was_price": 51.0
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out",
+    "price": 49.95,
+    "was_price": null
+   },
+   "id": "perfect-plants--saijo",
+   "status": "in_stock",
+   "price": 104.95,
+   "was_price": 139.95
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "beautiful-beginnings--celebrity",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--early-jewel",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out",
+    "price": 54.99
+   },
+   "id": "beautiful-beginnings--dec-goliath",
+   "status": "in_stock",
+   "price": 64.99
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "beautiful-beginnings--valeene-beauty",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "blue-hill--tin-cup",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "blue-hill--szukis",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "sold_out"
+   },
+   "id": "restoring-eden--meader",
+   "status": "in_stock"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "madison-citrus--prok",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed",
+    "price": 34.99
+   },
+   "id": "madison-citrus--sosnovskaya",
+   "status": "in_stock",
+   "price": 64.99
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "madison-citrus--zhima-khurma",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed"
+   },
+   "id": "madison-citrus--saijo",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "in_stock"
+   },
+   "id": "madison-citrus--kasandra",
+   "status": "sold_out"
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed",
+    "was_price": null
+   },
+   "id": "roots-to-fruits--rosseyanka",
+   "status": "in_stock",
+   "was_price": 51.0
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed",
+    "was_price": null
+   },
+   "id": "roots-to-fruits--prok",
+   "status": "in_stock",
+   "was_price": 51.0
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed",
+    "was_price": null
+   },
+   "id": "roots-to-fruits--meader",
+   "status": "in_stock",
+   "was_price": 51.0
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed",
+    "was_price": null
+   },
+   "id": "roots-to-fruits--early-golden",
+   "status": "in_stock",
+   "was_price": 51.0
+  },
+  {
+   "fruit": "persimmon",
+   "before": {
+    "status": "unconfirmed",
+    "was_price": null
+   },
+   "id": "roots-to-fruits--deer-candy",
+   "status": "in_stock",
+   "was_price": 51.0
+  },
+  {
+   "fruit": "raspberry",
+   "before": {
+    "status": "sold_out",
+    "was_price": null
+   },
+   "id": "greenwood--cumberland",
+   "status": "in_stock",
+   "was_price": 11.95
+  },
+  {
+   "fruit": "raspberry",
+   "before": {
+    "status": "sold_out",
+    "price": null
+   },
+   "id": "isons--royalty",
+   "status": "in_stock",
+   "price": 8.95
+  },
+  {
+   "fruit": "raspberry",
+   "before": {
+    "status": "unconfirmed",
+    "price": null
+   },
+   "id": "johnnys-seeds--royalty",
+   "status": "in_stock",
+   "price": 72.45
+  },
+  {
+   "fruit": "raspberry",
+   "before": {
+    "status": "sold_out",
+    "price": 35.95
+   },
+   "id": "waysidegardens--royalty",
+   "status": "in_stock",
+   "price": 42.95
+  }
+ ]
+}

@@ -8,10 +8,6 @@
    "t": "unknown",
    "why": "No shipping season published. Ask when they'll ship before ordering."
   },
-  "arborday": {
-   "t": "safe",
-   "why": "Ships at the right planting time for your zone."
-  },
   "beautiful-beginnings": {
    "t": "ask",
    "why": "Ships spring and autumn, not stated by zone; confirm the fall date."
@@ -19,10 +15,6 @@
   "berries-unlimited": {
    "t": "safe",
    "why": "Holds plants for zones 2–7 until spring."
-  },
-  "berryplants": {
-   "t": "safe",
-   "why": "These varieties ship in spring only."
   },
   "blessings-grow-meadows": {
    "t": "unknown",
@@ -56,17 +48,9 @@
    "t": "safe",
    "why": "Connecticut; dormant stock only, spring and fall."
   },
-  "cricket-hill-garden": {
-   "t": "safe",
-   "why": "Connecticut; dormant stock only, spring and fall."
-  },
   "cummins": {
    "t": "safe",
    "why": "Spring only (mid-March)."
-  },
-  "double-a": {
-   "t": "unknown",
-   "why": "Season not published for these plants (their grapes ship spring 2027); confirm."
   },
   "double-a-vineyards": {
    "t": "safe",
@@ -84,23 +68,11 @@
    "t": "safe",
    "why": "Bare-root, spring only, scheduled by hardiness zone."
   },
-  "fedco-trees": {
-   "t": "safe",
-   "why": "Bare-root, spring only, scheduled by hardiness zone."
-  },
-  "food-forest": {
-   "t": "safe",
-   "why": "Bare-root, ships by zone; zone 6b ships ~Mar 22."
-  },
   "food-forest-nursery": {
    "t": "safe",
    "why": "Bare-root, ships by zone in spring."
   },
   "future-forest": {
-   "t": "unknown",
-   "why": "No shipping season published. Ask when they'll ship before ordering."
-  },
-  "handpicked": {
    "t": "unknown",
    "why": "No shipping season published. Ask when they'll ship before ordering."
   },
@@ -145,10 +117,6 @@
    "why": "No shipping season published. Ask when they'll ship before ordering."
   },
   "nature-hills": {
-   "t": "safe",
-   "why": "Follows a zone shipping calendar and holds boxes when the forecast is below 32°F."
-  },
-  "naturehills": {
    "t": "safe",
    "why": "Follows a zone shipping calendar and holds boxes when the forecast is below 32°F."
   },
@@ -204,10 +172,6 @@
    "t": "ask",
    "why": "Ships potted; add the ship date you want in the order notes."
   },
-  "shrubs-trees-depot": {
-   "t": "unknown",
-   "why": "No shipping season published. Ask when they'll ship before ordering."
-  },
   "sowexotic": {
    "t": "risky",
    "why": "Ships year-round with a 30–40 day lead, no zone timing."
@@ -219,10 +183,6 @@
   "stark-bros": {
    "t": "safe",
    "why": "Ships during dormancy, timed to your hardiness zone."
-  },
-  "starkbros": {
-   "t": "safe",
-   "why": "Ships at planting time for your zone."
   },
   "trees-com": {
    "t": "risky",
@@ -236,10 +196,6 @@
    "t": "safe",
    "why": "Ships fall by zone, colder zones first, only while it's safe to plant there."
   },
-  "ty-ty": {
-   "t": "ask",
-   "why": "Georgia, dormant bare-root Dec–May, not timed by zone; ask for a spring date."
-  },
   "tyty": {
    "t": "ask",
    "why": "Georgia, dormant bare-root Dec–May, not timed by zone; ask for a spring date."
@@ -247,10 +203,6 @@
   "wellspring-gardens": {
    "t": "risky",
    "why": "Florida starter plants, no seasonal limits; ships 1–2 days after payment."
-  },
-  "willis": {
-   "t": "ask",
-   "why": "Dormant trees ship from Georgia Dec–Mar; ask for a March date so they don't land on frozen ground."
   },
   "willis-orchards": {
    "t": "ask",
@@ -275,6 +227,22 @@
   "territorial-seed": {
    "t": "unknown",
    "why": "Ship window for plants, crowns and roots is on each product page; check it before ordering."
+  },
+  "berry-plants": {
+   "t": "safe",
+   "why": "These varieties ship in spring only."
+  },
+  "buy-shrubs-and-trees": {
+   "t": "unknown",
+   "why": "No shipping season published. Ask when they'll ship before ordering."
+  },
+  "handpicked-nursery": {
+   "t": "unknown",
+   "why": "No shipping season published. Ask when they'll ship before ordering."
+  },
+  "arbor-day": {
+   "t": "safe",
+   "why": "Ships at the right planting time for your zone."
   }
  }
 }

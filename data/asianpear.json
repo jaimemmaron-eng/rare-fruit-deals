@@ -1,21 +1,16 @@
 {
  "fruit": "asianpear",
- "updated": "2026-12-22",
+ "updated": "2026-12-31",
  "scope": "Named Asian pear cultivars (Pyrus pyrifolia, P. bretschneideri and Asian-type hybrids such as Juicy Jewel) shippable to Annandale, NJ (zone 6b/7a). Trees grafted on callery pear (Pyrus calleryana, invasive in NJ) are left out, and so are Asian × European crosses sold as such (Maxie) and multi-variety combo trees. Most Asian pears need a second variety that blooms at the same time; known bad pairs are Nijisseiki × Kikusui, Shinsui × Kikusui, Hosui × Niitaka and Kosui × Shinsui, and Niitaka can't pollinate others.",
  "last_run": {
-  "date": "2026-12-22",
-  "summary": "Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae. Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui.",
-  "gaps": [
-   "Skin type not documented for Hatsumaru and Narumi in sources opened",
-   "Hwa Hong, Bong Ri, Shinsei, Narumi and Yeongsan Bae rest on a single source each",
-   "Chinese cultivars (Cuiguan, Korla Fragrant, Dangshan Su) not researched tonight"
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at One Green World: Juicy Jewel $39.95, Niitaka $39.95. Back in stock at Hudson Valley Seed Company: Hosui $42.95, Chojuro $42.95. Back in stock at Plant Me Green: Shinko $69.95, Shinseiki $69.95. Sold out at One Green World: Shinko, Shinseiki. Price changes at Roots to Fruits Nursery: Hosui $59 → $85.",
+  "gaps": [],
   "checked": [],
-  "held": [],
-  "notes": [
-   "Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae",
-   "Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui"
-  ]
+  "held": [
+   "plant-me-green--korean-giant: price 39.95 -> 69.95 is a 75% move"
+  ],
+  "notes": []
  },
  "history_log": [
   "Sep 15: Asian pears first tracked alongside hybrid persimmons (Blue Hill, Bob Wells, One Green World, Just Fruits).",
@@ -43,7 +38,8 @@
   "Nov 19: no changes at the 1 nurseries checked",
   "Nov 28: Catalog deep dive added 14 Asian pears: Japanese Akizuki, Nansui, Gold Nijisseiki, Okusankichi, Yakumo, Kumoi, Choju, Shuurei, Syuugyoku and Shinsetsu, and Korean Whangkeumbae, Chuwhangbae, Hwasan and Gamcheonbae",
   "Dec 10: Catalog deep dive added 14 Asian pears: Korean Mansoo, Wonhwang, Sweet Cost and Shingo; Japanese Kanta, Natsushizuku, Oushuu, Hokushin, Hougetsu, Yasato and Ishiiwase; And Pennsylvania-selected Asio 1 (Asaju), Asio 4 (SuSan) and Asio 5",
-  "Dec 22: Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae; Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui"
+  "Dec 22: Added 11 Asian pears: Chikusui, Hakko, Shinsei, Hwa Hong, Bong Ri, Hatsumaru, Rinka, Narumi, Osa Nijisseiki, Osa Gold and Yeongsan Bae; Haeng Soo and Shin Soo (Korean readings) added as aliases of Kosui and Shinsui",
+  "Dec 31: Back in stock at One Green World: Juicy Jewel $39.95, Niitaka $39.95; Back in stock at Hudson Valley Seed Company: Hosui $42.95, Chojuro $42.95; Back in stock at Plant Me Green: Shinko $69.95, Shinseiki $69.95; Sold out at One Green World: Shinko, Shinseiki; Price changes at Roots to Fruits Nursery: Hosui $59 → $85"
  ],
  "sources": {
   "directories": [
@@ -210,8 +206,8 @@
    "note": "Bare-root trees on Betulaefolia; orders open for the January–May 2027 season. Shipping billed at actual UPS Ground cost."
   },
   {
-   "id": "willis",
-   "name": "Willis Orchard Co.",
+   "id": "willis-orchards",
+   "name": "Willis Orchard Company",
    "location": "Georgia",
    "state": "GA",
    "url": "https://www.willisorchards.com/category/asian-pear-trees",
@@ -2229,7 +2225,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/hamese-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2250,7 +2246,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/mishirasu-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2271,7 +2267,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/kikisui-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2293,7 +2289,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/ooharabeni-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2314,7 +2310,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/shinseiki-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2335,7 +2331,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/mount-vernon-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2356,7 +2352,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/tsu-li-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2377,7 +2373,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/kosui-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2398,7 +2394,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/shinsui-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2419,7 +2415,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/chojuro-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2440,7 +2436,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/ichiban-nashi-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2461,7 +2457,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/korean-giant-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2482,7 +2478,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/seuri-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2503,7 +2499,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/yoinashi-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2524,7 +2520,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/atago-a-pear-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2545,7 +2541,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/reddy-robin-a-pear-ohxf87",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2720,7 +2716,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/chojuro-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as available; cheapest size not checked individually."
    ],
@@ -2742,7 +2738,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/daisui-li-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as available; cheapest size not checked individually."
    ],
@@ -2765,7 +2761,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/large-korean-asian-pear/",
    "first_seen": "2026-09-15",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 11; waitlist offered."
    ],
@@ -2798,7 +2794,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/nijisseiki-20th-century-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as available; cheapest size not checked individually."
    ],
@@ -2820,7 +2816,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/raja-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as available; cheapest size not checked individually."
    ],
@@ -2842,7 +2838,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/shin-li-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as available; cheapest size not checked individually."
    ],
@@ -2859,13 +2855,13 @@
    "id": "one-green-world--shinko",
    "variety": "shinko",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 34.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/shinko-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as available; cheapest size not checked individually."
    ],
@@ -2874,6 +2870,11 @@
      "date": "2026-10-04",
      "price": 34.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -2881,13 +2882,13 @@
    "id": "one-green-world--shinseiki",
    "variety": "shinseiki",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 34.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/shinseiki-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "1-gallon; bare-root $39.95."
    ],
@@ -2906,6 +2907,11 @@
      "date": "2026-10-20",
      "price": 34.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -2919,7 +2925,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/hosui-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock as of Oct 5; waitlist offered, fall shipping only."
    ],
@@ -2951,7 +2957,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/tsu-li-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock with waitlist signup as of Oct 7 (product page now loads fully)."
    ],
@@ -2978,7 +2984,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/kikisui-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page now returns 404 for a second check; likely discontinued at One Green World."
    ],
@@ -3015,7 +3021,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/ya-li-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock as of Oct 5; price $39.95-$69.95 by size, waitlist offered."
    ],
@@ -3042,7 +3048,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/ichiban-nashi-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock as of Oct 5; price $39.95-$49.95 by size, waitlist offered."
    ],
@@ -3063,13 +3069,13 @@
    "id": "one-green-world--juicy-jewel",
    "variety": "juicy-jewel",
    "nursery": "one-green-world",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 39.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/juicy-jewel-asian-pear/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock as of Oct 5; price $39.95-$49.95 by size, waitlist offered."
    ],
@@ -3083,6 +3089,11 @@
      "date": "2026-10-05",
      "price": 39.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -3096,7 +3107,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/asian-pear/products/daisui-li-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3116,7 +3127,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/asian-pear/products/guam-chum-korean-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3136,7 +3147,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/asian-pear/products/shin-li-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Showing low stock as of Oct 11."
    ],
@@ -3163,7 +3174,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/asian-pear/products/tennosui-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3178,12 +3189,12 @@
    "variety": "hosui",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 59.0,
+   "price": 85.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/housi",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Hand-select bare-root 6–7 ft on OHxF 97."
    ],
@@ -3191,6 +3202,11 @@
     {
      "date": "2026-10-04",
      "price": 59.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 85.0,
      "status": "in_stock"
     }
    ],
@@ -3206,7 +3222,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/shinseiki-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Only 5G container ($65) available on product page; bare root sizes unavailable"
    ],
@@ -3235,7 +3251,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/shinko-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Hand-select bare-root 5–7 ft."
    ],
@@ -3258,7 +3274,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/chojuro-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Hand-select bare-root 6–7 ft."
    ],
@@ -3281,7 +3297,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/olympic-giant-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Only the 7-gal 7–8 ft container was available."
    ],
@@ -3305,7 +3321,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/reddy-robin-pear",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest available option 3G container $45; bare root field ready $47 and hand select $59 also available"
    ],
@@ -3334,7 +3350,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/atago-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3365,7 +3381,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hosui-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3396,7 +3412,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/nijiseiki-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3417,7 +3433,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/shinko-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3443,7 +3459,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/shinseiki-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3464,7 +3480,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/tsu-li-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed buyable: product page shows an active Add to Cart button, no sold-out notice."
    ],
@@ -3491,7 +3507,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ya-li-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed buyable: product page shows an active Add to Cart button, no sold-out notice."
    ],
@@ -3509,9 +3525,9 @@
    ]
   },
   {
-   "id": "willis--nijisseiki",
+   "id": "willis-orchards--nijisseiki",
    "variety": "nijisseiki",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3533,9 +3549,9 @@
    "sold_as": "20th Century"
   },
   {
-   "id": "willis--chojuro",
+   "id": "willis-orchards--chojuro",
    "variety": "chojuro",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3566,9 +3582,9 @@
    "ships": "Dec 1 2026 - Mar 15 2027"
   },
   {
-   "id": "willis--hosui",
+   "id": "willis-orchards--hosui",
    "variety": "hosui",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3589,9 +3605,9 @@
    "ships": "Dec 1 2026 - Mar 15 2027"
   },
   {
-   "id": "willis--shinko",
+   "id": "willis-orchards--shinko",
    "variety": "shinko",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 39.95,
    "price_from": true,
@@ -3617,9 +3633,9 @@
    "ships": "Ships Dec 2026–Mar 2027"
   },
   {
-   "id": "willis--shinseiki",
+   "id": "willis-orchards--shinseiki",
    "variety": "shinseiki",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 34.95,
    "price_from": true,
@@ -3650,9 +3666,9 @@
    "ships": "Ships 12/01/2026-03/15/2027"
   },
   {
-   "id": "willis--korean-giant",
+   "id": "willis-orchards--korean-giant",
    "variety": "korean-giant",
-   "nursery": "willis",
+   "nursery": "willis-orchards",
    "status": "in_stock",
    "price": 99.95,
    "price_from": false,
@@ -4116,7 +4132,7 @@
    "price_confirmed": true,
    "url": "https://bluehillwildlifenursery.com/product/korean-giant-olympic-pear-large/",
    "first_seen": "2026-09-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "2-year 4–6 ft bare-root; two-tree minimum per order."
    ],
@@ -4254,7 +4270,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/asian-pear-20th-century-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4274,7 +4290,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/asian-pear-shinseiki-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4294,7 +4310,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/asian-pear-hosui-semi-dwarf",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4314,7 +4330,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/chojuro-asian-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4334,7 +4350,7 @@
    "price_confirmed": true,
    "url": "https://naturehills.com/products/shinko-asian-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4398,7 +4414,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/shinseiki-asian-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4418,7 +4434,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/shinko-asian-pear-tree",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4439,7 +4455,7 @@
    "price_confirmed": true,
    "url": "https://www.acnursery.com/product/atago/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -4471,7 +4487,7 @@
    "price_confirmed": true,
    "url": "https://www.acnursery.com/product/hosui/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -4503,7 +4519,7 @@
    "price_confirmed": true,
    "url": "https://www.acnursery.com/product/juicy-jewel-mn121-cltv-ppaf/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -4535,7 +4551,7 @@
    "price_confirmed": true,
    "url": "https://www.acnursery.com/product/kosui/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -4567,7 +4583,7 @@
    "price_confirmed": true,
    "url": "https://www.acnursery.com/product/niitaka/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -4599,7 +4615,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/asian-pear-tree-hosui-2/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock not shown online."
    ],
@@ -4627,7 +4643,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/asian-pear-chojuro/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page has Add to cart; variant-level stock not shown"
    ],
@@ -4740,7 +4756,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/asian-pear-tree-20th-century-2/",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock not shown online."
    ],
@@ -4914,7 +4930,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/asian-pear/products/beijing-white-chinese-pear",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 7 check."
    ],
@@ -4941,7 +4957,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/products/pear-ya-li",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed in stock on collection page Oct 5."
    ],
@@ -4963,7 +4979,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/products/asian-pear-shinsui",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out Oct 5."
    ],
@@ -4985,7 +5001,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/products/asian-pear-kosui",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out Oct 5."
    ],
@@ -5007,7 +5023,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/products/asian-pear-shinko",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out Oct 5."
    ],
@@ -5394,13 +5410,13 @@
    "id": "hudson-valley-seed--hosui",
    "variety": "hosui",
    "nursery": "hudson-valley-seed",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 42.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://shop.hudsonvalleyseed.com/products/hosui-asian-pear-tree",
    "first_seen": "2026-10-19",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Oct 19."
    ],
@@ -5409,6 +5425,11 @@
      "date": "2026-10-19",
      "price": 42.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 42.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Bare-root, 2-yr, 5 ft, OHxF 97, certified organic"
@@ -5423,7 +5444,7 @@
    "price_confirmed": true,
    "url": "https://www.burpee.com/products/pear-asian-hosui-prod003499",
    "first_seen": "2026-10-19",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [
     "Temporarily out of stock Oct 19; email notify offered. Burpee does not ship to AK, CA, CO, HI, ID (NJ not excluded)."
    ],
@@ -5446,7 +5467,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/kosui-asian-pear/",
    "first_seen": "2026-10-29",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Add to cart and also 'Email me when available'; stock count not stated."
    ],
@@ -5473,13 +5494,13 @@
    "id": "one-green-world--niitaka",
    "variety": "niitaka",
    "nursery": "one-green-world",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 39.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/niitaka-asian-pear/",
    "first_seen": "2026-10-29",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Add to cart and also 'Email me when available'; stock count not stated."
    ],
@@ -5493,6 +5514,11 @@
      "date": "2026-11-02",
      "price": 39.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Bare root, on Pyrus betulaefolia; fall shipping"
@@ -5507,7 +5533,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/seuri-asian-pear/",
    "first_seen": "2026-10-29",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Add to cart and also 'Email me when available'; stock count not stated."
    ],
@@ -5529,13 +5555,13 @@
    "id": "hudson-valley-seed--chojuro",
    "variety": "chojuro",
    "nursery": "hudson-valley-seed",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 42.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://shop.hudsonvalleyseed.com/products/chojuro-asian-pear-tree",
    "first_seen": "2026-10-29",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock Oct 29."
    ],
@@ -5544,6 +5570,11 @@
      "date": "2026-10-29",
      "price": 42.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 42.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Bare-root, 2-yr, 5 ft, OHxF 97"
@@ -5580,7 +5611,7 @@
    "price_confirmed": false,
    "url": "https://plantmegreen.com/products/pear-kikusui",
    "first_seen": "2026-11-09",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Sold out; rootstock and grafting not stated."
    ],
@@ -5620,13 +5651,13 @@
    "id": "plant-me-green--shinko",
    "variety": "shinko",
    "nursery": "plant-me-green",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 69.95,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://plantmegreen.com/collections/asian-pear-trees/products/pear-trees-shinko",
    "first_seen": "2026-11-09",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Seen on collection page only; stock and rootstock not stated."
    ],
@@ -5635,6 +5666,11 @@
      "date": "2026-11-09",
      "price": 69.95,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Potted; size options, 'from' price"
@@ -5643,13 +5679,13 @@
    "id": "plant-me-green--shinseiki",
    "variety": "shinseiki",
    "nursery": "plant-me-green",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 69.95,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://plantmegreen.com/products/pear-shinseiki",
    "first_seen": "2026-11-09",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Seen on collection page only; stock and rootstock not stated."
    ],
@@ -5658,6 +5694,11 @@
      "date": "2026-11-09",
      "price": 69.95,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Potted; size options, 'from' price"
@@ -5672,7 +5713,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/yoinashi-asian-pear/",
    "first_seen": "2026-11-09",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Nov 16."
    ],

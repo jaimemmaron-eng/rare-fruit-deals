@@ -1,20 +1,14 @@
 {
  "fruit": "cornelian",
- "updated": "2026-12-21",
+ "updated": "2026-12-31",
  "scope": "Named cornelian cherry (Cornus mas) cultivars grown for fruit, shippable to Annandale, NJ (zone 6b/7a; the species is hardy to zone 4). Unnamed seedlings and ornamental leaf-color forms (Variegata, Tricolor, Aurea, Golden Glory, Saffron Sentinel) are left out. US sellers mostly use trademark names for the Ukrainian cultivars (Pioneer = Lukianivskyi, Sunrise = Marina, Red Star = Vydubetskyi, Yellow = Yantarnyi), so the same tree shows up under both names. Plant two different cultivars for a good crop.",
  "last_run": {
-  "date": "2026-12-21",
-  "summary": "Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz.",
-  "gaps": [
-   "harvester.nas.gov.ua blocked by bot protection (used DOAJ record instead)",
-   "Named but undescribed cultivars skipped: Ak-Zogal, Armudi-Zogal (Azerbaijan), Mriia Shaidarovoi, Sokolyne, Kozerog, Bolgarskyi (Ukraine), Ruzyňský, Ekotišnovský (Czech), Czarny (Poland), Bo 2034 / Bo 20345 (Slovakia)",
-   "Bulgarico vs 'Bulgarien' and Pancharevsky vs Pancharevo identities unconfirmed"
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Cricket Hill Garden: Sunrise $52, Juliusz $52, Exotica $52. Back in stock at Planting Justice: Elegant $36, Pioneer $36, Red Dawn $36, Red Star $36, Sunrise $36, Yellow $36. Sold out at One Green World: Yellow.",
+  "gaps": [],
   "checked": [],
   "held": [],
-  "notes": [
-   "Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz"
-  ]
+  "notes": []
  },
  "history_log": [
   "Oct 3: seeded from One Green World, Cricket Hill Garden, Restoring Eden, Raintree and Burnt Ridge.",
@@ -43,7 +37,8 @@
   "Nov 19: no changes at the 1 nurseries checked",
   "Nov 27: Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file",
   "Dec 9: Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum; Schumener and Pancharevo from Bulgaria; Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines; Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan",
-  "Dec 21: Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz"
+  "Dec 21: Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz",
+  "Dec 31: Back in stock at Cricket Hill Garden: Sunrise $52, Juliusz $52, Exotica $52; Back in stock at Planting Justice: Elegant $36, Pioneer $36, Red Dawn $36, Red Star $36, Sunrise $36, Yellow $36; Sold out at One Green World: Yellow"
  ],
  "sources": {
   "directories": [
@@ -230,7 +225,7 @@
    "note": "Nonprofit nursery; all 9 cornelian cherry items sold out Oct 18. Seller lists Pioneer, Red Star etc. at $32."
   },
   {
-   "id": "jung-seed",
+   "id": "jung",
    "name": "Jung Seed",
    "location": "Randolph, WI",
    "state": "WI",
@@ -1764,7 +1759,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/elegant-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -1790,7 +1785,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/pioneer-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1813,7 +1808,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/red-star-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1836,7 +1831,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/sunrise-cornelian-cherry-tree/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1859,7 +1854,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/red-dawn-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1882,7 +1877,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/coral-blaze-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1905,7 +1900,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/exotica-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1933,7 +1928,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/svitlana-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1950,13 +1945,13 @@
    "id": "one-green-world--yellow",
    "variety": "yellow",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/yellow-cornelian-cherry-tree/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock from the category page; product page not individually checked."
    ],
@@ -1970,6 +1965,11 @@
      "date": "2026-11-09",
      "price": 39.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal; ships fall"
@@ -1984,7 +1984,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-mas-lukianivskyi-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -2007,13 +2007,13 @@
    "id": "cricket-hill--sunrise",
    "variety": "sunrise",
    "nursery": "cricket-hill",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 52,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-marina-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -2047,6 +2047,11 @@
      "date": "2026-11-09",
      "price": 52,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 52,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Marina",
@@ -2062,7 +2067,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornelian-cherry-red-dawn",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2082,13 +2087,13 @@
    "id": "cricket-hill--juliusz",
    "variety": "juliusz",
    "nursery": "cricket-hill",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 52,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-juliusz-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -2102,6 +2107,11 @@
      "date": "2026-10-20",
      "price": 52,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 52,
+     "status": "in_stock"
     }
    ],
    "ships": "MT49 tree pot; ships fall 2026"
@@ -2116,7 +2126,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-ugolek-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -2144,7 +2154,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-mas-pervenets-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 20."
    ],
@@ -2172,7 +2182,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornelian-cherry-elegant",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2192,7 +2202,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornelian-cherry-red-star",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2212,7 +2222,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornelian-cherry-yantarny",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2227,19 +2237,24 @@
    "id": "cricket-hill--exotica",
    "variety": "exotica",
    "nursery": "cricket-hill",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 52,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-ekzoticheskiy-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-03",
      "price": 52,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 52,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Ekzoticheskiy"
@@ -2254,7 +2269,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-vavilovets-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2274,7 +2289,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-black-plum-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2294,7 +2309,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/redstone-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2314,7 +2329,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-yugo-sweet-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2334,7 +2349,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-aliosha-cornelian-cherry-1",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2354,7 +2369,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-svitliachok-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2374,7 +2389,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-flava-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2394,7 +2409,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-starokyivskyi-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2414,7 +2429,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-fruitful-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2434,7 +2449,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-dripping-cherries-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2454,7 +2469,7 @@
    "price_confirmed": true,
    "url": "https://www.treepeony.com/collections/cornelian-cherry/products/cornus-mas-vladimirsky-cornelian-cherry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2474,7 +2489,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-elegant/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2510,7 +2525,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/red-star-cornelian-cherry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2546,7 +2561,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-pioneer/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out, no stock at either RE location, as of Oct 5, 2026."
    ],
@@ -2589,7 +2604,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-sunrise/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out as of Oct 5, 2026."
    ],
@@ -2627,7 +2642,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-red-dawn/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out as of Oct 5, 2026."
    ],
@@ -2670,7 +2685,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-coral-blaze/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out, no stock at either RE location, as of Oct 5, 2026."
    ],
@@ -2713,7 +2728,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-exotica/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out ($39.99-49.99 depending on size) as of Oct 5, 2026."
    ],
@@ -2756,7 +2771,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-svitlana/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out as of Oct 5, 2026."
    ],
@@ -2799,7 +2814,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/cornelian-cherry-yellow/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Confirmed sold out ($39.99-69.99 depending on size) as of Oct 5, 2026."
    ],
@@ -2867,7 +2882,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/red-star-cornus-mas-1-2-foot",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2887,7 +2902,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/coral-blaze-cornus-mas",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2997,7 +3012,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/dogwood/products/yellow-fruited-cornus-mas-3-4-foot",
    "first_seen": "2026-10-08",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Previously-missed listing found on Raintree's dogwood page; sold out."
    ],
@@ -3057,13 +3072,13 @@
    "id": "planting-justice--elegant",
    "variety": "elegant",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 32.0,
+   "status": "in_stock",
+   "price": 36.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/elegant-conventional",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated."
    ],
@@ -3072,6 +3087,11 @@
      "date": "2026-10-18",
      "price": 32.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -3079,13 +3099,13 @@
    "id": "planting-justice--pioneer",
    "variety": "pioneer",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 32.0,
+   "status": "in_stock",
+   "price": 36.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/pioneer-conventional",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated."
    ],
@@ -3094,6 +3114,11 @@
      "date": "2026-10-18",
      "price": 32.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -3101,13 +3126,13 @@
    "id": "planting-justice--red-dawn",
    "variety": "red-dawn",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 32.0,
+   "status": "in_stock",
+   "price": 36.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/red-dawn-conventional",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated."
    ],
@@ -3116,6 +3141,11 @@
      "date": "2026-10-18",
      "price": 32.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -3123,13 +3153,13 @@
    "id": "planting-justice--red-star",
    "variety": "red-star",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 32.0,
+   "status": "in_stock",
+   "price": 36.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/red-star-conventional",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated."
    ],
@@ -3138,6 +3168,11 @@
      "date": "2026-10-18",
      "price": 32.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -3151,7 +3186,7 @@
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/redstone-organic",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated.",
     "Listed as a seedling."
@@ -3168,13 +3203,13 @@
    "id": "planting-justice--sunrise",
    "variety": "sunrise",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 32.0,
+   "status": "in_stock",
+   "price": 36.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/sunrise-conventional",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated."
    ],
@@ -3183,6 +3218,11 @@
      "date": "2026-10-18",
      "price": 32.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -3190,13 +3230,13 @@
    "id": "planting-justice--yellow",
    "variety": "yellow",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 32.0,
+   "status": "in_stock",
+   "price": 36.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://plantingjustice.org/collections/cornelian-cherries/products/yellow-cornelian-cherry-conventional",
    "first_seen": "2026-10-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page showed Sold Out on Oct 18, 2026; size not stated."
    ],
@@ -3205,13 +3245,18 @@
      "date": "2026-10-18",
      "price": 32.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.0,
+     "status": "in_stock"
     }
    ]
   },
   {
-   "id": "jung-seed--red-star",
+   "id": "jung--red-star",
    "variety": "red-star",
-   "nursery": "jung-seed",
+   "nursery": "jung",
    "status": "sold_out",
    "price": 42.95,
    "price_from": false,
@@ -3240,7 +3285,7 @@
    "price_confirmed": true,
    "url": "https://gardenshop.symbiop.com/products/red-star-cornelian-cherry-tree-nn",
    "first_seen": "2026-10-28",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [
     "In-store pickup only in Portland, OR."
    ],

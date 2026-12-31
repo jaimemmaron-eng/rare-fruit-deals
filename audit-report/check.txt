@@ -1,0 +1,23 @@
+store check 2026-12-31: 128 shops, 1136 listings read, 315 with a change; 86 shop-data reads failed, 586 pages had no readable product data (left for the twice-weekly check)
+  not readable: www.willisorchards.com (woo) 16 listings: {'too many errors at this shop': 11, 'HTTP 403': 5}
+  not readable: naturehills.com (shopify) 12 listings: {'too many errors at this shop': 7, 'HTTP 404': 5}
+  not readable: raintreenursery.com (shopify) 11 listings: {'HTTP 404': 11}
+  not readable: www.trees.com (shopify) 10 listings: {'HTTP 404': 5, 'too many errors at this shop': 5}
+  not readable: www.burntridgenursery.com (shopify) 10 listings: {'HTTP 404': 9, 'too many errors at this shop': 1}
+  not readable: bobwellsnursery.com (woo) 6 listings: {'HTTP 400': 5, 'too many errors at this shop': 1}
+  not readable: gurneys.com (woo) 3 listings: {'HTTP 400': 3}
+  not readable: www.noursefarms.com (shopify) 3 listings: {'HTTP 404': 3}
+  not readable: classygroundcovers.com (woo) 2 listings: {'HTTP 404': 2}
+  not readable: ediblelandscaping.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: restoringeden.co (woo) 1 listings: {'not found': 1}
+  not readable: www.brighterblooms.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: www.jungseed.com (woo) 1 listings: {'HTTP 400': 1}
+  not readable: springhillnursery.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: sowexotic.com (shopify) 1 listings: {'HTTP 402': 1}
+  not readable: romencegardens.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: beautifulbeginningsnursery.com (woo) 1 listings: {'no price': 1}
+  not readable: needmoretrees.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: bambooplants.ca (woo) 1 listings: {'no price': 1}
+  not readable: shop.homesteadgardens.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: www.superseeds.com (shopify) 1 listings: {'HTTP 404': 1}
+  not readable: myperfectplants.com (woo) 1 listings: {'HTTP 400': 1}

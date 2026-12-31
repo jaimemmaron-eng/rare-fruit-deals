@@ -1,21 +1,16 @@
 {
  "fruit": "fig",
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "scope": "Named fig (Ficus carica) cultivars that gardeners grow in zone 6b/7a: in the ground with winter protection (most figs die back and regrow from the roots there), or in pots brought into a garage or cellar for winter. Cultivars sellers describe as cold hardy are tagged. Unnamed seedlings and the ornamental climbing fig (Ficus pumila) are left out. Prices are for one plant of the size noted (usually a 1-gallon pot).",
  "last_run": {
-  "date": "2026-12-27",
-  "summary": "Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty. Strawberry Verte is now recorded as another name for Green Ischia.",
-  "gaps": [
-   "Not added: Calimyrna (needs fig-wasp pollination), White Triana (only forum notes found), Sucre Vert (may be the same as Sucrette), Grise de Tarascon (too little described).",
-   "Violette de Solliès: one source calls Brogiotto Nero a synonym, but Nero on file has pink flesh; not merged.",
-   "Ice Crystal: sources disagree on whether it fruits without the fig wasp."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Edible Landscaping: Violette de Bordeaux $34. Back in stock at Epic Gardening: Chicago Hardy $74.95. Back in stock at Gurney's: Violette de Bordeaux $59.99. Back in stock at Perfect Plants Nursery: Black Mission $29.99. Sold out at Raintree Nursery: Chicago Hardy, Little Ruby, Olympian, Brown Turkey, Madeleine des Deux Saisons, Sultane. Sold out at One Green World: Chicago Hardy, Blanche d'Argenteuil, Atreano. Sold out at Perfect Plants Nursery: Chicago Hardy. Price changes at Gurney's: Fignomenal $34.99 → $44.99.",
+  "gaps": [],
   "checked": [],
-  "held": [],
-  "notes": [
-   "Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty",
-   "Strawberry Verte is now recorded as another name for Green Ischia"
-  ]
+  "held": [
+   "edible-landscaping--hardy-chicago: price 34.0 -> 7.0 is a 79% move"
+  ],
+  "notes": []
  },
  "history_log": [
   "Oct 11: Figs added — 23 varieties, 6 nurseries; overnight check: no changes at the 2 nurseries checked",
@@ -34,7 +29,8 @@
   "Nov 21: Added 15 fig cultivars from Alabama, Texas A&M, LSU and UC sources: Champagne, LSU Tiger, Alma, Kadota, Sal's, Osborn Prolific, Excel, Tena, Flanders, Sierra, Beall, Adriatic, Nero, Mary Lane and Early Violet; Added synonyms to six figs on file",
   "Dec 3: Catalog added 12 figs: Hartford Hardy, Ronde de Bordeaux, Takoma Violet, Grantham's Royal, Gino's Black, Marseilles Black VS, LSU Improved Celeste, Blue Giant, Bournabat, Black Ischia, White Genoa and Ventura; Synonyms added for Mary Lane, Adriatic and Black Spanish",
   "Dec 15: Added 15 fig varieties to the catalog: Smith, Florea, Stella, Battaglia Green, Black Madeira, Col de Dame Noir, Col de Dame Blanc, St; Rita, Teramo, White Madeira, LSU Scott's Black, Noire de Caromb, Danny's Delight, Sequoia and Yellow Long Neck; Longue d'Août is now recorded as another name for Nordland",
-  "Dec 27: Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty; Strawberry Verte is now recorded as another name for Green Ischia"
+  "Dec 27: Added 13 fig varieties: Little Miss Figgy, Black Jack, Bornholm, Violette de Solliès, Sucrette, Janice Seedless Kadota, Gustis Ficcolino, Ice Crystal, Précoce de Dalmatie, Goutte d'Or, Brooklyn White, Malta Black, Maltese Beauty; Strawberry Verte is now recorded as another name for Green Ischia",
+  "Dec 31: Back in stock at Edible Landscaping: Violette de Bordeaux $34; Back in stock at Epic Gardening: Chicago Hardy $74.95; Back in stock at Gurney's: Violette de Bordeaux $59.99; Back in stock at Perfect Plants Nursery: Black Mission $29.99; Sold out at Raintree Nursery: Chicago Hardy, Little Ruby, Olympian, Brown Turkey, Madeleine des Deux Saisons, Sultane; Sold out at One Green World: Chicago Hardy, Blanche d'Argenteuil, Atreano; Sold out at Perfect Plants Nursery: Chicago Hardy; Price changes at Gurney's: Fignomenal $34.99 → $44.99"
  ],
  "sources": {
   "directories": [
@@ -278,7 +274,7 @@
    "note": "Free shipping over $79; cost under that not published. Chicago Hardy won't ship to AZ, CA or OR. Other named figs on the collection page show sold out."
   },
   {
-   "id": "scenic-hill-farm",
+   "id": "scenic-hill",
    "name": "Scenic Hill Farm Nursery",
    "location": "Albany, OR",
    "state": "OR",
@@ -2133,13 +2129,13 @@
    "id": "raintree--hardy-chicago",
    "variety": "hardy-chicago",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 30.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/hardy-chicago-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2156,6 +2152,11 @@
      "date": "2026-11-09",
      "price": 30.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 30.99,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot",
@@ -2165,19 +2166,24 @@
    "id": "raintree--little-ruby",
    "variety": "little-ruby",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 28.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/little-ruby-fig-gal-pot-spring",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-11",
      "price": 28.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 28.99,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot"
@@ -2186,19 +2192,24 @@
    "id": "raintree--olympian",
    "variety": "olympian",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 32.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/olympian-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-11",
      "price": 32.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 32.99,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot"
@@ -2207,13 +2218,13 @@
    "id": "raintree--brown-turkey",
    "variety": "brown-turkey",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 27.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/brown-turkey-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2230,6 +2241,11 @@
      "date": "2026-11-09",
      "price": 27.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 27.99,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot"
@@ -2244,7 +2260,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/dauphine-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2265,7 +2281,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/desert-king-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2291,7 +2307,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/lattarula-fig-1-quart-pot-1",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2306,19 +2322,24 @@
    "id": "raintree--madeleine-des-deux-saisons",
    "variety": "madeleine-des-deux-saisons",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 30.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/madeleine-des-deux-saisons-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-11",
      "price": 30.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 30.99,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot"
@@ -2333,7 +2354,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/petite-negri-fig-gallon-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2363,13 +2384,13 @@
    "id": "raintree--sultane",
    "variety": "sultane",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 32.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/sultane-fig-gallon-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2386,6 +2407,11 @@
      "date": "2026-11-09",
      "price": 32.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 32.99,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot"
@@ -2400,7 +2426,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/peters-honey-fig-gallon-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2420,7 +2446,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/pastillere-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2440,7 +2466,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/nordland-fig-gal-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2460,7 +2486,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/violette-debordeaux-fig-negronne-gallon-pot",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2480,7 +2506,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/figs/products/fig-fignominall",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2596,7 +2622,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/celeste-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Edible Landscaping: 4-inch $12, 3- and 5-gallon also available."
    ],
@@ -2619,7 +2645,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/english-brown-turkey-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Edible Landscaping: Sold as English Brown Turkey; 3-gallon $48 also available."
    ],
@@ -2642,7 +2668,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/marsielles-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Edible Landscaping: Quart $18 and 3-inch $10 also available; low stock."
    ],
@@ -2665,7 +2691,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/petite-negri-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Edible Landscaping: 4-inch $12 also available."
    ],
@@ -2688,7 +2714,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/lsu-purple-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Edible Landscaping: 2-gallon $40 also available."
    ],
@@ -2711,7 +2737,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/green-ischia-fig-aka-verte-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2732,7 +2758,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/conadria-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2753,7 +2779,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/collections/fig/products/orourke-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2768,19 +2794,24 @@
    "id": "edible-landscaping--violette-de-bordeaux",
    "variety": "violette-de-bordeaux",
    "nursery": "edible-landscaping",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 34.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://ediblelandscaping.com/collections/fig/products/violet-de-bordeaux-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-11",
      "price": 34.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -2794,7 +2825,7 @@
    "price_confirmed": false,
    "url": "https://ediblelandscaping.com/collections/fig/products/olympian-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2814,7 +2845,7 @@
    "price_confirmed": false,
    "url": "https://ediblelandscaping.com/collections/fig/products/panache-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2834,7 +2865,7 @@
    "price_confirmed": false,
    "url": "https://ediblelandscaping.com/collections/fig/products/brunswick-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2854,7 +2885,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/collections/figs/products/chicago-hardy-fig",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Roots to Fruits Nursery: 3-gal $35 also available."
    ],
@@ -2882,7 +2913,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/collections/figs/products/italian-honey-fig-tree",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2904,7 +2935,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/collections/figs/products/desert-king-fig-tree",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2926,7 +2957,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/collections/figs/products/little-ruby-fig-tree",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2948,7 +2979,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/collections/figs/products/brown-turkey-fig-tree",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2970,7 +3001,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/collections/figs/products/olympia-fig-tree",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -2992,7 +3023,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/chicago-hardy-fig-naturally-grown",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows sold out with restock alert; sizes Medium 1-2' and Large 2-4'"
    ],
@@ -3019,13 +3050,13 @@
    "id": "one-green-world--hardy-chicago",
    "variety": "hardy-chicago",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 29.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/chicago-hardy-fig-tree/",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "One Green World: Product page shows in stock even though the category page says “Email me when available”."
    ],
@@ -3034,6 +3065,11 @@
      "date": "2026-10-11",
      "price": 29.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 29.95,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal (9-in. deep pot); ships fall"
@@ -3048,7 +3084,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/brooklyn-dark-fig-tree/",
    "first_seen": "2026-10-12",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Add to cart (plus a waitlist form)."
    ],
@@ -3071,7 +3107,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/black-bethlehem-fig-tree/",
    "first_seen": "2026-10-12",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page metadata says in stock; a waitlist form also appears."
    ],
@@ -3094,7 +3130,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/genes-vashon-fig/",
    "first_seen": "2026-10-12",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "1-gal $29.95; 2-gal $39.95. Page metadata says in stock."
    ],
@@ -3122,7 +3158,7 @@
    "price_confirmed": false,
    "url": "https://onegreenworld.com/product/hunt-fig-tree/",
    "first_seen": "2026-10-12",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price from $29.95 (category page); product page shows Add to cart and a waitlist form but stock is unclear."
    ],
@@ -3173,7 +3209,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/gabes-gold-fig-tree/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3189,19 +3225,24 @@
    "id": "one-green-world--blanche-dargenteuil",
    "variety": "blanche-dargenteuil",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blanche-dargenteuil-fig-tree/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-22",
      "price": 39.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot; ships in fall",
@@ -3211,19 +3252,24 @@
    "id": "one-green-world--atreano",
    "variety": "atreano",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 29.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/atreano-fig/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-22",
      "price": 29.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 29.95,
+     "status": "sold_out"
     }
    ],
    "ships": "1-gal pot; ships in fall",
@@ -3239,7 +3285,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jack-lily-fig-tree/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Add to cart; category page shows 'Email me when available'."
    ],
@@ -3263,7 +3309,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/black-spanish-fig/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3285,7 +3331,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/domenico-tauro-fig-tree/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3345,13 +3391,13 @@
    "id": "epic-gardening--hardy-chicago",
    "variety": "hardy-chicago",
    "nursery": "epic-gardening",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 74.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.epicgardening.com/collections/fig/products/chicago-hardy-fig-tree",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows 1-gallon single available at $49.95, but the collection page and main price area read 'Sold out'; stock unconfirmed.",
     "Larger sizes: 3-gal $99.95."
@@ -3366,23 +3412,28 @@
      "date": "2026-11-02",
      "price": 74.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 74.95,
+     "status": "in_stock"
     }
    ],
    "ships": "1-gal pot",
    "sold_as": "Chicago Hardy, 1-gallon",
-   "was_price": null
+   "was_price": 99.9
   },
   {
-   "id": "scenic-hill-farm--hardy-chicago",
+   "id": "scenic-hill--hardy-chicago",
    "variety": "hardy-chicago",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3397,16 +3448,16 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--desert-king",
+   "id": "scenic-hill--desert-king",
    "variety": "desert-king",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3421,16 +3472,16 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--lattarula",
+   "id": "scenic-hill--lattarula",
    "variety": "lattarula",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3445,16 +3496,16 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--little-ruby",
+   "id": "scenic-hill--little-ruby",
    "variety": "little-ruby",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3469,16 +3520,16 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--lsu-purple",
+   "id": "scenic-hill--lsu-purple",
    "variety": "lsu-purple",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3493,16 +3544,16 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--olympian",
+   "id": "scenic-hill--olympian",
    "variety": "olympian",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3517,16 +3568,16 @@
    "sold_as": "1 tree, shipping included; pot size not stated"
   },
   {
-   "id": "scenic-hill-farm--marseilles",
+   "id": "scenic-hill--marseilles",
    "variety": "marseilles",
-   "nursery": "scenic-hill-farm",
+   "nursery": "scenic-hill",
    "status": "in_stock",
    "price": 32.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/fig-texas-ever-bearing-fig-tree-12-20-inches-tall-large-nearly-seedless-figs-copy",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Scenic Hill Farm Nursery: price includes shipping; mix-and-match multi-tree discounts."
    ],
@@ -3550,7 +3601,7 @@
    "price_confirmed": true,
    "url": "https://www.gurneys.com/products/hardy-chicago",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [
     "Gurney's: other options (bareroot spring $29.99, premium $39.99) shown sold out."
    ],
@@ -3568,17 +3619,22 @@
    "variety": "fignomenal",
    "nursery": "gurneys",
    "status": "in_stock",
-   "price": 34.99,
+   "price": 44.99,
    "price_from": true,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://www.gurneys.com/products/fignomenal-fig",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-02",
      "price": 34.99,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 44.99,
      "status": "in_stock"
     }
    ],
@@ -3589,19 +3645,24 @@
    "id": "gurneys--violette-de-bordeaux",
    "variety": "violette-de-bordeaux",
    "nursery": "gurneys",
-   "status": "sold_out",
-   "price": 44.99,
+   "status": "in_stock",
+   "price": 59.99,
    "price_from": true,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://www.gurneys.com/products/violette-de-bordeaux",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-02",
      "price": 44.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Size not stated"
@@ -3616,7 +3677,7 @@
    "price_confirmed": false,
    "url": "https://www.gurneys.com/products/peters-honey-fig",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3631,24 +3692,29 @@
    "id": "perfect-plants--hardy-chicago",
    "variety": "hardy-chicago",
    "nursery": "perfect-plants",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 27.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://myperfectplants.com/collections/fig-trees/products/chicago-hardy-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-02",
      "price": 27.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 27.99,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships in 2-3 business days",
    "sold_as": "1 gallon (3-gallon sold out)",
-   "was_price": 29.99
+   "was_price": null
   },
   {
    "id": "perfect-plants--lsu-purple",
@@ -3660,7 +3726,7 @@
    "price_confirmed": false,
    "url": "https://myperfectplants.com/collections/fig-trees/products/lsu-purple-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3681,7 +3747,7 @@
    "price_confirmed": false,
    "url": "https://myperfectplants.com/collections/fig-trees/products/celeste-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3702,7 +3768,7 @@
    "price_confirmed": false,
    "url": "https://myperfectplants.com/collections/fig-trees/products/olympian-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3723,7 +3789,7 @@
    "price_confirmed": false,
    "url": "https://myperfectplants.com/collections/fig-trees/products/fignomenal-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3744,7 +3810,7 @@
    "price_confirmed": false,
    "url": "https://myperfectplants.com/collections/fig-trees/products/brown-turkey-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3765,7 +3831,7 @@
    "price_confirmed": false,
    "url": "https://myperfectplants.com/collections/fig-trees/products/italian-honey-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3786,7 +3852,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/collections/fig-trees/products/lsu-gold-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3801,22 +3867,28 @@
    "id": "perfect-plants--black-mission",
    "variety": "black-mission",
    "nursery": "perfect-plants",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 29.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://myperfectplants.com/collections/fig-trees/products/black-mission-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-02",
      "price": 29.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 29.99,
+     "status": "in_stock"
     }
    ],
-   "sold_as": "1 gallon (marked down from $49.95)"
+   "sold_as": "1 gallon (marked down from $49.95)",
+   "was_price": 49.95
   },
   {
    "id": "perfect-plants--ge-neri",
@@ -3828,7 +3900,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/collections/fig-trees/products/ge-neri-fig-tree",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Perfect Plants: 1-gallon option marked Sold Out although the page banner says 'In stock, ready to ship'."
    ],
@@ -3851,7 +3923,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/celeste-fig-naturally-grown",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3872,7 +3944,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/olympian-hardy-fig-naturally-grown",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3893,7 +3965,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/violette-de-bordeaux-fig-naturally-grown",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3914,7 +3986,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/strawberry-jam-fig-green-ischia-naturally-grown",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
