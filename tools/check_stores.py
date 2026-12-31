@@ -164,7 +164,7 @@ def main(dd, out, report_path=None, only_host=None):
         for l in d["listings"]:
             if l.get("status") not in CHECKABLE: continue
             k = kind_of(l.get("url"))
-            if not k and l.get("url", "").startswith("http"):
+            if not k and l.get("url", "").startswith("http") and not re.search(r"/(collections?|categor(y|ies)|product-category|shop|pages)(/|$)|\.php|[?&](cat|category)=", l["url"], re.I):
                 vn = next((v["name"] for v in d["varieties"] if v["id"] == l["variety"]), l["variety"])
                 k = ("jsonld", urlparse(l["url"]).netloc.lower(), l["url"], vn)
             if not k or (only_host and k[1] != only_host): continue
@@ -173,21 +173,22 @@ def main(dd, out, report_path=None, only_host=None):
     for k in jobs: by_host.setdefault(k[1], []).append(k)
     results, lock = {}, threading.Lock()
     def run_host(host):
-        bad = 0
+        bad, tried = {}, {}   # per kind: a shop's shop-data errors never stop its page reads, or the other way round
         for i, k in enumerate(by_host[host]):
             if i: time.sleep(DELAY)
-            if bad >= 5 and bad > i // 2: res = ("skip", "too many errors at this shop")
+            b, t = bad.get(k[0], 0), tried.get(k[0], 0); tried[k[0]] = t + 1
+            if b >= 5 and b > t // 2: res = ("skip", "too many errors at this shop"); bad[k[0]] = b + 1
             else:
                 try: res = ("ok", read_shopify(host, k[2]) if k[0] == "shopify" else read_woo(host, k[2]) if k[0] == "woo" else read_jsonld(k[2], k[3]))
-                except urllib.error.HTTPError as e: res = ("err", f"HTTP {e.code}"); bad += 1
-                except Exception as e: res = ("err", str(e)[:80]); bad += 1
+                except urllib.error.HTTPError as e: res = ("err", f"HTTP {e.code}"); bad[k[0]] = b + 1
+                except Exception as e: res = ("err", str(e)[:80]); bad[k[0]] = b + 1
             with lock: results[k] = res
     with ThreadPoolExecutor(max_workers=8) as ex: list(ex.map(run_host, sorted(by_host)))
     batch = {"date": ny_today(), "fruits": {}}
     rep = {"date": batch["date"], "hosts": {}, "read": 0, "failed": 0, "changes": []}
     for k, items in jobs.items():
         status, info = results.get(k, ("err", "not run"))
-        h = rep["hosts"].setdefault(k[1], {"kind": k[0], "read": 0, "failed": 0, "errors": {}})
+        h = rep["hosts"].setdefault(f"{k[1]} ({k[0]})", {"kind": k[0], "read": 0, "failed": 0, "errors": {}})
         for fruit, l in items:
             if status != "ok":
                 h["failed"] += 1; rep["failed"] += 1; h["errors"][info] = h["errors"].get(info, 0) + 1; continue
@@ -199,9 +200,11 @@ def main(dd, out, report_path=None, only_host=None):
         h["errors"] = dict(sorted(h["errors"].items(), key=lambda x: -x[1])[:3])
     json.dump(batch, open(out, "w"), indent=1)
     if report_path: json.dump(rep, open(report_path, "w"), indent=1)
-    print(f"store check {batch['date']}: {len(by_host)} shops, {rep['read']} listings read, {rep['failed']} not readable, {len(rep['changes'])} with a change")
+    pages = sum(h["failed"] for h in rep["hosts"].values() if h["kind"] == "jsonld")
+    print(f"store check {batch['date']}: {len(by_host)} shops, {rep['read']} listings read, {len(rep['changes'])} with a change; "
+          f"{rep['failed'] - pages} shop-data reads failed, {pages} pages had no readable product data (left for the twice-weekly check)")
     for host, h in sorted(rep["hosts"].items(), key=lambda x: -x[1]["failed"]):
-        if h["failed"]: print(f"  not readable: {host} ({h['kind']}) {h['failed']} listings: {h['errors']}")
+        if h["failed"] and h["kind"] != "jsonld": print(f"  not readable: {host} {h['failed']} listings: {h['errors']}")
 
 if __name__ == "__main__":
     a = sys.argv[1:]
