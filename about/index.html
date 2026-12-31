@@ -33,11 +33,11 @@ p,li{margin:6px 0}ul{padding-left:22px}
 a{color:var(--link)}
 .photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 6px}
 .photos figure{margin:0}
-.photos .ph{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:12px;background:var(--card2);display:grid;place-items:center;color:var(--soft);font-size:14px;text-align:center;padding:10px}
+.photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--card2)}
 .photos figcaption{font-size:13px;color:var(--soft);margin-top:4px}
 .cta{display:inline-block;margin-top:22px;background:var(--deal);color:#fff;text-decoration:none;font-weight:800;padding:11px 16px;border-radius:8px}
 .foot{margin-top:26px;font-size:13px;color:var(--soft)}
-@media (max-width:600px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 16px}h1{font-size:27px}.photos{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 16px}h1{font-size:27px}.photos{gap:8px}.photos figcaption{font-size:12px}}
 </style>
 </head><body>
 <header><a href="../"><img src="../img/brand/fruit-hound-128.png" width="40" height="40" alt="">Fruit<span>Hound</span></a></header>
@@ -46,8 +46,10 @@ a{color:var(--link)}
 <p class="lead">FruitHound is a price guide for rare fruit plants, run by a hobby farmer in Hunterdon County, New Jersey.</p>
 
 <div class="photos" aria-label="Photos from the homestead">
-  <figure><div class="ph">Photo of the orchard coming soon</div><figcaption>Our young orchard in Hunterdon County</figcaption></figure>
-  <figure><div class="ph">Photo of a rare fruit tree coming soon</div><figcaption>One of the rare varieties we grow</figcaption></figure>
+  <figure><img src="../img/about/beds.webp" width="960" height="720" alt="Fenced fruit beds on the homestead lawn, with a redbud in bloom behind them"><figcaption>Our fenced fruit beds in Hunterdon County</figcaption></figure>
+  <figure><img src="../img/about/pears.webp" width="960" height="720" alt="Russeted pears hanging on a branch" loading="lazy"><figcaption>Pears ripening on the tree</figcaption></figure>
+  <figure><img src="../img/about/young-pear.webp" width="960" height="720" alt="Two green pears on a young tree" loading="lazy"><figcaption>A young pear tree's first fruit</figcaption></figure>
+  <figure><img src="../img/about/netting.webp" width="960" height="720" alt="A young fruit bush under insect netting, with red berries inside" loading="lazy"><figcaption>Netting instead of spraying</figcaption></figure>
 </div>
 
 <h2>Who's behind it</h2>
