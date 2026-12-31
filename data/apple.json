@@ -1,27 +1,42 @@
 {
  "fruit": "apple",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "scope": "Heirloom, cider and unusual named apple cultivars (Malus domestica and fruiting crabapples) shippable to Annandale, NJ (zone 6b/7a): old American, English and European varieties, russets, cider apples and red-fleshed apples. Everyday supermarket apples (Fuji, Gala, Honeycrisp, Granny Smith, Red and Golden Delicious, McIntosh, Empire and the like), patented club apples, ornamental crabapples, rootstocks, scionwood and multi-variety combo trees are left out. Apples need a second variety that blooms at the same time; triploids need two others, because their pollen can't pollinate other trees.",
  "last_run": {
-  "date": "2026-12-30",
-  "summary": "Heirloom apples expanded to 302 varieties from Trees of Antiquity, Fedco Trees, Raintree, Roots to Fruits, Stark Bro's, Grow Organic and Food Forest.",
-  "gaps": [
-   "Cummins Nursery's apple list didn't load (it builds the list in the browser), so its apples aren't tracked yet",
-   "Nature Hills apple pages redirected to a general list",
-   "Fedco prices were read on 19 of its apple pages; the rest use the $37 every checked page showed",
-   "Roots to Fruits page 1 came from a copy saved Oct 13",
-   "Stark Bro's prices are the lowest size on its list; per-size stock not read",
-   "155 varieties still need a written profile"
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Grow Organic (Peaceful Valley): Arkansas Black $69.99, Cox's Orange Pippin $64.99, Dolgo $69.99, Esopus Spitzenburg $69.99, Liberty $69.99, Sierra Beauty $69.99. Back in stock at Trees of Antiquity: Campfield $58.95, D'Arcy Spice $58.95, Eden $58.95, Ernst Bosch $58.95, Fameuse $58.95, Fireside $58.95, Golden Pearmain $58.95, Grenadine $58.95 and 14 more. Sold out at Trees of Antiquity: Chisel Jersey, Dabinett, Egremont Russet, Etter's Gold, Foxwhelp, Golden Noble, Golden Reinette, Grimes Golden and 13 more. Price changes at Roots to Fruits Nursery: Bramley's Seedling $41 → $59, Claygate Pearmain $41 → $65, Dabinett $41 → $47, Einshimer $41 → $59, Grimes Golden $41 → $47, Harrison $41 → $45, Kingston Black $41 → $47, Major $41 → $59 and 19 more.",
+  "gaps": [],
   "checked": [],
-  "held": [],
-  "notes": [
-   "Stark Bro's has discontinued its standard Arkansas Black tree"
-  ]
+  "held": [
+   "roots-to-fruits--akane: price 25.0 -> 59.0 is a 136% move",
+   "roots-to-fruits--arkansas-black: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--belle-de-boskoop: price 25.0 -> 65.0 is a 160% move",
+   "roots-to-fruits--black-twig: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--brown-snout: price 25.0 -> 59.0 is a 136% move",
+   "roots-to-fruits--browns: price 25.0 -> 59.0 is a 136% move",
+   "roots-to-fruits--coxs-orange-pippin: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--ellis-bitter: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--elstar: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--esopus-spitzenburg: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--fameuse: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--golden-russet: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--kickapoo-spice: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--king-david: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--milton: price 25.0 -> 59.0 is a 136% move",
+   "roots-to-fruits--monarch: price 25.0 -> 45.0 is a 80% move",
+   "roots-to-fruits--nova-spy: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--royal-limbertwig: price 25.0 -> 47.0 is a 88% move",
+   "roots-to-fruits--wealthy: price 25.0 -> 45.0 is a 80% move",
+   "roots-to-fruits--whitney-crab: price 25.0 -> 59.0 is a 136% move",
+   "roots-to-fruits--winter-banana: price 25.0 -> 59.0 is a 136% move",
+   "roots-to-fruits--yellow-transparent: price 25.0 -> 45.0 is a 80% move"
+  ],
+  "notes": []
  },
  "history_log": [
   "Dec 30: Heirloom apples added to FruitHound; seeded with 20 varieties from 6 sellers.",
-  "Dec 30: Expanded to every heirloom and unusual apple at 7 tracked nurseries: 302 varieties."
+  "Dec 30: Expanded to every heirloom and unusual apple at 7 tracked nurseries: 302 varieties.",
+  "Dec 31: Back in stock at Grow Organic (Peaceful Valley): Arkansas Black $69.99, Cox's Orange Pippin $64.99, Dolgo $69.99, Esopus Spitzenburg $69.99, Liberty $69.99, Sierra Beauty $69.99; Back in stock at Trees of Antiquity: Campfield $58.95, D'Arcy Spice $58.95, Eden $58.95, Ernst Bosch $58.95, Fameuse $58.95, Fireside $58.95, Golden Pearmain $58.95, Grenadine $58.95 and 14 more; Sold out at Trees of Antiquity: Chisel Jersey, Dabinett, Egremont Russet, Etter's Gold, Foxwhelp, Golden Noble, Golden Reinette, Grimes Golden and 13 more; Price changes at Roots to Fruits Nursery: Bramley's Seedling $41 → $59, Claygate Pearmain $41 → $65, Dabinett $41 → $47, Einshimer $41 → $59, Grimes Golden $41 → $47, Harrison $41 → $45, Kingston Black $41 → $47, Major $41 → $59 and 19 more"
  ],
  "sources": {
   "directories": [],
@@ -4959,7 +4974,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/akane-apple-origin-japan-1937",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4979,7 +4994,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/akane-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5022,7 +5037,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/alexander-apple-tree-russia-1817",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5066,7 +5081,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/alkemene-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5087,7 +5102,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/allington-pippin-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5108,7 +5123,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/almata-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5128,7 +5143,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/amberoso-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5149,7 +5164,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/amere-de-berthcourt-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5170,7 +5185,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ananas-reinette-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5191,7 +5206,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/ananas-reinette-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5212,7 +5227,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/anna-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5233,7 +5248,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/anna-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -5255,7 +5270,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/antonovka-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5276,7 +5291,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/api-etoile-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5320,7 +5335,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/arkansas-black-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5341,7 +5356,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/arkansas-black-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5378,13 +5393,13 @@
    "id": "food-forest-nursery--arkansas-black",
    "variety": "arkansas-black",
    "nursery": "food-forest-nursery",
-   "status": "in_stock",
+   "status": "no_ship",
    "price": 49.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/arkansas-black-apple/",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "4–5 ft bare-root; the G935 dwarf is in stock and the M7 semi-dwarf is sold out."
    ],
@@ -5401,13 +5416,13 @@
    "id": "grow-organic--arkansas-black",
    "variety": "arkansas-black",
    "nursery": "grow-organic",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 69.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/apple-arkansas-black-spur-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -5416,6 +5431,11 @@
      "date": "2026-12-30",
      "price": 69.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Arkansas Black Spur"
@@ -5430,7 +5450,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/arlet-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5451,7 +5471,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ashmeads-kernel-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5493,7 +5513,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/ashmeads-kernel-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5514,7 +5534,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/ashmead-kernel-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -5537,7 +5557,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/copy-of-eden-apple-tree-1",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5558,7 +5578,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/baldwin-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5600,7 +5620,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/baldwin-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -5642,7 +5662,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/bardsey-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5688,7 +5708,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/belle-de-boskoop-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5752,7 +5772,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/belmac-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5793,7 +5813,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/beni-shogun-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5813,7 +5833,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/bethel-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5834,7 +5854,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/black-gilliflower-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5897,7 +5917,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/black-limbertwig",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5941,7 +5961,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/black-oxford",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -5963,7 +5983,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/black-twig-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6029,7 +6049,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/blue-pearmain-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6070,7 +6090,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/bramley-seedling-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6092,7 +6112,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/bramley-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6109,12 +6129,12 @@
    "variety": "bramleys-seedling",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/bramlys-seedling",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -6122,6 +6142,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -6136,7 +6161,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/bramtot-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6157,7 +6182,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/copy-of-cortland-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6178,7 +6203,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/brown-russet-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6199,7 +6224,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/brown-snout-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6242,7 +6267,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/browns-cider-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6311,7 +6336,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/bullock-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6332,7 +6357,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/burford-red-flesh",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6376,7 +6401,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/calville-blanc-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6421,7 +6446,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/calville-blanc-dhiver",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -6443,7 +6468,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/calville-rouge",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6464,7 +6489,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/calville-rouge-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -6480,19 +6505,24 @@
    "id": "trees-of-antiquity--campfield",
    "variety": "campfield",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/campfield-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -6506,7 +6536,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/campfield-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6600,7 +6630,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/chehalis-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6641,7 +6671,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/cherry-cox-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6724,19 +6754,24 @@
    "id": "trees-of-antiquity--chisel-jersey",
    "variety": "chisel-jersey",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/chisel-jersey-apple-1",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -6751,7 +6786,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/christmas-pink-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6772,7 +6807,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/cinnamon-spice-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6793,7 +6828,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/claygate-pearmain",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6832,12 +6867,12 @@
    "variety": "claygate-pearmain",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 65.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/claygate-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -6845,6 +6880,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 65.0,
      "status": "in_stock"
     }
    ]
@@ -6883,7 +6923,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/cornish-gilliflower",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6904,7 +6944,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/court-pendu-plat",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6925,7 +6965,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/cox-orange-pippin",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6962,13 +7002,13 @@
    "id": "grow-organic--coxs-orange-pippin",
    "variety": "coxs-orange-pippin",
    "nursery": "grow-organic",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 64.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/cox-s-orange-pippin-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -6977,6 +7017,11 @@
      "date": "2026-12-30",
      "price": 64.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 64.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Cox Orange Pippin"
@@ -7059,7 +7104,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/crimson-gold-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7080,7 +7125,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/crown-prince-rudolph",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7095,19 +7140,24 @@
    "id": "trees-of-antiquity--darcy-spice",
    "variety": "darcy-spice",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/darcy-spice",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -7115,19 +7165,24 @@
    "id": "trees-of-antiquity--dabinett",
    "variety": "dabinett",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/dabinett-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -7165,7 +7220,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/dabinett-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7182,12 +7237,12 @@
    "variety": "dabinett",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/dabinette",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -7195,6 +7250,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ]
@@ -7234,7 +7294,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/davenport-russet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7255,7 +7315,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/dayton-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7276,7 +7336,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/deaderick",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7297,7 +7357,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/wyken-pippin",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7318,7 +7378,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/dolgo-crabapple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7334,13 +7394,13 @@
    "id": "grow-organic--dolgo",
    "variety": "dolgo",
    "nursery": "grow-organic",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 69.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/dolgo-crabapple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -7349,6 +7409,11 @@
      "date": "2026-12-30",
      "price": 69.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Dolgo Crabapple"
@@ -7363,7 +7428,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/dorsett-golden-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7384,7 +7449,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/golden-dorsett-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -7407,7 +7472,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/duchess-of-oldenburg",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7451,7 +7516,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/early-strawberry-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -7467,19 +7532,24 @@
    "id": "trees-of-antiquity--eden",
    "variety": "eden",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/eden-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -7487,19 +7557,24 @@
    "id": "trees-of-antiquity--egremont-russet",
    "variety": "egremont-russet",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/egremont-russet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -7514,7 +7589,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/egremont-russet-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7530,12 +7605,12 @@
    "variety": "einshimer",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/einshimer-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -7543,6 +7618,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -7557,7 +7637,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ellis-bitter",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7623,7 +7703,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/ellisons-orange-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7644,7 +7724,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/elstar-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7710,7 +7790,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/enterprise-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7745,19 +7825,24 @@
    "id": "trees-of-antiquity--ernst-bosch",
    "variety": "ernst-bosch",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ernst-bosch-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -7771,7 +7856,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/spitzenburg-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7808,13 +7893,13 @@
    "id": "grow-organic--esopus-spitzenburg",
    "variety": "esopus-spitzenburg",
    "nursery": "grow-organic",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 69.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/apple-spitzenburg-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -7823,6 +7908,11 @@
      "date": "2026-12-30",
      "price": 69.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Spitzenburg"
@@ -7853,19 +7943,24 @@
    "id": "trees-of-antiquity--etters-gold",
    "variety": "etters-gold",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 59.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/etters-gold-apple-antiquity",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 59.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -7874,19 +7969,24 @@
    "id": "trees-of-antiquity--fameuse",
    "variety": "fameuse",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/snow-fameuse-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Snow Fameuse Apple"
@@ -7924,7 +8024,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/fameuse-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7969,7 +8069,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/fearns-pippin-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7985,19 +8085,24 @@
    "id": "trees-of-antiquity--fireside",
    "variety": "fireside",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/fireside-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -8054,7 +8159,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/flower-of-kent-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8069,19 +8174,24 @@
    "id": "trees-of-antiquity--foxwhelp",
    "variety": "foxwhelp",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/foxwhelp-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -8120,7 +8230,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/foxwhelp-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8142,7 +8252,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/frauen-rotacher-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8163,7 +8273,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/fred-gravenstein-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8184,7 +8294,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/freedom-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8273,7 +8383,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/frequin-rouge-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8366,7 +8476,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/gilbert-gold-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8410,7 +8520,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/glockenapfel-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8476,7 +8586,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/goldrush-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8534,19 +8644,24 @@
    "id": "trees-of-antiquity--golden-noble",
    "variety": "golden-noble",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/golden-noble-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -8561,7 +8676,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/golden-nugget-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8576,19 +8691,24 @@
    "id": "trees-of-antiquity--golden-pearmain",
    "variety": "golden-pearmain",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/golden-pearmain-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -8596,19 +8716,24 @@
    "id": "trees-of-antiquity--golden-reinette",
    "variety": "golden-reinette",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/golden-reinette",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -8623,7 +8748,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/golden-russet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8665,7 +8790,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/golden-russet-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -8752,7 +8877,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/granniwinkle-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8773,7 +8898,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/granniwinkle-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8795,7 +8920,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/gravenstein-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8882,7 +9007,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/greensleeves-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8897,19 +9022,24 @@
    "id": "trees-of-antiquity--grenadine",
    "variety": "grenadine",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/grenadine-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -8917,19 +9047,24 @@
    "id": "trees-of-antiquity--grimes-golden",
    "variety": "grimes-golden",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/grimes-golden",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -8960,12 +9095,12 @@
    "variety": "grimes-golden",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/grimes-golden-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -8973,6 +9108,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ]
@@ -9030,7 +9170,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hall-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9051,7 +9191,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hanners-best-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9073,7 +9213,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/hansons-red-fleshed-crabapple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9095,7 +9235,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/harrison-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9140,7 +9280,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/harrison-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9157,12 +9297,12 @@
    "variety": "harrison",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 45.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/harrison",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -9170,6 +9310,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 45.0,
      "status": "in_stock"
     }
    ]
@@ -9184,7 +9329,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/harry-master-jersey-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9230,7 +9375,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hauer-pippin-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9251,7 +9396,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hawaii-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9266,19 +9411,24 @@
    "id": "trees-of-antiquity--hawkeye",
    "variety": "hawkeye",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hawkeye-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -9286,19 +9436,24 @@
    "id": "trees-of-antiquity--hewes-virginia-crab",
    "variety": "hewes-virginia-crab",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hewes-virginia-crab",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -9335,7 +9490,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/hewes-virginia-crabapple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9380,7 +9535,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/holiday-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9401,7 +9556,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/holstein-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9416,19 +9571,24 @@
    "id": "trees-of-antiquity--hooples-antique-gold",
    "variety": "hooples-antique-gold",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hooples-antique-gold",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Hooples Antique Gold"
@@ -9466,7 +9626,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/hubbardston-nonesuch",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -9482,19 +9642,24 @@
    "id": "trees-of-antiquity--hudsons-golden-gem",
    "variety": "hudsons-golden-gem",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hudsons-golden-gem",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -9530,7 +9695,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/hudsons-golden-gem-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9551,7 +9716,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/hudsons-golden-gem-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -9567,19 +9732,24 @@
    "id": "trees-of-antiquity--hunt-russet",
    "variety": "hunt-russet",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/hunt-russet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -9640,7 +9810,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ingrid-marie-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9661,7 +9831,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/copy-of-muscat-de-venus",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9705,7 +9875,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/james-grieve-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9726,7 +9896,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/jefferis-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9747,7 +9917,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/johnny-appleseed-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9767,7 +9937,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/jonathan-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9788,7 +9958,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/jonathan",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -9810,7 +9980,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/kandil-sinap-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9831,7 +10001,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/kandil-sinap-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -9847,19 +10017,24 @@
    "id": "trees-of-antiquity--karmijn-de-sonnaville",
    "variety": "karmijn-de-sonnaville",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/karmijin-de-sonnaville",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -9874,7 +10049,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/karmijn-de-sonnaville-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9895,7 +10070,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/katharine-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -9962,7 +10137,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/kerry-irish-pippin",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10005,7 +10180,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/kidds-orange-red",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10026,7 +10201,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/king-david",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10092,7 +10267,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/king-edward-vii-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10113,7 +10288,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/king-of-the-pippins",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10134,7 +10309,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/kingston-black-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10177,7 +10352,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/kingston-black-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10194,12 +10369,12 @@
    "variety": "kingston-black",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/kingston-black-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -10207,6 +10382,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ]
@@ -10221,7 +10401,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/knobbed-russet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10265,7 +10445,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/lady-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10286,7 +10466,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/lady-williams-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10307,7 +10487,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/lamb-abbey-pearmain",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10351,7 +10531,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/laxtons-fortune",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10373,7 +10553,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/liberty-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10417,7 +10597,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/liberty-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10432,13 +10612,13 @@
    "id": "grow-organic--liberty",
    "variety": "liberty",
    "nursery": "grow-organic",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 69.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/apple-liberty-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -10447,6 +10627,11 @@
      "date": "2026-12-30",
      "price": 69.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -10460,7 +10645,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/lowland-raspberry-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -10506,7 +10691,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/magnum-bonum",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10527,7 +10712,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/maiden-blush-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10548,7 +10733,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/maigold-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10564,12 +10749,12 @@
    "variety": "major",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/major-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -10577,6 +10762,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -10614,7 +10804,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/medaille-dor-cider-apple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10636,7 +10826,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/mendocino-cox-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10657,7 +10847,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/mettais-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10696,19 +10886,24 @@
    "id": "trees-of-antiquity--michelin",
    "variety": "michelin",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/michelin-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -10760,19 +10955,24 @@
    "id": "trees-of-antiquity--monark",
    "variety": "monark",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/monark-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -10787,7 +10987,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/morgan-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10808,7 +11008,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/morgenduft-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10829,7 +11029,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/mother-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10850,7 +11050,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/mother-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -10872,7 +11072,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/motts-pink-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10887,19 +11087,24 @@
    "id": "trees-of-antiquity--mountain-rose",
    "variety": "mountain-rose",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/mountain-rose",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -10907,19 +11112,24 @@
    "id": "trees-of-antiquity--mountaineer",
    "variety": "mountaineer",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/mountaineer-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -10934,7 +11144,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/muscat-de-bernay",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10955,7 +11165,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/muscat-de-venus-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -10976,7 +11186,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/mutsu-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11042,7 +11252,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/nehou-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11063,7 +11273,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/newtown-pippin-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11084,7 +11294,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/newtown-pippin-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11105,7 +11315,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/apple-yellow-newton-pippin-standard",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -11123,12 +11333,12 @@
    "variety": "newtown-pippin",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 65.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/newton-pippin-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11136,6 +11346,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 65.0,
      "status": "in_stock"
     }
    ],
@@ -11151,7 +11366,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/nickajack-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11172,7 +11387,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/niedwetzkyana-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11193,7 +11408,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/nodhead-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11214,7 +11429,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/nonsuch-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11235,7 +11450,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/northern-spy-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11277,7 +11492,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/northern-spy-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11293,12 +11508,12 @@
    "variety": "northern-spy",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/northern-spy-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11306,6 +11521,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -11335,12 +11555,12 @@
    "variety": "northwest-greening",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 25.0,
+   "price": 29.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/north-west-greening-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11348,6 +11568,11 @@
     {
      "date": "2026-12-30",
      "price": 25.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 29.0,
      "status": "in_stock"
     }
    ]
@@ -11384,7 +11609,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/old-school-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -11400,19 +11625,24 @@
    "id": "trees-of-antiquity--opalescent",
    "variety": "opalescent",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/opalescent-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -11466,12 +11696,12 @@
    "variety": "orange-winter",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/orange-winter-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11480,6 +11710,11 @@
      "date": "2026-12-30",
      "price": 41.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -11487,19 +11722,24 @@
    "id": "trees-of-antiquity--orenco",
    "variety": "orenco",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/orenco-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -11514,7 +11754,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/orleans-reinette-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11580,7 +11820,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ozark-gold-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11601,7 +11841,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pettingill-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11647,7 +11887,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pink-parfait-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11668,7 +11908,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pink-pearl-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11689,7 +11929,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/pink-pearl-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11710,7 +11950,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/pink-pearl",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11732,7 +11972,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pink-princess-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11753,7 +11993,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pink-sparkle-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11820,7 +12060,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pitmaston-pineapple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11859,12 +12099,12 @@
    "variety": "pomme-grise",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/pomme-gris-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11872,6 +12112,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ],
@@ -11881,19 +12126,24 @@
    "id": "trees-of-antiquity--porters-perfection",
    "variety": "porters-perfection",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/porters-perfection",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Porters Perfection"
@@ -11927,12 +12177,12 @@
    "variety": "pound-sweet",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/pound-sweet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -11940,6 +12190,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -11954,7 +12209,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/pristine-apple-standard",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11998,7 +12253,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/wsu-puget-spice-crabapple-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12014,19 +12269,24 @@
    "id": "trees-of-antiquity--pumpkin-sweet",
    "variety": "pumpkin-sweet",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 59.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/pumpkin-sweet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 59.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -12041,7 +12301,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/queen-cox-apple-self-fertile-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12063,7 +12323,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ramsdell-sweet-2",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12084,7 +12344,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/razor-russet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12105,7 +12365,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/red-astrachan-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12143,19 +12403,24 @@
    "id": "trees-of-antiquity--red-berlepsch",
    "variety": "red-berlepsch",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/red-berlepsch-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -12169,7 +12434,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/red-boskoop-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12184,19 +12449,24 @@
    "id": "trees-of-antiquity--red-devil",
    "variety": "red-devil",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/red-devil-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -12211,7 +12481,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/gravenstein-red-sport",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12233,7 +12503,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/apple-gravenstein-red-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -12251,12 +12521,12 @@
    "variety": "red-gravenstein",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 47.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/red-gravenstein-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12265,6 +12535,11 @@
      "date": "2026-12-30",
      "price": 47.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -12272,19 +12547,24 @@
    "id": "trees-of-antiquity--red-june",
    "variety": "red-june",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/red-june-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -12298,7 +12578,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/red-october",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12313,12 +12593,12 @@
    "variety": "red-spy",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/red-spy-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12327,6 +12607,11 @@
      "date": "2026-12-30",
      "price": 41.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -12334,19 +12619,24 @@
    "id": "trees-of-antiquity--red-winter-pearmain",
    "variety": "red-winter-pearmain",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/red-winter-pearmain",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -12379,19 +12669,24 @@
    "id": "trees-of-antiquity--redfield",
    "variety": "redfield",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/redfield",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -12424,12 +12719,12 @@
    "variety": "redfield",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 35.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/redfield-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12437,6 +12732,11 @@
     {
      "date": "2026-12-30",
      "price": 35.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ]
@@ -12451,7 +12751,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/redstreak-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12495,7 +12795,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/reine-de-pomme-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12518,7 +12818,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/reinette-franche-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -12540,7 +12840,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/reinette-du-canada",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12561,7 +12861,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/relieka-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12583,7 +12883,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/rhode-island-greening",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12622,12 +12922,12 @@
    "variety": "rhode-island-greening",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/rhode-island-greening",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12635,6 +12935,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -12649,7 +12954,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/ribston-pippin",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12708,19 +13013,24 @@
    "id": "trees-of-antiquity--rome-beauty",
    "variety": "rome-beauty",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/rome-beauty",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -12735,7 +13045,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/roxbury-russet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12777,7 +13087,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/roxbury-russet-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12793,12 +13103,12 @@
    "variety": "roxbury-russet",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/roxbury-russet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12806,6 +13116,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ]
@@ -12820,7 +13135,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/myers-royal-limbertwig",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12864,7 +13179,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/rubaiyat-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12880,12 +13195,12 @@
    "variety": "rubaiyat",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/rubiyat",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -12894,6 +13209,11 @@
      "date": "2026-12-30",
      "price": 41.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -12901,19 +13221,24 @@
    "id": "trees-of-antiquity--rubinette",
    "variety": "rubinette",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/rubinette-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -12927,7 +13252,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/rubinette-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12948,7 +13273,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/saint-cecelia-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12968,7 +13293,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/scarlet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -13013,7 +13338,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/sedona-sweet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13033,7 +13358,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/shay-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13054,7 +13379,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/shizuka-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13075,7 +13400,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/sierra-beauty-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13090,13 +13415,13 @@
    "id": "grow-organic--sierra-beauty",
    "variety": "sierra-beauty",
    "nursery": "grow-organic",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 69.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/apple-sierra-beauty-semi-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shows sold out; some Grow Organic apples have a pre-order note for shipping after Jan 15, 2027."
    ],
@@ -13105,6 +13430,11 @@
      "date": "2026-12-30",
      "price": 69.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -13113,12 +13443,12 @@
    "variety": "sierra-beauty",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/sierra-beauty-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13126,6 +13456,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -13140,7 +13475,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/skinners-seedling",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13161,7 +13496,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/smokehouse-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13177,12 +13512,12 @@
    "variety": "smokehouse",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/smokehouse-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13190,6 +13525,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -13224,7 +13564,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/snowsweet-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13239,12 +13579,12 @@
    "variety": "somerset-redstreak",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/somerset-redstreak-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13252,6 +13592,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
      "status": "in_stock"
     }
    ]
@@ -13266,7 +13611,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/sops-n-wine",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13288,7 +13633,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/spigold",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13309,7 +13654,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/splendour-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13330,7 +13675,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/spokane-beauty-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13351,7 +13696,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/st-edmunds-pippin",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13391,12 +13736,12 @@
    "variety": "st-martin",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 65.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/st-martin-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13404,6 +13749,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 65.0,
      "status": "in_stock"
     }
    ]
@@ -13418,7 +13768,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/copy-of-black-oxford-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13439,7 +13789,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/stayman-winesap-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13460,7 +13810,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/winesap",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13476,19 +13826,24 @@
    "id": "trees-of-antiquity--stearns",
    "variety": "stearns",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/stearns-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -13497,12 +13852,12 @@
    "variety": "stoke-red",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 65.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/stoke-red",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13511,6 +13866,11 @@
      "date": "2026-12-30",
      "price": 41.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 65.0,
+     "status": "in_stock"
     }
    ]
   },
@@ -13518,19 +13878,24 @@
    "id": "trees-of-antiquity--strawberry-parfait",
    "variety": "strawberry-parfait",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/strawberry-parfait-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -13545,7 +13910,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/summer-rambo-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13586,7 +13951,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/summer-rose-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13607,7 +13972,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/sunrise-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13628,7 +13993,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/suntan-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13649,7 +14014,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/surprise-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13670,7 +14035,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/swaar-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13712,7 +14077,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/sweet-bough-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13758,7 +14123,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/sweet-delicious",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13779,7 +14144,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/sweet-sixteen-sweet-16",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13824,7 +14189,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/tolman-sweet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13863,12 +14228,12 @@
    "variety": "tolman-sweet",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/tolman-sweet",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -13876,6 +14241,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -13890,7 +14260,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/king-of-tompkins",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13912,7 +14282,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/tompkins-king-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13956,7 +14326,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/transcendent-crabapple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13978,7 +14348,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/trembletts-bitter-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13999,7 +14369,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/twenty-ounce-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14015,12 +14385,12 @@
    "variety": "twenty-ounce",
    "nursery": "roots-to-fruits",
    "status": "in_stock",
-   "price": 41.0,
+   "price": 59.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/twenty-ounce-pippin",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -14028,6 +14398,11 @@
     {
      "date": "2026-12-30",
      "price": 41.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.0,
      "status": "in_stock"
     }
    ]
@@ -14042,7 +14417,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/tydemans-late-orange",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14064,7 +14439,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/victoria-limbertwig",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14085,7 +14460,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/vilberie-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -14107,7 +14482,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/copy-of-atalantas-gold-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14128,7 +14503,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/wagener-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14143,19 +14518,24 @@
    "id": "trees-of-antiquity--waltana",
    "variety": "waltana",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/waltana-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -14163,19 +14543,24 @@
    "id": "trees-of-antiquity--wealthy",
    "variety": "wealthy",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/wealthy-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -14249,19 +14634,24 @@
    "id": "trees-of-antiquity--westfield-seek-no-further",
    "variety": "westfield-seek-no-further",
    "nursery": "trees-of-antiquity",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/westfield-seek-no-further",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -14269,19 +14659,24 @@
    "id": "trees-of-antiquity--white-limbertwig",
    "variety": "white-limbertwig",
    "nursery": "trees-of-antiquity",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 58.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/white-limbertwig",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-12-30",
      "price": 58.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 58.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships Jan–May 2027 (bare-root)"
@@ -14296,7 +14691,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/white-transparent",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14317,7 +14712,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/white-pearmain",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14339,7 +14734,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/white-winter-pearmain",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -14361,7 +14756,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/whitney-crabapple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14427,7 +14822,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/wickson-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14494,7 +14889,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/williams-pride-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14539,7 +14934,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/winekist-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14560,7 +14955,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/winesap-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14604,7 +14999,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/winter-banana-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14667,7 +15062,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/winterstein-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14688,7 +15083,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/wolf-river-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14731,7 +15126,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/wolf-river-apple-sem-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14752,7 +15147,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/wolf-river",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -14794,7 +15189,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/wynooche-early-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14815,7 +15210,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/yarlington-mill-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14836,7 +15231,7 @@
    "price_confirmed": true,
    "url": "https://www.treesofantiquity.com/products/yellow-bellflower-apple",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -14922,7 +15317,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/reinette-zabergau-apple-tree",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [
     "Lowest size listed; bigger trees cost more."
    ],
@@ -14968,7 +15363,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/zestar-apple-dwarf",
    "first_seen": "2026-12-30",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {

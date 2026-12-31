@@ -1,20 +1,14 @@
 {
  "fruit": "pawpaw",
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "scope": "Named, grafted pawpaw (Asimina triloba) cultivars only; generic seedlings and unnamed “select” grades are left out.",
  "last_run": {
-  "date": "2026-12-26",
-  "summary": "Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite.",
-  "gaps": [
-   "Belle, Jonathan, Lady D, Marla and Sibley appear by name only in KSU's 2009 cultivar list with no description; not added.",
-   "Several more lost names (Kercheval, Lawvere, Mudge, Hengst, Early Cluster, Schriber, Duck, Early Gold) have no documented details; not added.",
-   "OSU fact sheet page (cfaes.osu.edu) could not be opened."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Beautiful Beginnings Nursery: Benny's Favorite $59.99, Green River Belle $59.99, Honeydew $59.99, IXL $59.99, Jerry's Big Girl $59.99, NC-1 $59.99, Quaker Delight $59.99, Regulus $59.99 and 1 more. Back in stock at One Green World: KSU Atwood $32.95. Back in stock at Territorial Seed Company: Pennsylvania Golden $34.95. Sold out at Northeast Edible Nursery: Allegheny, KSU Atwood, Potomac, Shenandoah, Sunflower, Susquehanna. Sold out at Rock Bridge Trees: Dale, Green River Belle, Jerry's Big Girl, Kentucky Champion, KSU Atwood, KSU Benson, KSU Chappell, KSU Dunnigan and 8 more. Sold out at One Green World: Maria's Joy (166-13), Valley East (VE-21). Sold out at Restoring Eden: Valley East (VE-21). Price changes at One Green World: KSU Benson $32.95 → $39.95. Northeast Edible Nursery: KSU Benson now sold out.",
+  "gaps": [],
   "checked": [],
   "held": [],
-  "notes": [
-   "Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite"
-  ]
+  "notes": []
  },
  "history_log": [
   "Sep 15: seeded (Perry Paw Paws, Madison Citrus Nursery, One Green World).",
@@ -59,7 +53,8 @@
   "Nov 19: no changes at the 1 nurseries checked",
   "Dec 2: Catalog added 15 pawpaw cultivars, mostly older or collection selections documented by Kentucky State University: Middletown, Mary Foos Johnson, Kirsten, Convis, Wilson, Zimmerman, Glaser, Collins, Ruby Keenan, LA Native, Little Rosie, Uncle Tom, Ketter, Talbot and Rigel; Wansevwan added as Shenandoah's cultivar name",
   "Dec 14: Added 15 historical pawpaw cultivars documented by Kentucky State University and the 'lost pawpaw' lists: Silver Creek, Martin, Fairchild, Betty Wirt, Buckman, Dr; Potter, Rees, Hope's August, Hope's September, Kurle, Gable, Osborne, Van Der Bogart, Mason-WLW and Jumbo",
-  "Dec 26: Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite"
+  "Dec 26: Added 15 historic, mostly lost pawpaw cultivars from the published pawpaw cultivar lists: Shannondale, Tiedke, Propst Early, Cheatwood, Cheely, Endicott, Early Best, Oswald, Roach, Scott, Arkansas Beauty, Hann, Holtwood, Long John, Cox's Favorite",
+  "Dec 31: Back in stock at Beautiful Beginnings Nursery: Benny's Favorite $59.99, Green River Belle $59.99, Honeydew $59.99, IXL $59.99, Jerry's Big Girl $59.99, NC-1 $59.99, Quaker Delight $59.99, Regulus $59.99 and 1 more; Back in stock at One Green World: KSU Atwood $32.95; Back in stock at Territorial Seed Company: Pennsylvania Golden $34.95; Sold out at Northeast Edible Nursery: Allegheny, KSU Atwood, Potomac, Shenandoah, Sunflower, Susquehanna; Sold out at Rock Bridge Trees: Dale, Green River Belle, Jerry's Big Girl, Kentucky Champion, KSU Atwood, KSU Benson, KSU Chappell, KSU Dunnigan and 8 more; Sold out at One Green World: Maria's Joy (166-13), Valley East (VE-21); Sold out at Restoring Eden: Valley East (VE-21); Price changes at One Green World: KSU Benson $32.95 → $39.95; Northeast Edible Nursery: KSU Benson now sold out"
  ],
  "sources": {
   "directories": [
@@ -3088,13 +3083,13 @@
    "id": "northeast-edible--allegheny",
    "variety": "allegheny",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -3106,6 +3101,11 @@
      "date": "2026-09-24",
      "price": 75.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3140,13 +3140,13 @@
    "id": "beautiful-beginnings--bennys-favorite",
    "variety": "bennys-favorite",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/bennys-favorite-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -3164,6 +3164,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -3195,19 +3200,24 @@
    "id": "rock-bridge-trees--dale",
    "variety": "dale",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3215,19 +3225,24 @@
    "id": "rock-bridge-trees--green-river-belle",
    "variety": "green-river-belle",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3235,13 +3250,13 @@
    "id": "beautiful-beginnings--green-river-belle",
    "variety": "green-river-belle",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/green-river-belle-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -3259,6 +3274,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -3272,7 +3292,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/halvin-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 9."
    ],
@@ -3303,7 +3323,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/honeydew-paw-paw-tree/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Sold Out; WC store API is_in_stock false"
    ],
@@ -3338,13 +3358,13 @@
    "id": "beautiful-beginnings--honeydew",
    "variety": "honeydew",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/honeydew-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -3362,6 +3382,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -3393,13 +3418,13 @@
    "id": "beautiful-beginnings--ixl",
    "variety": "ixl",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/ixl-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -3417,6 +3442,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -3424,19 +3454,24 @@
    "id": "rock-bridge-trees--jerrys-big-girl",
    "variety": "jerrys-big-girl",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3444,13 +3479,13 @@
    "id": "beautiful-beginnings--jerrys-big-girl",
    "variety": "jerrys-big-girl",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/jerrys-big-girl-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -3468,6 +3503,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -3475,19 +3515,24 @@
    "id": "rock-bridge-trees--kentucky-champion",
    "variety": "kentucky-champion",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3520,19 +3565,24 @@
    "id": "rock-bridge-trees--ksu-atwood",
    "variety": "ksu-atwood",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3540,13 +3590,13 @@
    "id": "northeast-edible--ksu-atwood",
    "variety": "ksu-atwood",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -3558,6 +3608,11 @@
      "date": "2026-09-24",
      "price": 75.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3571,7 +3626,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/ksu-atwood-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     35.0,
@@ -3605,7 +3660,7 @@
    "price_confirmed": true,
    "url": "https://www.buyshrubsandtrees.com/product-page/ksu-atwood-pawpaw",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     30.0,
@@ -3629,7 +3684,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/paw-paw-ksu-atwood",
    "first_seen": "2026-09-24",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -3686,19 +3741,24 @@
    "id": "rock-bridge-trees--ksu-benson",
    "variety": "ksu-benson",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3706,13 +3766,13 @@
    "id": "northeast-edible--ksu-benson",
    "variety": "ksu-benson",
    "nursery": "northeast-edible",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -3729,6 +3789,11 @@
      "date": "2026-10-22",
      "price": 75.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3761,19 +3826,24 @@
    "id": "rock-bridge-trees--ksu-chappell",
    "variety": "ksu-chappell",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3781,19 +3851,24 @@
    "id": "rock-bridge-trees--ksu-dunnigan",
    "variety": "ksu-dunnigan",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3801,19 +3876,24 @@
    "id": "rock-bridge-trees--ksu-pompers-choice",
    "variety": "ksu-pompers-choice",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3821,13 +3901,13 @@
    "id": "rock-bridge-trees--ky-legend-titan",
    "variety": "ky-legend-titan",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "sold_as": "Kentucky Legend",
    "history": [
@@ -3835,6 +3915,11 @@
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3867,13 +3952,13 @@
    "id": "rock-bridge-trees--lehmans-delight-275-48",
    "variety": "lehmans-delight-275-48",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "sold_as": "Lehman's Delight",
    "history": [
@@ -3881,6 +3966,11 @@
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3919,7 +4009,7 @@
    "price_confirmed": true,
    "url": "https://www.buyshrubsandtrees.com/product-page/mango-pawpaw-tree",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     30.0,
@@ -3937,19 +4027,24 @@
    "id": "rock-bridge-trees--marias-joy-166-13",
    "variety": "marias-joy-166-13",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -3963,7 +4058,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/marias-joy-a-k-a-166-13-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     35.0,
@@ -3997,7 +4092,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/marshmallow-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Oct 3."
    ],
@@ -4076,13 +4171,13 @@
    "id": "beautiful-beginnings--nc-1",
    "variety": "nc-1",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/nc-1-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out for the season as of Oct 11; nursery says it's taking Spring 2027 waitlist signups."
    ],
@@ -4100,6 +4195,11 @@
      "date": "2026-10-11",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -4107,19 +4207,24 @@
    "id": "rock-bridge-trees--nyomis-delicious",
    "variety": "nyomis-delicious",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4133,7 +4238,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/nyomis-delicious-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     35.0,
@@ -4186,19 +4291,24 @@
    "id": "rock-bridge-trees--overleese",
    "variety": "overleese",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4300,7 +4410,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/pennsylvania-golden-4/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 5 (was in stock)."
    ],
@@ -4325,13 +4435,13 @@
    "id": "northeast-edible--potomac",
    "variety": "potomac",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -4343,6 +4453,11 @@
      "date": "2026-09-24",
      "price": 75.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4356,7 +4471,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/prima-paw-paw-tree/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Sep 25."
    ],
@@ -4448,7 +4563,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/quakers-delight-paw-paw-tree/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out since Sep 27."
    ],
@@ -4473,13 +4588,13 @@
    "id": "beautiful-beginnings--quaker-delight",
    "variety": "quaker-delight",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/quaker-delight-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -4497,6 +4612,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -4540,13 +4660,13 @@
    "id": "beautiful-beginnings--regulus",
    "variety": "regulus",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/regulus-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 8 (product page shows Out of Stock)."
    ],
@@ -4564,6 +4684,11 @@
      "date": "2026-10-08",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -4634,7 +4759,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/paw-paw-tree-shenandoah",
    "first_seen": "2026-09-24",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -4662,13 +4787,13 @@
    "id": "northeast-edible--shenandoah",
    "variety": "shenandoah",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -4680,6 +4805,11 @@
      "date": "2026-09-24",
      "price": 75.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4693,7 +4823,7 @@
    "price_confirmed": true,
    "url": "https://www.buyshrubsandtrees.com/product-page/shenandoah-pawpaw-tree",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     30.0,
@@ -4790,19 +4920,24 @@
    "id": "rock-bridge-trees--sunflower",
    "variety": "sunflower",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4810,13 +4945,13 @@
    "id": "northeast-edible--sunflower",
    "variety": "sunflower",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -4828,6 +4963,11 @@
      "date": "2026-09-24",
      "price": 75.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4841,7 +4981,7 @@
    "price_confirmed": true,
    "url": "https://www.buyshrubsandtrees.com/product-page/sunflower-pawpaw-tree",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     30.0,
@@ -4864,13 +5004,13 @@
    "id": "northeast-edible--susquehanna",
    "variety": "susquehanna",
    "nursery": "northeast-edible",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 75.0,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.northeastediblenursery.com/product/grafted-pawpaw-trees/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     20.0,
@@ -4882,6 +5022,11 @@
      "date": "2026-09-24",
      "price": 75.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 75.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4916,19 +5061,24 @@
    "id": "rock-bridge-trees--tropical-treat",
    "variety": "tropical-treat",
    "nursery": "rock-bridge-trees",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 89.0,
    "price_from": false,
    "price_confirmed": false,
    "url": "https://rockbridgetrees.com/product/pawpaws/",
    "first_seen": "2026-09-21",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-09-24",
      "price": 89.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.0,
+     "status": "sold_out"
     }
    ]
   },
@@ -4942,7 +5092,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/tropical-treat-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "ship_est": [
     35.0,
@@ -4970,13 +5120,13 @@
    "id": "beautiful-beginnings--valley-east-ve-21",
    "variety": "valley-east-ve-21",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 59.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/ve-21-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out for the season as of Oct 11; nursery says it's taking Spring 2027 waitlist signups."
    ],
@@ -4994,6 +5144,11 @@
      "date": "2026-10-11",
      "price": 59.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "in_stock"
     }
    ]
   },
@@ -5027,7 +5182,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/x-42-paw-paw-tree/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Sep 25."
    ],
@@ -7808,7 +7963,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/allegheny-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [
     "Back in stock as of Oct 10; 1-gallon size."
    ],
@@ -7839,13 +7994,13 @@
    "id": "one-green-world--ksu-atwood",
    "variety": "ksu-atwood",
    "nursery": "one-green-world",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 32.95,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://onegreenworld.com/product/ksu-atwood-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7872,6 +8027,11 @@
      "date": "2026-11-02",
      "price": 32.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 32.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -7880,12 +8040,12 @@
    "variety": "ksu-benson",
    "nursery": "one-green-world",
    "status": "in_stock",
-   "price": 32.95,
+   "price": 39.95,
    "price_from": true,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://onegreenworld.com/product/ksu-benson-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7907,6 +8067,11 @@
      "date": "2026-10-04",
      "price": 32.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -7920,7 +8085,7 @@
    "price_confirmed": false,
    "url": "https://onegreenworld.com/product/ksu-chappell-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -7960,7 +8125,7 @@
    "price_confirmed": false,
    "url": "https://onegreenworld.com/product/mango-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": "Category page shows Out of stock; product page ambiguous (Add to cart plus Email me when available)",
    "history": [
     {
@@ -7999,13 +8164,13 @@
    "id": "one-green-world--marias-joy-166-13",
    "variety": "marias-joy-166-13",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 32.95,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://onegreenworld.com/product/marias-joy-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -8037,6 +8202,11 @@
      "date": "2026-11-02",
      "price": 32.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 32.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -8050,7 +8220,7 @@
    "price_confirmed": false,
    "url": "https://onegreenworld.com/product/nc-1-pawpaw/",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11077,7 +11247,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/paw-paw-tree-susquehanna-pp",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -11112,7 +11282,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/paw-paw-tree-potomac",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Backordered (\"Add backordered item\" button) as of Oct 10."
    ],
@@ -11154,7 +11324,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/paw-paw-tree-allegheny",
    "first_seen": "2026-09-18",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -12817,7 +12987,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/davis-pawpaw/",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13177,13 +13347,13 @@
    "id": "territorial-seed--pennsylvania-golden",
    "variety": "pennsylvania-golden",
    "nursery": "territorial-seed",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 34.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/pennsylvania-golden",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows Sold Out with a Notify Me option; 5.5-inch pot, available only within the contiguous US."
    ],
@@ -13192,6 +13362,11 @@
      "date": "2026-10-11",
      "price": 34.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.95,
+     "status": "in_stock"
     }
    ],
    "ships": "Late January (when restocked)"
@@ -13206,7 +13381,7 @@
    "price_confirmed": true,
    "url": "https://www.parkseed.com/products/asimina-potomac-pawpaw-27313",
    "first_seen": "2026-10-21",
-   "last_checked": "2026-10-29",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says plants are grafted; sold out when checked."
    ],
@@ -13234,7 +13409,7 @@
    "price_confirmed": true,
    "url": "https://www.parkseed.com/products/asimina-paw-paw-shenandoah-27629",
    "first_seen": "2026-10-21",
-   "last_checked": "2026-10-29",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page does not say whether grafted; sold out when checked."
    ],
@@ -13257,7 +13432,7 @@
    "price_confirmed": true,
    "url": "https://www.parkseed.com/products/asimina-susquehanna-pawpaw-27312",
    "first_seen": "2026-10-21",
-   "last_checked": "2026-10-29",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says plants are grafted; sold out when checked."
    ],
@@ -13285,7 +13460,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/paw-paws/products/mango-paw-paw",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product JSON shows the band-pot variant available."
    ],
@@ -13309,7 +13484,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/paw-paws/products/nc-1-paw-paw-1",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product JSON shows the band-pot variant available."
    ],
@@ -13357,7 +13532,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/paw-paws/products/rebecca-s-gold-paw-paw",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product JSON shows the band-pot variant available."
    ],
@@ -13405,7 +13580,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/mango-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13425,7 +13600,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/florence-white-paw-paw/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13445,7 +13620,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/jerrys-big-girl-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13465,7 +13640,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/lehman-chiffon-pawpaw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13485,7 +13660,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/marias-joy-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13505,7 +13680,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/ksu-atwood-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13525,7 +13700,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/ksu-benson-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13545,7 +13720,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/marshmallow-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13565,7 +13740,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/nyomis-delicious-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13585,7 +13760,7 @@
    "price_confirmed": true,
    "url": "https://perrypawpaws.com/product/overleese-paw-paw-tree/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13599,19 +13774,24 @@
    "id": "restoring-eden--valley-east-ve-21",
    "variety": "valley-east-ve-21",
    "nursery": "restoring-eden",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/pawpaw-ve-21/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-12",
      "price": 39.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.99,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships in 1 to 4 business days",
@@ -13627,7 +13807,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/pawpaw-250-39/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as '250-39', also known as Jerry's Big Girl."
    ],
@@ -13650,7 +13830,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/pawpaw-275-56/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed as '275-56'; the page says growers call it Benny's Favorite."
    ],
@@ -13673,7 +13853,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/bennys-favorite-pawpaw/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock read from the category page (no 'out of stock' label); product page not opened."
    ],
@@ -13689,13 +13869,13 @@
    "id": "one-green-world--valley-east-ve-21",
    "variety": "valley-east-ve-21",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/ve-21-pawpaw/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock read from the category page (no 'out of stock' label); product page not opened."
    ],
@@ -13704,6 +13884,11 @@
      "date": "2026-11-12",
      "price": 39.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -13717,7 +13902,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jerrys-big-girl-pawpaw/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13737,7 +13922,7 @@
    "price_confirmed": true,
    "url": "https://treesofjoy.com/product/marias-joy-pawpaw/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13757,7 +13942,7 @@
    "price_confirmed": true,
    "url": "https://treesofjoy.com/product/pawpaw-allegheny/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13777,7 +13962,7 @@
    "price_confirmed": true,
    "url": "https://treesofjoy.com/product/pawpaw-ksu-benson/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13797,7 +13982,7 @@
    "price_confirmed": true,
    "url": "https://treesofjoy.com/product/pawpaw-ksu-chappel/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -13817,7 +14002,7 @@
    "price_confirmed": true,
    "url": "https://treesofjoy.com/product/pawpaw-taytoo/",
    "first_seen": "2026-11-12",
-   "last_checked": "2026-11-12",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {

@@ -1,21 +1,14 @@
 {
  "fruit": "raspberry",
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "scope": "Specialty raspberries only: black, purple, gold/yellow, thornless or otherwise unusual. Ordinary red types (Heritage, Caroline, Joan J, Polana, Encore, Nova, Latham, Killarney and similar) are deliberately left out.",
  "last_run": {
-  "date": "2026-12-28",
-  "summary": "Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy).",
-  "gaps": [
-   "Most heirloom additions rest on 1900s manuals; no current nursery stock found for them tonight.",
-   "Two chestofbooks pages needed a search link before they could be opened."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Greenwood Nursery: Cumberland $9.95. Back in stock at Ison's Nursery & Vineyard: Royalty $8.95. Back in stock at Johnny's Selected Seeds: Royalty $72.45. Back in stock at Wayside Gardens: Royalty $42.95.",
+  "gaps": [],
   "checked": [],
-  "held": [
-   "new variety glen-lyon: breeder/award without a source url (added without them)"
-  ],
-  "notes": [
-   "Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy)"
-  ]
+  "held": [],
+  "notes": []
  },
  "history_log": [
   "Sep 22: seeded from Double A Vineyards, Edible Landscaping, Raintree Nursery and Indiana Berry.",
@@ -53,7 +46,8 @@
   "Nov 22: Catalog: added gold Kiwigold, Graton Gold and Goldie; Black Allegany, Huron, Dundee and New Logan; Purple Sodus, Clyde, Amethyst and Estate; And the thornless red Glen Ample",
   "Dec 4: Added 14 specialty raspberries: black Earlysweet, Black Knight, John Robertson, Plum Farmer, Lowden, Ebonee and Shuttleworth; Purple Columbian; Gold All Gold, Valentina, Golden Everest, Golden Queen and Twotimer Sugana Yellow; And the thornless dwarf Raspberry Shortcake",
   "Dec 16: Added 15 named raspberries to the catalog: Haut, Morrison, Somo, Explorer, Litacz, Marion (purple raspberry), Wyoming, Autumn Passion, Autumn Amber, AlpenGold, Yellow Antwerp, Brinckle's Orange, Poranna Rosa, Shaffer's Colossal, Kansas; Glen Coe is now recorded as another name for Glencoe",
-  "Dec 28: Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy)"
+  "Dec 28: Added 12 heirloom black and purple raspberries from early-1900s horticultural manuals (Gregg, Souhegan, Palmer, Ohio, Mills, Hilborn, Doolittle, Lovett, Smith Prolific, Nemaha, Earhart, Cardinal) and two spine-free Scottish reds (Glen Lyon, Glen Moy)",
+  "Dec 31: Back in stock at Greenwood Nursery: Cumberland $9.95; Back in stock at Ison's Nursery & Vineyard: Royalty $8.95; Back in stock at Johnny's Selected Seeds: Royalty $72.45; Back in stock at Wayside Gardens: Royalty $42.95"
  ],
  "sources": {
   "directories": [
@@ -2928,7 +2922,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/niwot-black-raspberry/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restock expected with spring 2027 inventory in June."
    ],
@@ -3949,7 +3943,7 @@
    "price_confirmed": true,
    "url": "https://www.slngrow.com/products/brandywine-purple-raspberry",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shipped Spring 2027."
    ],
@@ -5047,7 +5041,7 @@
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/potted-royalty-purple-raspberry-plants-sweet-great-flavor-productive",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "6-8 month starter plant $24.95 (sale); 2-year potted plant $32.95."
    ],
@@ -5163,7 +5157,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/jewel-black-raspberry-plant",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "“Inventory on the way.”"
    ],
@@ -5185,7 +5179,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/niwot-everbearing-black-raspberry-bundles",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed price ($21.99) is for a 2-plant bundle; no standalone single-plant price published."
    ],
@@ -5284,7 +5278,7 @@
    "price_confirmed": true,
    "url": "https://www.pixiesgardens.com/products/black-raspberry-plants",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "1-gallon single-plant price; all sizes sold out."
    ],
@@ -5384,13 +5378,13 @@
    "id": "greenwood--cumberland",
    "variety": "cumberland",
    "nursery": "greenwood",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 9.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.greenwoodnursery.com/products/cumberland-black-raspberry-plants",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows Sold out; estimated to ship in November."
    ],
@@ -5409,9 +5403,15 @@
      "date": "2026-11-05",
      "price": 9.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 9.95,
+     "status": "in_stock"
     }
    ],
-   "ships": "Estimated to ship in November"
+   "ships": "Estimated to ship in November",
+   "was_price": 11.95
   },
   {
    "id": "migardener--royalty",
@@ -5423,7 +5423,7 @@
    "price_confirmed": true,
    "url": "https://migardener.com/collections/dormant-plants/products/royalty-purple-raspberry",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5472,19 +5472,24 @@
    "id": "isons--royalty",
    "variety": "royalty",
    "nursery": "isons",
-   "status": "sold_out",
-   "price": null,
+   "status": "in_stock",
+   "price": 8.95,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://isons.com/?p=141525",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-05",
      "price": null,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 8.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -5590,7 +5595,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/organic-raspberry-anne-golden-ea",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page shows Add to cart (pre-order), $34.99"
    ],
@@ -5640,7 +5645,7 @@
    "price_confirmed": true,
    "url": "https://springhillnursery.com/products/jewel-raspberry",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out; pre-order shown, \"ships in spring.\" Not on restricted-state list (AE, AK, GU, HI, PR)."
    ],
@@ -5684,13 +5689,13 @@
    "id": "johnnys-seeds--royalty",
    "variety": "royalty",
    "nursery": "johnnys-seeds",
-   "status": "unconfirmed",
-   "price": null,
+   "status": "in_stock",
+   "price": 72.45,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://www.johnnyseeds.com/fruits/raspberry/royalty-purple-raspberry-plants-5037.html",
    "first_seen": "2026-10-08",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed for sale; price and stock status not shown on the product page as fetched Oct 8, 2026."
    ],
@@ -5699,6 +5704,11 @@
      "date": "2026-10-08",
      "price": null,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 72.45,
+     "status": "in_stock"
     }
    ]
   },
@@ -5780,7 +5790,7 @@
    "price_confirmed": true,
    "url": "https://plantaddicts.com/jewel-black-raspberry-bush",
    "first_seen": "2026-10-10",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "#2 pot size. Ships lower 48 except AZ, CA, ID, MT, NV, OR, UT, WA."
    ],
@@ -5831,7 +5841,7 @@
    "price_confirmed": true,
    "url": "https://springhillnursery.com/products/anne-raspberry",
    "first_seen": "2026-10-13",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out; pre-order, ships in spring. Not shippable to AE, AK, GU, HI, PR."
    ],
@@ -5858,13 +5868,13 @@
    "id": "waysidegardens--royalty",
    "variety": "royalty",
    "nursery": "waysidegardens",
-   "status": "sold_out",
-   "price": 35.95,
+   "status": "in_stock",
+   "price": 42.95,
    "price_from": false,
-   "price_confirmed": false,
+   "price_confirmed": true,
    "url": "https://www.waysidegardens.com/products/rubus-royalty-raspberry-27609-pk-3",
    "first_seen": "2026-10-13",
-   "last_checked": "2026-10-26",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out; sale price shown."
    ],
@@ -5873,6 +5883,11 @@
      "date": "2026-10-13",
      "price": 35.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 42.95,
+     "status": "in_stock"
     }
    ],
    "sold_as": "bare root; pack size not stated (SKU suggests a 3-pack)"
@@ -5933,7 +5948,7 @@
    "price_confirmed": true,
    "url": "https://blessingsgrowmeadows.com/products/tahi-thornless-black-raspberry",
    "first_seen": "2026-10-23",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out as of Oct 23; shipping would begin in March."
    ],

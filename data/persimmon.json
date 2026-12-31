@@ -1,23 +1,18 @@
 {
  "fruit": "persimmon",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "scope": "Named, grafted persimmons for zone 6b: American persimmon (Diospyros virginiana) cultivars, American × Asian hybrids, and Asian (D. kaki) cultivars only when a seller rates them hardy to zone 6. Most Asian types (Fuyu, Jiro, Hachiya, Giombo, Tamopan and similar) are rated zone 7+ and are left out; so are ungrafted seedlings.",
  "last_run": {
-  "date": "2026-12-30",
-  "summary": "Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red.",
-  "gaps": [
-   "Caramel Cocktail (Gurney's, 'own-root' American persimmon) skipped: unclear whether it is a grafted named clone.",
-   "Sheng (no zone given), Coffeecake, Oriole and Cardinal (zone 7+) left out.",
-   "Gora Rogers, Dr. Kazas, Omaha, Superossiyanka, Sovietski, Mechta, Evelyn, Harvest Moon, Smeech, Dooley: named in sources but too little description to add.",
-   "England's Orchard, Grimo Nut and several Edible Landscaping product pages could not be opened directly tonight."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Advanced Nursery Growers: Nikita's Gift $42.90. Back in stock at Beautiful Beginnings Nursery: Early Jewel $54.99, DEC Goliath $64.99, Valeene Beauty $54.99. Back in stock at Restoring Eden: Meader $39.99. Back in stock at Roots to Fruits Nursery: Rosseyanka $47, Prok $47, Meader $47, Early Golden $47, Deer Candy $47. Sold out at The Farm Connection: Nikita's Gift. Sold out at Beautiful Beginnings Nursery: Celebrity (U20A). Sold out at Blue Hill Wildlife Nursery: Tin Cup, Szukis. Sold out at Madison Citrus Nursery: Kasandra. Price changes at One Green World: Saijo $44.95 → $69.95. Price changes at Advanced Nursery Growers: Deer Magnet $49 → $53.90. New listings at Roots to Fruits Nursery: Deer Magnet ($47). Madison Citrus Nursery: Prok now sold out, Zhima Khurma (NB-02) now sold out, Saijo now sold out.",
+  "gaps": [],
   "checked": [],
   "held": [
-   "new variety kuji-naja: breeder/award without a source url (added without them)"
+   "madison-citrus--nikitas-gift: price 34.99 -> 64.99 is a 86% move",
+   "perfect-plants--saijo: price 49.95 -> 104.95 is a 110% move",
+   "madison-citrus--sosnovskaya: price 34.99 -> 64.99 is a 86% move"
   ],
-  "notes": [
-   "Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red"
-  ]
+  "notes": []
  },
  "history_log": [
   "Sep 15: hybrid persimmons first tracked alongside Asian pears (Madison Citrus, One Green World, Stark Bro's).",
@@ -55,7 +50,8 @@
   "Nov 24: Added 15 persimmons from cultivar histories and seller pages: American Killen, Wabash, Penland, Florence, Buhrman, Lambert, Keener, Golden Supreme, Ennis, Craggs, Knowles and SFES, plus zone-6-rated Asian Tecumseh, Miss Kim and Tam Kam; Lehman Delight noted as another name for 100-46",
   "Dec 6: Added 14 persimmons: Woolbright, Festimoon, California, Marion, Beaver, William, Hicks, Osage (H-69A), McCampbell, Dar Sofiyivky, Pamyati Chernyaeva, David's Kandy, Kolhospnytsia and Patapsco; Russian Beauty recorded as another name for Rosseyanka",
   "Dec 18: Added nine persimmons: Asian Ichi-Ki-Kei-Jiro, Maekawa Jiro and Chinebuli (sellers rate them to zone 6), hybrids Sestronka, Mount Goverla and Bozhii Dar, and American Jenny's Early, Jon's Pride and Pipher",
-  "Dec 30: Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red"
+  "Dec 30: Added nine persimmons: Asian Smith's Best, Fire Crystal and Hira Tanenashi (sellers rate them to zone 6), hybrids Calliope, Pamjat Pasenkova, 400-5 and Kuji Naja, and American Pieper and Geneva Red",
+  "Dec 31: Back in stock at Advanced Nursery Growers: Nikita's Gift $42.90; Back in stock at Beautiful Beginnings Nursery: Early Jewel $54.99, DEC Goliath $64.99, Valeene Beauty $54.99; Back in stock at Restoring Eden: Meader $39.99; Back in stock at Roots to Fruits Nursery: Rosseyanka $47, Prok $47, Meader $47, Early Golden $47, Deer Candy $47; Sold out at The Farm Connection: Nikita's Gift; Sold out at Beautiful Beginnings Nursery: Celebrity (U20A); Sold out at Blue Hill Wildlife Nursery: Tin Cup, Szukis; Sold out at Madison Citrus Nursery: Kasandra; Price changes at One Green World: Saijo $44.95 → $69.95; Price changes at Advanced Nursery Growers: Deer Magnet $49 → $53.90; New listings at Roots to Fruits Nursery: Deer Magnet ($47); Madison Citrus Nursery: Prok now sold out, Zhima Khurma (NB-02) now sold out, Saijo now sold out"
  ],
  "sources": {
   "directories": [
@@ -3083,7 +3079,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/great-wall-persimmon",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3579,12 +3575,12 @@
    "variety": "saijo",
    "nursery": "one-green-world",
    "status": "in_stock",
-   "price": 44.95,
+   "price": 69.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/saijo-asian-persimmon/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Restocked as of Oct 9, 2026, at a higher price ($44.95, was $34.95). Seller rates it hardy to zone 7, but other sellers list it zone 6."
    ],
@@ -3597,6 +3593,11 @@
     {
      "date": "2026-10-09",
      "price": 44.95,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.95,
      "status": "in_stock"
     }
    ]
@@ -3631,7 +3632,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/nikitas-gift-hybrid-persimmon/",
    "first_seen": "2026-09-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3656,7 +3657,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/rosseyanka-persimmon-tree-for-sale",
    "first_seen": "2026-09-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "16 in stock Sep 25 (was $34.99 on Sep 15)."
    ],
@@ -4662,7 +4663,7 @@
    "price_confirmed": true,
    "url": "https://rockbridgetrees.com/product/jt-02-mikkusu-persimmon/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "$69–$89; call for availability."
    ],
@@ -4689,7 +4690,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/great-wall-persimmon-tree",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Only 2-3 ft ($84.95) and 3-4 ft sizes in stock; low stock."
    ],
@@ -5770,13 +5771,13 @@
    "id": "farm-connection--nikitas-gift",
    "variety": "nikitas-gift",
    "nursery": "farm-connection",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 49.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://tfcnursery.com/products/persimmon-hybrid-nikitas-gift-bare-root",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says check back in October to pre-order for Spring 2027; add to cart shown"
    ],
@@ -5795,6 +5796,11 @@
      "date": "2026-11-02",
      "price": 49.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 49.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Spring 2027 pre-order"
@@ -5809,7 +5815,7 @@
    "price_confirmed": true,
    "url": "https://tfcnursery.com/products/persimmon-american-early-golden-bare-root",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says check back in October to pre-order for Spring 2027; add to cart shown"
    ],
@@ -5972,7 +5978,7 @@
    "price_confirmed": true,
    "url": "https://plantmegreen.com/products/persimmon-trees-astringent-rosseyaka",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "All pot sizes sold out."
    ],
@@ -5994,7 +6000,7 @@
    "price_confirmed": true,
    "url": "https://plantmegreen.com/products/persimmon-trees-nikitas-gift",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Both pot sizes sold out."
    ],
@@ -6016,7 +6022,7 @@
    "price_confirmed": true,
    "url": "https://www.buypottedplants.com/product-page/deer-candy-persimmon",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6030,13 +6036,13 @@
    "id": "advanced-nursery-growers--nikitas-gift",
    "variety": "nikitas-gift",
    "nursery": "advanced-nursery-growers",
-   "status": "sold_out",
-   "price": 39.0,
+   "status": "in_stock",
+   "price": 42.9,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.advancednurserygrowers.com/products/persimmon-nikitas-gift",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Add to Cart works, 6 items left; local pickup, shipping limited to 3-gal or smaller, call first"
    ],
@@ -6045,6 +6051,11 @@
      "date": "2026-11-05",
      "price": 39.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 42.9,
+     "status": "in_stock"
     }
    ]
   },
@@ -6053,12 +6064,12 @@
    "variety": "deer-magnet",
    "nursery": "advanced-nursery-growers",
    "status": "in_stock",
-   "price": 49.0,
+   "price": 53.9,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://www.advancednurserygrowers.com/products/deer-magnet-persimmon",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "3 gal 3-4 ft $49; under 2 ft size sold out."
    ],
@@ -6077,6 +6088,11 @@
      "date": "2026-10-20",
      "price": 49.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 53.9,
+     "status": "in_stock"
     }
    ]
   },
@@ -6084,17 +6100,24 @@
    "id": "roots-to-fruits--deer-magnet",
    "variety": "deer-magnet",
    "nursery": "roots-to-fruits",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 47.0,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/deer-magnet-persimmon-tree",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out; site offers 'notify me' for restock."
    ],
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
+    }
+   ],
+   "was_price": 51.0
   },
   {
    "id": "englands-orchard--100-45",
@@ -6133,7 +6156,7 @@
    "price_confirmed": true,
    "url": "https://treepeony.com/products/persimmon-steiermark-available-for-summer-fall-2021",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-05",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6197,7 +6220,7 @@
    "price_confirmed": true,
    "url": "https://bowerandbranch.com/products/garretson-common-persimmon-treeling",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out; site lists an expected ship window of Spring 2026."
    ],
@@ -6241,7 +6264,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/persimmon-tree-nikitas-gift-tg",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed with 37 units in stock. Hardy to zone 5 per Logee's listing; cannot ship to CA."
    ],
@@ -6263,7 +6286,7 @@
    "price_confirmed": true,
    "url": "https://treesofantiquity.com/products/saijo-persimmon",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "In stock; orders now ship for the 2027 bareroot season."
    ],
@@ -6323,7 +6346,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/nikitas-gift-persimmon-tree",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out in all sizes as of Oct 7."
    ],
@@ -6594,13 +6617,13 @@
    "id": "beautiful-beginnings--celebrity",
    "variety": "celebrity",
    "nursery": "beautiful-beginnings",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 54.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/u20a-celebrity-american-persimmon/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6609,6 +6632,11 @@
      "date": "2026-10-15",
      "price": 54.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 54.99,
+     "status": "sold_out"
     }
    ],
    "sold_as": "Small (8-12 in.) potted/bareroot; Medium (1-2 ft) and Large (2-3 ft) cost more, up to $74.99"
@@ -6623,7 +6651,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/mohler-american-persimmon/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6640,13 +6668,13 @@
    "id": "beautiful-beginnings--early-jewel",
    "variety": "early-jewel",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 54.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/early-jewel-american-persimmon-2/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6655,6 +6683,11 @@
      "date": "2026-10-15",
      "price": 54.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 54.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Small (8-12 in.) potted/bareroot; Medium (1-2 ft) and Large (2-3 ft) cost more, up to $74.99"
@@ -6663,13 +6696,13 @@
    "id": "beautiful-beginnings--dec-goliath",
    "variety": "dec-goliath",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
-   "price": 54.99,
+   "status": "in_stock",
+   "price": 64.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/dec-goliath-american-persimmon-2/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6678,6 +6711,11 @@
      "date": "2026-10-15",
      "price": 54.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 64.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Small (8-12 in.) potted/bareroot; Medium (1-2 ft) and Large (2-3 ft) cost more, up to $74.99"
@@ -6686,13 +6724,13 @@
    "id": "beautiful-beginnings--valeene-beauty",
    "variety": "valeene-beauty",
    "nursery": "beautiful-beginnings",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 54.99,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/valeene-beauty-american-persimmon/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6701,6 +6739,11 @@
      "date": "2026-10-15",
      "price": 54.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 54.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "Small (8-12 in.) potted/bareroot; Medium (1-2 ft) and Large (2-3 ft) cost more, up to $74.99"
@@ -6709,19 +6752,24 @@
    "id": "blue-hill--tin-cup",
    "variety": "tin-cup",
    "nursery": "blue-hill",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://bluehillwildlifenursery.com/product/tin-cup-persimmons/",
    "first_seen": "2026-10-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-25",
      "price": 39.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships spring 2027 (pick the date)",
@@ -6731,19 +6779,24 @@
    "id": "blue-hill--szukis",
    "variety": "szukis",
    "nursery": "blue-hill",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.95,
    "price_from": true,
    "price_confirmed": true,
    "url": "https://bluehillwildlifenursery.com/product/szukis-persimmons/",
    "first_seen": "2026-10-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-10-25",
      "price": 39.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships spring 2027 (pick the date)",
@@ -6759,7 +6812,7 @@
    "price_confirmed": true,
    "url": "https://bluehillwildlifenursery.com/product/yates-persimmons-tree/",
    "first_seen": "2026-10-25",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6781,7 +6834,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/persimmon-nikitas-gift-4-5-tall/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6802,7 +6855,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-early-golden/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6817,13 +6870,13 @@
    "id": "restoring-eden--meader",
    "variety": "meader",
    "nursery": "restoring-eden",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 39.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-meader/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6835,6 +6888,11 @@
      "date": "2026-11-19",
      "price": 39.99,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.99,
+     "status": "in_stock"
     }
    ],
    "sold_as": "1-gallon, grafted on American persimmon rootstock"
@@ -6849,7 +6907,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/persimmon-prairie-gem/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6870,7 +6928,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-prairie-star/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6891,7 +6949,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-prairie-sun/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6912,7 +6970,7 @@
    "price_confirmed": false,
    "url": "https://restoringeden.co/product/american-persimmon-tree-szukis/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock status could not be read from the product page."
    ],
@@ -6934,13 +6992,13 @@
    "id": "madison-citrus--prok",
    "variety": "prok",
    "nursery": "madison-citrus",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": 34.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/prok-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows 'More Are Growing' with no stock count; status unconfirmed."
    ],
@@ -6949,6 +7007,11 @@
      "date": "2026-11-18",
      "price": 34.99,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.99,
+     "status": "sold_out"
     }
    ],
    "sold_as": "1-gallon grafted tree, 18-30 in"
@@ -6980,13 +7043,13 @@
    "id": "madison-citrus--zhima-khurma",
    "variety": "zhima-khurma",
    "nursery": "madison-citrus",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": 34.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/zima-khurma-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows 'More Are Growing' with no stock count; status unconfirmed. Listed as 'Zima Khurma'."
    ],
@@ -6995,6 +7058,11 @@
      "date": "2026-11-18",
      "price": 34.99,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.99,
+     "status": "sold_out"
     }
    ],
    "sold_as": "1-gallon grafted tree, 18-30 in"
@@ -7003,13 +7071,13 @@
    "id": "madison-citrus--saijo",
    "variety": "saijo",
    "nursery": "madison-citrus",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": 34.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/saijo-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows 'More Are Growing' with no stock count; status unconfirmed."
    ],
@@ -7018,6 +7086,11 @@
      "date": "2026-11-18",
      "price": 34.99,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.99,
+     "status": "sold_out"
     }
    ],
    "sold_as": "1-gallon grafted tree, 18-30 in"
@@ -7032,7 +7105,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/journey-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says 5 available."
    ],
@@ -7049,13 +7122,13 @@
    "id": "madison-citrus--kasandra",
    "variety": "kasandra",
    "nursery": "madison-citrus",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 59.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/kasandra-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says 3 available."
    ],
@@ -7064,6 +7137,11 @@
      "date": "2026-11-18",
      "price": 59.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 59.99,
+     "status": "sold_out"
     }
    ],
    "sold_as": "1-gallon grafted tree, 18-30 in"
@@ -7072,13 +7150,13 @@
    "id": "roots-to-fruits--rosseyanka",
    "variety": "rosseyanka",
    "nursery": "roots-to-fruits",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 47.0,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/rosseyanka-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7087,21 +7165,27 @@
      "date": "2026-11-18",
      "price": 47.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
     }
    ],
-   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)"
+   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)",
+   "was_price": 51.0
   },
   {
    "id": "roots-to-fruits--prok",
    "variety": "prok",
    "nursery": "roots-to-fruits",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 47.0,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/prok-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7110,21 +7194,27 @@
      "date": "2026-11-18",
      "price": 47.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
     }
    ],
-   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)"
+   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)",
+   "was_price": 51.0
   },
   {
    "id": "roots-to-fruits--meader",
    "variety": "meader",
    "nursery": "roots-to-fruits",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 47.0,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/meader-persimmon-tree",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7133,21 +7223,27 @@
      "date": "2026-11-18",
      "price": 47.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
     }
    ],
-   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)"
+   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)",
+   "was_price": 51.0
   },
   {
    "id": "roots-to-fruits--early-golden",
    "variety": "early-golden",
    "nursery": "roots-to-fruits",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 47.0,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/early-golden-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7156,21 +7252,27 @@
      "date": "2026-11-18",
      "price": 47.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
     }
    ],
-   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)"
+   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)",
+   "was_price": 51.0
   },
   {
    "id": "roots-to-fruits--deer-candy",
    "variety": "deer-candy",
    "nursery": "roots-to-fruits",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 47.0,
    "price_from": true,
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/deer-candy-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-11-18",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7179,9 +7281,15 @@
      "date": "2026-11-18",
      "price": 47.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 47.0,
+     "status": "in_stock"
     }
    ],
-   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)"
+   "sold_as": "5-6 ft bare-root grafted tree (price range $47-$65 by size)",
+   "was_price": 51.0
   }
  ]
 }

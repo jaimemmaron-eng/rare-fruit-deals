@@ -1,29 +1,24 @@
 {
  "fruit": "perennial",
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "scope": "Perennial vegetables that overwinter in the ground in zone 6b/7a (Annandale, NJ) and are sold by mail: asparagus, rhubarb, horseradish, sunchokes, perennial onions and leeks, skirret, groundnut, crosnes, sea kale, Good King Henry, sorrels, Turkish rocket, perennial kale, sochan, lovage, Caucasian mountain spinach, nettles, fuki, ostrich fern and similar crops. Every form is tracked: live plants, crowns, tubers, root cuttings and seed packets. Named cultivars are listed separately from the plain species, and seed packets are listed separately from plants. Left out: crops that don't survive a zone 6 winter outdoors (yacon, oca, mashua, tree collards, globe artichoke), ordinary annual vegetables, and culinary herbs.",
  "last_run": {
-  "date": "2026-12-25",
-  "summary": "Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb. Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed). I'itoi onion and SESE Purple potato onion.",
-  "gaps": [
-   "Wikipedia's rhubarb cultivar list could not be opened",
-   "Profusion sorrel, Moritz walking onion and German sunchoke cultivars (Gute Gelbe, Rote Zonenkugel, Waldspindel) not added: no usable variety description opened, or no sign of US mail-order availability",
-   "Baker Creek's Amanda Hershberger multiplier onion page failed to load"
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at Planting Justice: Good King Henry $11, Crosnes $10, Earth chestnut $10. Back in stock at Strictly Medicinal Seeds: Lovage seeds $5.14. Back in stock at Experimental Farm Network: Turkish rocket seeds $4, Skirret seeds $5, Patience dock seeds $3.75, Fuki $12. Back in stock at Sow True Seed: Sochan seeds $3.95. Sold out at One Green World: Purple Passion asparagus. Sold out at Strictly Medicinal Seeds: Skirret. Sold out at Experimental Farm Network: Billington sea kale. Sold out at Plant Detectives: Sochan. Price changes at One Green World: Sea kale $13.95 → $16.95, Sunchoke $12.95 → $17.95. Price changes at Planting Justice: Horseradish $8 → $9, Red Welsh onion $9 → $10, Welsh onion $8 → $9, Stinging nettle $8 → $9, McCullar's White walking onion $10 → $11, Han Chung garlic chives $10 → $11. Price changes at Experimental Farm Network: Nodding onion seeds $4 → $4.50. Experimental Farm Network: Lovage seeds now sold out.",
+  "gaps": [],
   "checked": [],
-  "held": [],
-  "notes": [
-   "Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb",
-   "Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed)",
-   "I'itoi onion and SESE Purple potato onion"
-  ]
+  "held": [
+   "strictly-medicinal--nettle: price 13.6 -> 108.8 is a 700% move"
+  ],
+  "notes": []
  },
  "history_log": [
   "Nov 13: New listings at One Green World: Sea kale ($13.95), Colewort (sold out), Skirret (sold out), Sunchoke ($12.95), Victoria rhubarb (sold out), Purple Passion asparagus ($19.95), Sweet Purple asparagus (sold out), Mary Washington asparagus (sold out) and 8 more; New listings at Planting Justice: Horseradish ($8), Red Welsh onion ($9), Welsh onion ($8), Stinging nettle ($8), McCullar's White walking onion ($10), Han Chung garlic chives ($10), Good King Henry (sold out), Perennial leek (sold out) and 20 more; New listings at Strictly Medicinal Seeds: Skirret ($13.60), Good King Henry (sold out), French sorrel (sold out), Walking onion ($9.90), Bear's garlic (sold out), Garlic chives ($13.60), Lovage ($13.60), Asparagus ($13.60) and 14 more; New listings at Experimental Farm Network: Turkish rocket seeds (sold out), Skirret seeds (sold out), Good King Henry seeds (sold out), Homesteader's Kaleidoscopic Perennial kale seeds ($5), The Next Homesteader's Kaleidoscopic Perennial kale seeds ($5.25), Welsh onion seeds ($4), Nodding onion seeds ($4), Garlic chives seeds ($3.75) and 8 more; New listings at Truelove Seeds: Skirret seeds ($5), Stinging nettle seeds ($5); New listings at Prairie Moon Nursery: Sochan seeds ($3.50); New listings at Sow True Seed: Sochan seeds (sold out); New listings at Cultivariable: Skirret seeds (sold out); New listings at Baker Creek Heirloom Seeds: Mary Washington asparagus seeds ($3.25), Conover's Colossal asparagus seeds ($4), Précoce d'Argenteuil asparagus seeds ($4), Green de Belleville sorrel seeds ($3.50), Red-veined sorrel seeds ($3.50); New listings at Territorial Seed Company: Sea kale ($24.95), Kosmic Kale ($8.65), Walking onion ($19.95), Sunchoke ($24.95), Crimson Red rhubarb ($20.95), Millennium asparagus ($44.95), Purple Passion asparagus ($44.95), Walker Deluxe asparagus ($44.95) and 7 more; New listings at Edible Acres: Sochan (sold out), Sea kale (sold out), Good King Henry (sold out), Horseradish (sold out), Garden sorrel (sold out), Groundnut (sold out), Crosnes (sold out), Turkish rocket (sold out) and 2 more; New listings at Fedco Seeds: Garden sorrel seeds (closed for the season), Turkish rocket seeds (closed for the season), Good King Henry seeds (sold out), Sea kale seeds (sold out), Caucasian mountain spinach seeds (sold out), Skirret seeds (sold out); New listings at Fedco Trees: Millennium asparagus (unconfirmed); New listings at Plant Detectives: Sochan ($19.99); New listings at Johnny's Selected Seeds: Mary Washington asparagus ($53), Tallems asparagus ($53.35), Millennium asparagus ($55.25); New listings at Grow Organic: Purple Passion asparagus (sold out), Atlas asparagus (sold out), Mary Washington asparagus (sold out), Crimson Red rhubarb (sold out), Horseradish (sold out), Sunchoke (sold out); New listings at Raintree Nursery: Purple Passion asparagus (sold out), Millennium asparagus (sold out); Added three new sellers, Johnny's Selected Seeds (Mary Washington, Tallems and Millennium asparagus crowns), Grow Organic (Purple Passion, Atlas and Mary Washington asparagus, Crimson Red rhubarb, horseradish cuttings, sunchoke tubers) and Raintree Nursery (Purple Passion and Millennium asparagus); Grow Organic and Raintree are sold out until spring pre-order",
   "Nov 19: Catalog deep dive on perennial vegetables added six asparagus (Jersey Giant, Jersey Supreme, Apollo, Viking, Pacific Purple, Pacific 2000), five rhubarbs (Canada Red, Valentine, MacDonald, Cherry Red, Timperley Early) and four sunchokes (Dwarf Sunray, Jack's Copperclad, Beaver Valley Purple, Clearwater)",
   "Dec 1: Added 15 named perennial vegetables: Glaskin's Perpetual rhubarb (plants and seed), Holstein Bloodred, Sutton's Seedless and German Wine rhubarb; French Mammoth White, Columbia, Golden Nugget, Smooth Garnet, Skorospelka and Sugar Ball sunchokes; Big Top and Maliner Kren horseradish; And Guelph Eclipse and Guelph Equinox asparagus; 'Guelph Millennium' added as an alias of Millennium asparagus",
   "Dec 13: Catalog deep dive added seven rhubarbs (Fulton's Strawberry Surprise, Raspberry Red, Stockbridge Arrow, Reed's Early Superb, Hawke's Champagne, Riverside Giant, Sunrise), three asparagus (Gijnlim, Backlim, Guelph Galaxy), Lily White sea kale (plants and seed), Green Mountain Multiplier potato onion and Catawissa and Brown Catawissa walking onions",
-  "Dec 25: Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb; Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed); I'itoi onion and SESE Purple potato onion"
+  "Dec 25: Added Cawood Delight, Starkrimson, Cherry Wine, Strawberry, Grandad's Favourite and Livingstone rhubarb; Jersey Gem, Jersey Centennial and Erasmus asparagus (plants and seed); I'itoi onion and SESE Purple potato onion",
+  "Dec 31: Back in stock at Planting Justice: Good King Henry $11, Crosnes $10, Earth chestnut $10; Back in stock at Strictly Medicinal Seeds: Lovage seeds $5.14; Back in stock at Experimental Farm Network: Turkish rocket seeds $4, Skirret seeds $5, Patience dock seeds $3.75, Fuki $12; Back in stock at Sow True Seed: Sochan seeds $3.95; Sold out at One Green World: Purple Passion asparagus; Sold out at Strictly Medicinal Seeds: Skirret; Sold out at Experimental Farm Network: Billington sea kale; Sold out at Plant Detectives: Sochan; Price changes at One Green World: Sea kale $13.95 → $16.95, Sunchoke $12.95 → $17.95; Price changes at Planting Justice: Horseradish $8 → $9, Red Welsh onion $9 → $10, Welsh onion $8 → $9, Stinging nettle $8 → $9, McCullar's White walking onion $10 → $11, Han Chung garlic chives $10 → $11; Price changes at Experimental Farm Network: Nodding onion seeds $4 → $4.50; Experimental Farm Network: Lovage seeds now sold out"
  ],
  "sources": {
   "directories": [
@@ -3524,16 +3519,21 @@
    "variety": "sea-kale",
    "nursery": "one-green-world",
    "status": "in_stock",
-   "price": 13.95,
+   "price": 16.95,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/sea-kale/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 13.95,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 16.95,
      "status": "in_stock"
     }
    ],
@@ -3549,7 +3549,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/giant-sea-kale/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3571,7 +3571,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/skirret/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3587,19 +3587,25 @@
    "variety": "sunchoke",
    "nursery": "one-green-world",
    "status": "in_stock",
-   "price": 12.95,
+   "price": 17.95,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/sunchoke/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 12.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 17.95,
+     "status": "in_stock"
     }
-   ]
+   ],
+   "was_price": 21.95
   },
   {
    "id": "one-green-world--victoria-rhubarb",
@@ -3610,7 +3616,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/victoria-rhubarb/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3625,18 +3631,23 @@
    "id": "one-green-world--purple-passion-asparagus",
    "variety": "purple-passion-asparagus",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 19.95,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/purple-passion-asparagus/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 19.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -3649,7 +3660,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/sweet-purple-asparagus/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3668,7 +3679,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/mary-washington-asparagus/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3687,7 +3698,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jersey-knight-asparagus/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3706,7 +3717,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/kosmic-kale-perennial-kale/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3726,7 +3737,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/taunton-deane-tree-kale/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3746,7 +3757,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/homesteaders-kaleidoscopic-perennial-kale-grex/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "Shipping for a seed-only order isn't published; estimated."
    ],
@@ -3773,7 +3784,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/green-fuki/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3794,7 +3805,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/ostrich-fern/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3814,7 +3825,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/egyptian-walking-onion/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3835,7 +3846,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/garlic-chives/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3851,16 +3862,21 @@
    "variety": "horseradish",
    "nursery": "planting-justice",
    "status": "in_stock",
-   "price": 8,
+   "price": 9.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/horseradish-armoracia-rusticana-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 8,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 9.0,
      "status": "in_stock"
     }
    ],
@@ -3871,16 +3887,21 @@
    "variety": "red-welsh-onion",
    "nursery": "planting-justice",
    "status": "in_stock",
-   "price": 9,
+   "price": 10.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/red-welsh-bunching-onion",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 9,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 10.0,
      "status": "in_stock"
     }
    ],
@@ -3892,16 +3913,21 @@
    "variety": "welsh-onion",
    "nursery": "planting-justice",
    "status": "in_stock",
-   "price": 8,
+   "price": 9.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/white-welsh-ishikura-bunching-onion",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 8,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 9.0,
      "status": "in_stock"
     }
    ],
@@ -3913,16 +3939,21 @@
    "variety": "nettle",
    "nursery": "planting-justice",
    "status": "in_stock",
-   "price": 8,
+   "price": 9.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/stinging-nettles-urtica-dioica-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 8,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 9.0,
      "status": "in_stock"
     }
    ],
@@ -3933,16 +3964,21 @@
    "variety": "mccullars-white-walking-onion",
    "nursery": "planting-justice",
    "status": "in_stock",
-   "price": 10,
+   "price": 11.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/mccullars-white-walking-onion",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 10,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 11.0,
      "status": "in_stock"
     }
    ],
@@ -3954,16 +3990,21 @@
    "variety": "han-chung-garlic-chives",
    "nursery": "planting-justice",
    "status": "in_stock",
-   "price": 10,
+   "price": 11.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/giant-garlic-chive-han-chung",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 10,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 11.0,
      "status": "in_stock"
     }
    ],
@@ -3973,18 +4014,23 @@
    "id": "planting-justice--good-king-henry",
    "variety": "good-king-henry",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 10,
+   "status": "in_stock",
+   "price": 11.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/good-king-henry-perennial-spinach",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 10,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 11.0,
+     "status": "in_stock"
     }
    ],
    "form": "potted"
@@ -3998,7 +4044,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/hardy-perennial-leek-conventional",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4019,7 +4065,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/sea-kale-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4034,18 +4080,23 @@
    "id": "planting-justice--crosnes",
    "variety": "crosnes",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 9,
+   "status": "in_stock",
+   "price": 10.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/crosnes-conventional",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 9,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 10.0,
+     "status": "in_stock"
     }
    ],
    "form": "potted"
@@ -4059,7 +4110,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/sunchokes-helianthus-tuberosus-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "Planting Justice lists about 20 more named sunchokes (Beaver Valley Purple, Gigant, Nora White, Shiawassee and others), all sold out on Nov 13."
    ],
@@ -4081,7 +4132,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/red-fuseau-sunchoke-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4101,7 +4152,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/stampede-sunchoke",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4121,7 +4172,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/white-fuseau-sunchoke",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4141,7 +4192,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/white-jewel",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4161,7 +4212,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/fuki-petasites-japonicus-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4181,7 +4232,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/turkish-rocket",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4201,7 +4252,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/skirret-seedling-perennial-white-carrotish",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4222,7 +4273,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/caucasian-mountain-spinach-perennial-green",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4242,7 +4293,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/multiplier-potato-onion",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4258,18 +4309,23 @@
    "id": "planting-justice--earth-chestnut",
    "variety": "earth-chestnut",
    "nursery": "planting-justice",
-   "status": "sold_out",
-   "price": 9,
+   "status": "in_stock",
+   "price": 10.0,
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/earth-chestnut",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 9,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 10.0,
+     "status": "in_stock"
     }
    ],
    "form": "potted"
@@ -4283,7 +4339,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/jersey-knight-asparagus-3-plants-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4303,7 +4359,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/mary-washington-asparagus-conventional",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4323,7 +4379,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/sweet-purple-asparagus-conventional",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4343,7 +4399,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/babingtons-top-setting-perennial-leek-organic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4363,7 +4419,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/broadleaf-french-sorrel",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4384,7 +4440,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/groundnut-conventional",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4405,7 +4461,7 @@
    "price_confirmed": true,
    "url": "https://shop.plantingjustice.org/products/variegated-horseradish-armoracia-rusticana",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4420,18 +4476,23 @@
    "id": "strictly-medicinal--skirret",
    "variety": "skirret",
    "nursery": "strictly-medicinal",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 13.6,
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/skirret-sium-sisarum-potted-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 13.6,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 13.6,
+     "status": "sold_out"
     }
    ],
    "form": "potted",
@@ -4446,7 +4507,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/good-king-henry-chenopodium-bonus-henricus-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4467,7 +4528,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/sorrel-french-rumex-scutatus-potted-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4488,7 +4549,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/onion-egyptian-walking-allium-proliferum-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4509,7 +4570,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/garlic-bears-allium-ursinum-potted-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4530,7 +4591,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/chives-garlic-allium-tuberosum-potted-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4551,7 +4612,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/lovage-levisticum-officinale-potted-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4573,7 +4634,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/asparagus-garden-potted-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4617,7 +4678,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/horseradish-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4638,7 +4699,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/colewort-crambe-cordifolia-plant-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4659,7 +4720,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/skirret-sium-sisarum-packet-of-30-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4684,7 +4745,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/good-king-henry-chenopodium-bonus-henricus-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4709,7 +4770,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/sorrel-french-rumex-scutatus-packet-of-30-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4734,7 +4795,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/sorrel-garden-rumex-acetosa-packet-of-100-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4759,7 +4820,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/onion-welsh-allium-fistulosum-welsh-onion-packet-of-50-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4784,7 +4845,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/garlic-bears-allium-ursinum-packet-of-30-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4809,7 +4870,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/chives-garlic-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4829,18 +4890,23 @@
    "id": "strictly-medicinal--lovage-seed",
    "variety": "lovage-seed",
    "nursery": "strictly-medicinal",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 5.14,
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/lovage-levisticum-officinale-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 5.14,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 5.14,
+     "status": "in_stock"
     }
    ],
    "form": "seed",
@@ -4859,7 +4925,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/asparagus-garden-asparagus-officinalis-seeds/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4884,7 +4950,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/nettles-stinging-urtica-dioica-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4910,7 +4976,7 @@
    "price_confirmed": true,
    "url": "https://strictlymedicinalseeds.com/product/colewort-crambe-maritima-seeds-organic/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4930,18 +4996,23 @@
    "id": "efn--turkish-rocket-seed",
    "variety": "turkish-rocket-seed",
    "nursery": "efn",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 4.0,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/turkish-rocket",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 4.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 4.0,
+     "status": "in_stock"
     }
    ],
    "form": "seed",
@@ -4951,18 +5022,23 @@
    "id": "efn--skirret-seed",
    "variety": "skirret-seed",
    "nursery": "efn",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 5.0,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/skirret",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 5.0,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 5.0,
+     "status": "in_stock"
     }
    ],
    "form": "seed",
@@ -4977,7 +5053,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/good-king-henry",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4998,7 +5074,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/kaleidescope-perennial-kale-grex",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5019,7 +5095,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/the-next-homesteaders-kaleidoscopic-perennial-kale-grex",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5040,7 +5116,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/welsh-onion",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5057,16 +5133,21 @@
    "variety": "nodding-onion-seed",
    "nursery": "efn",
    "status": "in_stock",
-   "price": 4.0,
+   "price": 4.5,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/nodding-onion-se-pennsylvania-adapted-copy",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 4.0,
+     "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 4.5,
      "status": "in_stock"
     }
    ],
@@ -5082,7 +5163,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/garlic-chives",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5098,12 +5179,12 @@
    "id": "efn--lovage-seed",
    "variety": "lovage-seed",
    "nursery": "efn",
-   "status": "unconfirmed",
+   "status": "sold_out",
    "price": 3.75,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/lovage",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed at $3.75 on Nov 13; stock wasn't shown."
    ],
@@ -5112,6 +5193,11 @@
      "date": "2026-11-13",
      "price": 3.75,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 3.75,
+     "status": "sold_out"
     }
    ],
    "form": "seed",
@@ -5126,7 +5212,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/uc-157-f2-asparagus",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5142,18 +5228,23 @@
    "id": "efn--patience-dock-seed",
    "variety": "patience-dock-seed",
    "nursery": "efn",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 3.75,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/patience-dock",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 3.75,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 3.75,
+     "status": "in_stock"
     }
    ],
    "form": "seed",
@@ -5168,7 +5259,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/bloody-dock",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5189,7 +5280,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/bears-garlic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5205,18 +5296,23 @@
    "id": "efn--billington-sea-kale",
    "variety": "billington-sea-kale",
    "nursery": "efn",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 18.0,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/billington-seakale-root-cuttings",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 18.0,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 18.0,
+     "status": "sold_out"
     }
    ],
    "form": "tuber",
@@ -5235,7 +5331,7 @@
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/elfers-sunroot-breeding-mix-copy",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5255,12 +5351,12 @@
    "id": "efn--fuki",
    "variety": "fuki",
    "nursery": "efn",
-   "status": "unconfirmed",
+   "status": "in_stock",
    "price": 12.0,
    "price_confirmed": true,
    "url": "https://store.experimentalfarmnetwork.org/products/fuki-japanese-butterbur",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed at $12 on Nov 13; stock wasn't shown."
    ],
@@ -5269,6 +5365,11 @@
      "date": "2026-11-13",
      "price": 12.0,
      "status": "unconfirmed"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 12.0,
+     "status": "in_stock"
     }
    ],
    "form": "tuber",
@@ -5287,7 +5388,7 @@
    "price_confirmed": true,
    "url": "https://trueloveseeds.com/products/skirret-1",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5308,7 +5409,7 @@
    "price_confirmed": true,
    "url": "https://trueloveseeds.com/products/stinging-nettle",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5347,18 +5448,23 @@
    "id": "sow-true-seed--sochan-seed",
    "variety": "sochan-seed",
    "nursery": "sow-true-seed",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 3.95,
    "price_confirmed": true,
    "url": "https://sowtrueseed.com/products/sochan-rudbeckia",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
      "date": "2026-11-13",
      "price": 3.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 3.95,
+     "status": "in_stock"
     }
    ],
    "form": "seed",
@@ -5373,7 +5479,7 @@
    "price_confirmed": true,
    "url": "https://www.cultivariable.com/product/seeds/skirret-seeds/",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "The page says skirret seed is out until fall, usually mid-October."
    ],
@@ -5396,7 +5502,7 @@
    "price_confirmed": true,
    "url": "https://www.rareseeds.com/products/asparagus-mary-washington",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5417,7 +5523,7 @@
    "price_confirmed": true,
    "url": "https://www.rareseeds.com/products/asparagus-seeds-conovers-colossal",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5438,7 +5544,7 @@
    "price_confirmed": true,
    "url": "https://www.rareseeds.com/products/asparagus-precoce-d-argenteuil",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5459,7 +5565,7 @@
    "price_confirmed": true,
    "url": "https://www.rareseeds.com/products/sorrel-green-de-belleville",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5480,7 +5586,7 @@
    "price_confirmed": true,
    "url": "https://www.rareseeds.com/products/sorrel-bloody-dock",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5501,7 +5607,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/sea-kale",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5522,7 +5628,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/kale-kosmic",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5541,7 +5647,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/onion-egyptian-walking",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5561,7 +5667,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/jerusalem-artichoke",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5581,7 +5687,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/rhubarb-crimson-red-root",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5602,7 +5708,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/millennium-1",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5623,7 +5729,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/asparagus-purple-passion",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5644,7 +5750,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/walker-deluxe",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5665,7 +5771,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/mary-washington",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5686,7 +5792,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/tallens-asparagus-crowns",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5707,7 +5813,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/atlas",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5728,7 +5834,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/horseradish-horseradish-roots",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5749,7 +5855,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/millennium",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5774,7 +5880,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/sorrel-french-sorrel",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5799,7 +5905,7 @@
    "price_confirmed": true,
    "url": "https://territorialseed.com/products/sorrel-red-veined",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5824,7 +5930,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/sochan",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5846,7 +5952,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/sea-kale",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5868,7 +5974,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/good-king-henry",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5890,7 +5996,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/horseradish",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5933,7 +6039,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/groundnut",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5955,7 +6061,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/mint-root-chinese-artichoke",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5977,7 +6083,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/turkish-rocket",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5999,7 +6105,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/skirret",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "One division is $10 and three are $25."
    ],
@@ -6023,7 +6129,7 @@
    "price_confirmed": true,
    "url": "https://edibleacres.squarespace.com/purchase/wapato",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6190,12 +6296,12 @@
    "id": "plant-detectives--sochan",
    "variety": "sochan",
    "nursery": "plant-detectives",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 19.99,
    "price_confirmed": true,
    "url": "https://plantdetectives.com/products/cutleaf-coneflower",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "The 1-gallon size ($12.99) was sold out on Nov 13."
    ],
@@ -6204,6 +6310,11 @@
      "date": "2026-11-13",
      "price": 19.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 19.99,
+     "status": "sold_out"
     }
    ],
    "form": "potted",
@@ -6219,7 +6330,7 @@
    "price_confirmed": true,
    "url": "https://www.johnnyseeds.com/vegetables/asparagus/mary-washington-asparagus-crowns-5217.html",
    "first_seen": "2026-11-13",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-31",
    "notes": [
     "Pre-order; ships weekly mid-February to late June 2027, ship date picked by ZIP at checkout."
    ],

@@ -1,20 +1,14 @@
 {
  "fruit": "honeyberry",
- "updated": "2026-12-20",
+ "updated": "2026-12-31",
  "scope": "Named honeyberry / haskap (Lonicera caerulea) cultivars, shippable to Annandale, NJ (zone 6b/7a). Nearly all need a second variety that blooms at the same time, so each variety is tagged early or late bloomer where sellers agree. In zone 6–7, late bloomers (the Boreal series and the Japanese types from Maxine Thompson) usually do better; early bloomers like Tundra and Indigo Gem can open too soon and get caught by late freezes. Names overlap: Berry Blue = Czech #17 = Berry Smart Blue; Yezberry Solo = Kapu; Yezberry Maxie = Kuchi.",
  "last_run": {
-  "date": "2026-12-20",
-  "summary": "Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan.",
-  "gaps": [
-   "Bloom timing (early/late) not documented for any of tonight's additions; left null.",
-   "Several Russian entries rely on agronom.info, a register-style catalogue with some inconsistencies; Berel and Gerda skipped because its breeder data conflicted with other sources.",
-   "Not yet added, need better sources: Kalinka, Sinoglazka, Myberry Sweet, Ivushka, Kapel, Berel, Gerda, Rassvet, Lavina, Svitank."
-  ],
+  "date": "2026-12-31",
+  "summary": "Back in stock at One Green World: Berry Blue $24.95. Sold out at One Green World: Aurora, Pirika. Sold out at Weaver Family Farms Nursery: Aurora, Tundra.",
+  "gaps": [],
   "checked": [],
   "held": [],
-  "notes": [
-   "Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan"
-  ]
+  "notes": []
  },
  "history_log": [
   "Oct 3: seeded from Stark Bro's, Honeyberry USA, Raintree, One Green World, Park Seed and Berries Unlimited.",
@@ -42,7 +36,8 @@
   "Nov 19: Back in stock at Restoring Eden: Blue Moon $24.99",
   "Nov 26: Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora; Added Kaido as an alias of Yezberry Honey Bunch",
   "Dec 8: Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella",
-  "Dec 20: Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan"
+  "Dec 20: Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan",
+  "Dec 31: Back in stock at One Green World: Berry Blue $24.95; Sold out at One Green World: Aurora, Pirika; Sold out at Weaver Family Farms Nursery: Aurora, Tundra"
  ],
  "sources": {
   "directories": [
@@ -3179,7 +3174,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/honeyberries/products/berry-blue-honeyberry-one-qt-pot",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3199,7 +3194,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/honeyberries/products/blue-belle-honeyberry-1-qt-pot-fall-ship",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3219,7 +3214,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/honeyberries/products/blue-bird-honeysuckle-one-qt-pot",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3259,7 +3254,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/honeyberries/products/blue-moon-honeyberry-1",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3279,7 +3274,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/honeyberries/products/blue-pacific-honeyberry-1",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3319,7 +3314,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/collections/honeyberries/products/blue-velvet-honeyberry",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -3419,7 +3414,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blue-horn-honeyberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Stock not readable on Oct 3."
    ],
@@ -3661,13 +3656,13 @@
    "id": "one-green-world--aurora",
    "variety": "aurora",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 24.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/aurora-honeyberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out on its own product page; shows \"Email me when available.\""
    ],
@@ -3686,6 +3681,11 @@
      "date": "2026-10-11",
      "price": 24.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 24.95,
+     "status": "sold_out"
     }
    ]
   },
@@ -3693,13 +3693,13 @@
    "id": "one-green-world--berry-blue",
    "variety": "berry-blue",
    "nursery": "one-green-world",
-   "status": "sold_out",
+   "status": "in_stock",
    "price": 24.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/berry-blue-honeyberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page confirms out of stock Oct 9, 2026; waitlist offered."
    ],
@@ -3713,6 +3713,11 @@
      "date": "2026-10-09",
      "price": 24.95,
      "status": "sold_out"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 24.95,
+     "status": "in_stock"
     }
    ]
   },
@@ -3726,7 +3731,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blue-banana-honeyberry/",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Back in stock: product page shows an \"Add to cart\" button and availability \"In stock\" as of Oct 11, 2026; ships Fall."
    ],
@@ -4043,7 +4048,7 @@
    "price_confirmed": true,
    "url": "https://www.parkseed.com/products/lonicera-yezberry-honey-bunch-39749",
    "first_seen": "2026-10-05",
-   "last_checked": "2026-10-20",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold out on Park Seed's site."
    ],
@@ -4583,7 +4588,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/boreal-bliss",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Joinable waitlist for Summer 2027."
    ],
@@ -4665,7 +4670,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/chito-honeyberry-japanese-extra-large-size",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -4685,7 +4690,7 @@
    "price_confirmed": true,
    "url": "https://peacefulheritage.com/products/taka-honeyberry-japanese-extra-large-size",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -5537,7 +5542,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blue-forest-honeyberry/",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock; waitlist signup offered, ships summer."
    ],
@@ -5564,7 +5569,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blue-sky-honeyberry/",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Listed at $19.95; page showed no clear stock indicator."
    ],
@@ -5677,7 +5682,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/honeyberry-bush-aurora",
    "first_seen": "2026-10-09",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "4\" pot, single variety; also sold as a 2-plant pollination set with Indigo Gem for $44."
    ],
@@ -5699,7 +5704,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/honeyberry-bush-set-indigo-gem-aurora",
    "first_seen": "2026-10-09",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Sold only as a 2-plant pollination set with Aurora, not individually."
    ],
@@ -5876,7 +5881,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/giants-heart-honeyberry/",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Out of stock; site offers an email waitlist. Ships Fall when available."
    ],
@@ -5898,7 +5903,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/happy-giant-honeyberry-early-blooming/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -5922,7 +5927,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blue-moose-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -5946,7 +5951,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/tundra-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -5975,7 +5980,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/indigo-gem-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -5999,7 +6004,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/honeybee-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6028,7 +6033,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/cinderella-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6057,7 +6062,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/taka-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6081,7 +6086,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/strawberry-sensation-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6099,13 +6104,13 @@
    "id": "one-green-world--pirika",
    "variety": "pirika",
    "nursery": "one-green-world",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 24.95,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/pirika-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Product page offers an email waitlist; price from the product page ($23.95)."
    ],
@@ -6119,6 +6124,11 @@
      "date": "2026-10-22",
      "price": 24.95,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 24.95,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships in fall",
@@ -6134,7 +6144,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/smokey-blue-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6158,7 +6168,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/indigo-yum-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6182,7 +6192,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/blue-lightning-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Read from the product page / store listing on Oct 17."
    ],
@@ -6206,7 +6216,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/indigo-gem-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [],
    "history": [
     {
@@ -6228,7 +6238,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/aurora-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price and stock read only for Indigo Gem; the other varieties are listed on the honeyberry page without a price."
    ],
@@ -6257,7 +6267,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/boreal-beast-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price and stock read only for Indigo Gem; the other varieties are listed on the honeyberry page without a price."
    ],
@@ -6286,7 +6296,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/boreal-beauty-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price and stock read only for Indigo Gem; the other varieties are listed on the honeyberry page without a price."
    ],
@@ -6315,7 +6325,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/boreal-blizzard-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price and stock read only for Indigo Gem; the other varieties are listed on the honeyberry page without a price."
    ],
@@ -6344,7 +6354,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/indigo-treat-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price and stock read only for Indigo Gem; the other varieties are listed on the honeyberry page without a price."
    ],
@@ -6373,7 +6383,7 @@
    "price_confirmed": true,
    "url": "https://www.foodforestnursery.com/product/tundra-honeyberry/",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Price and stock read only for Indigo Gem; the other varieties are listed on the honeyberry page without a price."
    ],
@@ -6448,7 +6458,7 @@
    "price_confirmed": true,
    "url": "https://weaverfamilyfarmsnursery.com/products/honeyberry-boreal-blizzard-haskap",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Page shows 'Sold out' for the quart and '2 in stock' for the trade gallon."
    ],
@@ -6466,13 +6476,13 @@
    "id": "weaver-family-farms--aurora",
    "variety": "aurora",
    "nursery": "weaver-family-farms",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://weaverfamilyfarmsnursery.com/products/honeyberry-aurora-haskap",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Marked sold out on the collection page."
    ],
@@ -6486,6 +6496,11 @@
      "date": "2026-11-09",
      "price": 39.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.99,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships bareroot"
@@ -6500,7 +6515,7 @@
    "price_confirmed": true,
    "url": "https://weaverfamilyfarmsnursery.com/products/honeyberry-haskap-indigo-treat",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page shows 'from $19.99' (quart) and does not label it sold out; per-size stock not confirmed."
    ],
@@ -6523,13 +6538,13 @@
    "id": "weaver-family-farms--tundra",
    "variety": "tundra",
    "nursery": "weaver-family-farms",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 39.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://weaverfamilyfarmsnursery.com/products/honeyberry-tundra-haskap",
    "first_seen": "2026-10-17",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Collection page shows 'from $19.99' (quart) and does not label it sold out; per-size stock not confirmed."
    ],
@@ -6543,6 +6558,11 @@
      "date": "2026-10-20",
      "price": 39.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 39.99,
+     "status": "sold_out"
     }
    ],
    "ships": "Ships bareroot",
@@ -6964,7 +6984,7 @@
    "price_confirmed": false,
    "url": "https://plantaddicts.com/yezberry-honey-bunch-haskap-berry",
    "first_seen": "2026-11-07",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-31",
    "notes": [
     "Proven Winners Yezberry Honey Bunch; page says Sold Out on Nov 7."
    ],
