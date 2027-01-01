@@ -1,14 +1,19 @@
 {
  "fruit": "honeyberry",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scope": "Named honeyberry / haskap (Lonicera caerulea) cultivars, shippable to Annandale, NJ (zone 6b/7a). Nearly all need a second variety that blooms at the same time, so each variety is tagged early or late bloomer where sellers agree. In zone 6–7, late bloomers (the Boreal series and the Japanese types from Maxine Thompson) usually do better; early bloomers like Tundra and Indigo Gem can open too soon and get caught by late freezes. Names overlap: Berry Blue = Czech #17 = Berry Smart Blue; Yezberry Solo = Kapu; Yezberry Maxie = Kuchi.",
  "last_run": {
-  "date": "2026-12-31",
-  "summary": "Back in stock at One Green World: Berry Blue $24.95. Sold out at One Green World: Aurora, Pirika. Sold out at Weaver Family Farms Nursery: Aurora, Tundra.",
-  "gaps": [],
+  "date": "2027-01-01",
+  "summary": "Catalog deep dive added 15 honeyberry varieties, mostly Russian state-registered cultivars plus the Oregon-selected Japanese type Hoka: Yugana, Bakcharskaya, Parabelskaya, Ussulga, Lavina, Hoka, Berel, Sibiryachka, Sinilga, Krasnoyarochka, Sineglazka, Dlinnoplodnaya, Stoykaya, Elizaveta, Minusinskaya Sineva.",
+  "gaps": [
+   "Russian cultivar details come mainly from agronom.info (Russian state-register data) and one Yakutia trial preprint; bloom timing not documented for any, left null.",
+   "Only names seen, not added: Ivushka, Golubika, Rassvet, Bogdana, Donchanka, Skifskaya, Ukrainka, Sibirinka, Sayan Gift."
+  ],
   "checked": [],
   "held": [],
-  "notes": []
+  "notes": [
+   "Catalog deep dive added 15 honeyberry varieties, mostly Russian state-registered cultivars plus the Oregon-selected Japanese type Hoka: Yugana, Bakcharskaya, Parabelskaya, Ussulga, Lavina, Hoka, Berel, Sibiryachka, Sinilga, Krasnoyarochka, Sineglazka, Dlinnoplodnaya, Stoykaya, Elizaveta, Minusinskaya Sineva"
+  ]
  },
  "history_log": [
   "Oct 3: seeded from Stark Bro's, Honeyberry USA, Raintree, One Green World, Park Seed and Berries Unlimited.",
@@ -37,7 +42,8 @@
   "Nov 26: Catalog deep dive added 13 honeyberry cultivars: Leningradsky Velikan, Bakcharsky Velikan, Docz Velikana, Vostorg, Wojtek, Zojka, Morena, Blue Goose, Sugar Mountain Blue, Blue Corn, Candy Blue, Nimfa, Amfora; Added Kaido as an alias of Yezberry Honey Bunch",
   "Dec 8: Added 15 European and Russian honeyberry cultivars (Duet, Jolanta, Atut, Sinij Utes, Goluboye Vereteno, Zielona, Rebecca, Karina, Roksana, Silginka, Kamchadalka, Narymskaya, Vasyuganskaya, Gordost Bakchara, Siniczka) and the Russian names Tomichka, Sinyaya Ptitsa and Zolushka as aliases of Blue Belle, Blue Bird and Cinderella",
   "Dec 20: Added 15 honeyberry varieties: Polar Jewel, Pavlovskaya, Fialka, Strezhevchanka, Bakcharskaya Yubileynaya, Altair, five South Ural releases (Lazurit, Lenita, Izyuminka, Volshebnitsa, Bazhovskaya), Gzhelka, Viliga, and the Chinese Lanjingling and Wulan",
-  "Dec 31: Back in stock at One Green World: Berry Blue $24.95; Sold out at One Green World: Aurora, Pirika; Sold out at Weaver Family Farms Nursery: Aurora, Tundra"
+  "Dec 31: Back in stock at One Green World: Berry Blue $24.95; Sold out at One Green World: Aurora, Pirika; Sold out at Weaver Family Farms Nursery: Aurora, Tundra",
+  "Jan 1: Catalog deep dive added 15 honeyberry varieties, mostly Russian state-registered cultivars plus the Oregon-selected Japanese type Hoka: Yugana, Bakcharskaya, Parabelskaya, Ussulga, Lavina, Hoka, Berel, Sibiryachka, Sinilga, Krasnoyarochka, Sineglazka, Dlinnoplodnaya, Stoykaya, Elizaveta, Minusinskaya Sineva"
  ],
  "sources": {
   "directories": [
@@ -2526,6 +2532,328 @@
    "tags": [],
    "fruit": "honeyberry",
    "first_seen": "2026-12-20"
+  },
+  {
+   "id": "yugana",
+   "name": "Yugana",
+   "aliases": [],
+   "summary": "Large early Russian haskap with long, sweet-tart berries that hold on the bush.",
+   "description": "Russian haskap from the Bakcharskoye breeding center in Tomsk Region, registered in 2018 and now widely planted commercially in Russia. It makes a rounded bush about 1.5 m tall with large oval berries up to 4 cm long (1.2–2 g), sweet-tart with a slight bitterness. Early-ripening, very cold-hardy, and the berries resist dropping; plant another variety nearby for pollination.",
+   "one_liner": "The big-berried Bakchar one that holds its fruit",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-yugana-70099.html",
+    "https://www.preprints.org/manuscript/202412.1300"
+   ],
+   "breeder": {
+    "name": "Bakcharskoye breeding center (Tomsk, Russia)",
+    "kind": "university",
+    "short": "Bakchar"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "bakcharskaya",
+   "name": "Bakcharskaya",
+   "aliases": [],
+   "summary": "Older early Siberian haskap with firm, sweet-tart berries.",
+   "description": "Siberian haskap registered in Russia in 1987. The bush grows 1.2–1.5 m and bears firm-skinned, sweet-tart berries of 1–1.5 g. It is early-ripening and used fresh, frozen and for processing.",
+   "one_liner": "The early Siberian classic with firm berries",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-bakcharskaya-70072.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "parabelskaya",
+   "name": "Parabelskaya",
+   "aliases": [],
+   "summary": "Vigorous early Russian haskap with large berries and strawberry-bilberry notes.",
+   "description": "Russian haskap from the Bakcharskoye program, registered in 2008. A vigorous bush to about 1.8 m bears large cylindrical, nearly black berries with juicy, sweet-tart flesh and strawberry and bilberry notes. Early-ripening all at once, cold-hardy and drought-tolerant; berries resist dropping, and it needs a pollinizer.",
+   "one_liner": "The early one that ripens all at once for a single picking",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-parabelskaya-70114.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "ussulga",
+   "name": "Ussulga",
+   "aliases": [],
+   "summary": "Russian dessert haskap with large, firm, sweet berries.",
+   "description": "Russian haskap from the Bakcharskoye program, registered in 2019. It bears large, firm, sweet dessert berries with tough skins that store and ship well, with little dropping once ripe. Listed as very cold-hardy, to about -35 °C.",
+   "one_liner": "The sweet dessert one with firm berries that keep",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-ussulga-70081.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "lavina",
+   "name": "Lavina",
+   "aliases": [],
+   "summary": "Recent Russian haskap with large sweet-tart berries, aimed at machine harvest.",
+   "description": "Russian haskap registered in 2023, from the Bakcharskoye program. It grows 1.5–2 m tall and bears large sweet-tart berries of about 1.2–2.5 g with durable skins, described as suited to mechanical harvesting and processing.",
+   "one_liner": "The Lavina selection we're still learning about",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-lavina-70065.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hoka",
+   "name": "Hoka",
+   "aliases": [],
+   "summary": "Very early Japanese-type haskap with large, sweet-tart cylindrical berries.",
+   "description": "Japanese-type haskap grown from Hokkaido seed and selected in Corvallis, Oregon in 2004 (US plant patent PP28593). The low-vigor, upright-spreading bush reaches about 1.3 m and bears cylindrical berries averaging 1.8 g, sweet-tart and fairly firm. Very early-ripening; it is self-incompatible, so it needs a pollinizer.",
+   "one_liner": "The very early Japanese type with big berries",
+   "refs": [
+    "https://patents.google.com/patent/USPP28593"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "berel",
+   "name": "Berel",
+   "aliases": [],
+   "summary": "Altai haskap with even, sweet-tart berries that don't crumble.",
+   "description": "Russian haskap from the Lisavenko institute in the Altai, registered in 1996. The stable 1.5–2 m bush bears even-sized berries of about 1–1.5 g, sweet-tart with slight bitterness, that don't crumble; a Siberian trial found it early-ripening and the top yielder in one year. It is a parent of the Chinese variety Wulan.",
+   "one_liner": "The steady Altai yielder, parent of Wulan",
+   "refs": [
+    "https://www.preprints.org/manuscript/202412.1300",
+    "https://agronom.info/en/p/lonicera-berel-70094.html"
+   ],
+   "breeder": {
+    "name": "Lisavenko Siberian Research Institute of Horticulture (Russia)",
+    "kind": "university",
+    "short": "Lisavenko"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "sibiryachka",
+   "name": "Sibiryachka",
+   "aliases": [],
+   "summary": "Siberian haskap rated among the best-tasting, aromatic and very hardy.",
+   "description": "Russian haskap from the Lisavenko institute, registered in 2000. An oval bush of about 1.5 m with arching branches bears dark purple berries around 1–1.4 g that are sweet, aromatic and rated among the best-flavored in trials. Early-ripening in mid-June, very cold-hardy to -40 °C, and the berries cling firmly to the branch.",
+   "one_liner": "The top-flavored Siberian one",
+   "refs": [
+    "https://www.preprints.org/manuscript/202412.1300",
+    "https://agronom.info/en/p/lonicera-sibiryachka-70134.html"
+   ],
+   "breeder": {
+    "name": "Lisavenko Siberian Research Institute of Horticulture (Russia)",
+    "kind": "university",
+    "short": "Lisavenko"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "sinilga",
+   "name": "Sinilga",
+   "aliases": [],
+   "summary": "Low South Ural haskap with large, sweet berries and no bitterness.",
+   "description": "Russian haskap from the South Ural institute, registered in 2000. A low, rounded bush bears large oval berries, juicy and sweet with fresh tartness and no bitterness, that don't drop. Very cold-hardy (to -45 °C) and described as disease-resistant; it is self-sterile and needs a pollinizer.",
+   "one_liner": "The low, very hardy one with sweet berries",
+   "refs": [
+    "https://www.preprints.org/manuscript/202412.1300",
+    "https://agronom.info/en/p/lonicera-sinilga-70126.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (Russia)",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "krasnoyarochka",
+   "name": "Krasnoyarochka",
+   "aliases": [],
+   "summary": "Compact Siberian haskap with tubular berries and strawberry aroma.",
+   "description": "Russian haskap registered in 2000, a joint selection of Siberian and Far East stations. A compact, medium bush bears medium tubular, nearly black berries, sweet-tart with a strawberry aroma; ripening can be uneven and fruit drop is low. Winter-hardy and drought-tolerant; it needs cross-pollination.",
+   "one_liner": "The compact one with strawberry aroma",
+   "refs": [
+    "https://www.preprints.org/manuscript/202412.1300",
+    "https://agronom.info/en/p/lonicera-krasnoyarocka-70102.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "sineglazka",
+   "name": "Sineglazka",
+   "aliases": [],
+   "summary": "Early Ural haskap with large, elongated, aromatic berries.",
+   "description": "Russian haskap from the Ural breeding center, registered in 1994. The bush reaches 1.2–1.5 m and bears large elongated dark blue berries of 1–1.5 g, sweet-tart with a pleasant aroma and little dropping. Early-ripening and frost-hardy; self-sterile, so plant a pollinizer such as Dlinnoplodnaya or Goluboye Vereteno.",
+   "one_liner": "The early aromatic one from the Urals",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-sineglazka-70111.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "dlinnoplodnaya",
+   "name": "Dlinnoplodnaya",
+   "aliases": [
+    "Long-fruited"
+   ],
+   "summary": "Early South Ural haskap with very long, sweet berries and no bitterness.",
+   "description": "Russian haskap from the South Ural institute, registered in 1994; the name means long-fruited. A medium bush to 1.5 m bears elongated berries up to 5 cm long, sweet-tart and dessert-like with no bitterness. Early-ripening around mid-June, high-yielding, and resistant to fruit drop.",
+   "one_liner": "The long-fruited early one without bitterness",
+   "refs": [
+    "https://www.preprints.org/manuscript/202412.1300",
+    "https://agronom.info/en/p/lonicera-long-fruited-70098.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (Russia)",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "stoykaya",
+   "name": "Stoykaya",
+   "aliases": [],
+   "summary": "Compact South Ural haskap with firm berries and leaf-spot resistance.",
+   "description": "Russian haskap from the South Ural institute, registered in 1994. A compact bush to about 1.2 m bears medium, firm, sweet-tart berries with light bitterness. Winter-hardy and disease-resistant, including to leaf spot.",
+   "one_liner": "The compact, tough one that shrugs off leaf spot",
+   "refs": [
+    "https://www.preprints.org/manuscript/202412.1300",
+    "https://agronom.info/en/p/lonicera-stoykaya-70125.html"
+   ],
+   "breeder": {
+    "name": "South Ural Research Institute of Fruit, Vegetable and Potato Growing (Russia)",
+    "kind": "university",
+    "short": "South Ural"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "elizaveta",
+   "name": "Elizaveta",
+   "aliases": [],
+   "summary": "Vigorous mid-season Ural haskap with large, sweet dessert berries.",
+   "description": "Russian haskap from the Ural breeding center, registered in 2008. A vigorous, upright bush bears large oval berries of 1.2–2 g, juicy and sweet. Mid-season ripening, described as heat-, drought- and cold-tolerant and disease-resistant; self-sterile, needing two or three pollinizers.",
+   "one_liner": "The mid-season one with large sweet berries",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-elizaveta-70160.html"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "minusinskaya-sineva",
+   "name": "Minusinskaya Sineva",
+   "aliases": [],
+   "summary": "Krasnoyarsk haskap that is winter-hardy and frost-resistant.",
+   "description": "Russian haskap from the Krasnoyarsk Scientific Center, registered in 2004. It bears berries of about 0.8–1.2 g, sweet-tart with slight bitterness that turns to a forest-berry aroma when cooked. Winter-hardy and resistant to late spring frosts.",
+   "one_liner": "The hardy Krasnoyarsk one for jams",
+   "refs": [
+    "https://agronom.info/en/p/lonicera-minusinskaya-sineva-70189.html"
+   ],
+   "breeder": {
+    "name": "Krasnoyarsk Scientific Center SB RAS (Russia)",
+    "kind": "university",
+    "short": "Krasnoyarsk"
+   },
+   "awards": [],
+   "notes": [],
+   "color": "blue",
+   "bloom": null,
+   "tags": [],
+   "fruit": "honeyberry",
+   "first_seen": "2027-01-01"
   }
  ],
  "listings": [
