@@ -7,7 +7,9 @@
   "summary": "",
   "gaps": [],
   "checked": [],
-  "held": [],
+  "held": [
+   "spencer-creek--colossal: price 50 -> 10.0 is a 80% move"
+  ],
   "notes": []
  },
  "history_log": [
@@ -2718,7 +2720,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/bdb-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2747,7 +2749,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/gillet-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2776,7 +2778,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/layeroka-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2800,7 +2802,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marron-comballe-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2829,7 +2831,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marrone-della-valle-di-susa-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2858,7 +2860,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marrone-di-chiusa-pesio-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
@@ -2887,7 +2889,7 @@
    "price_confirmed": true,
    "url": "https://spencercreeknursery.com/product/marsol-chestnut/",
    "first_seen": "2026-11-11",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Out of stock Nov 11; site says new orders open soon. Seedling options aren't tracked."
    ],
