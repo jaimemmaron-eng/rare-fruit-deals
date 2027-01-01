@@ -1,10 +1,10 @@
 {
  "fruit": "persimmon",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scope": "Named, grafted persimmons for zone 6b: American persimmon (Diospyros virginiana) cultivars, American × Asian hybrids, and Asian (D. kaki) cultivars only when a seller rates them hardy to zone 6. Most Asian types (Fuyu, Jiro, Hachiya, Giombo, Tamopan and similar) are rated zone 7+ and are left out; so are ungrafted seedlings.",
  "last_run": {
-  "date": "2026-12-31",
-  "summary": "Back in stock at Advanced Nursery Growers: Nikita's Gift $42.90. Back in stock at Beautiful Beginnings Nursery: Early Jewel $54.99, DEC Goliath $64.99, Valeene Beauty $54.99. Back in stock at Restoring Eden: Meader $39.99. Back in stock at Roots to Fruits Nursery: Rosseyanka $47, Prok $47, Meader $47, Early Golden $47, Deer Candy $47. Sold out at The Farm Connection: Nikita's Gift. Sold out at Beautiful Beginnings Nursery: Celebrity (U20A). Sold out at Blue Hill Wildlife Nursery: Tin Cup, Szukis. Sold out at Madison Citrus Nursery: Kasandra. Price changes at One Green World: Saijo $44.95 → $69.95. Price changes at Advanced Nursery Growers: Deer Magnet $49 → $53.90. New listings at Roots to Fruits Nursery: Deer Magnet ($47). Madison Citrus Nursery: Prok now sold out, Zhima Khurma (NB-02) now sold out, Saijo now sold out.",
+  "date": "2027-01-01",
+  "summary": "",
   "gaps": [],
   "checked": [],
   "held": [
@@ -3079,7 +3079,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/great-wall-persimmon",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3580,7 +3580,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/saijo-asian-persimmon/",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Restocked as of Oct 9, 2026, at a higher price ($44.95, was $34.95). Seller rates it hardy to zone 7, but other sellers list it zone 6."
    ],
@@ -3632,7 +3632,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/nikitas-gift-hybrid-persimmon/",
    "first_seen": "2026-09-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3657,7 +3657,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/rosseyanka-persimmon-tree-for-sale",
    "first_seen": "2026-09-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "16 in stock Sep 25 (was $34.99 on Sep 15)."
    ],
@@ -4690,7 +4690,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/great-wall-persimmon-tree",
    "first_seen": "2026-09-25",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Only 2-3 ft ($84.95) and 3-4 ft sizes in stock; low stock."
    ],
@@ -5777,7 +5777,7 @@
    "price_confirmed": true,
    "url": "https://tfcnursery.com/products/persimmon-hybrid-nikitas-gift-bare-root",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says check back in October to pre-order for Spring 2027; add to cart shown"
    ],
@@ -5815,7 +5815,7 @@
    "price_confirmed": true,
    "url": "https://tfcnursery.com/products/persimmon-american-early-golden-bare-root",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says check back in October to pre-order for Spring 2027; add to cart shown"
    ],
@@ -5978,7 +5978,7 @@
    "price_confirmed": true,
    "url": "https://plantmegreen.com/products/persimmon-trees-astringent-rosseyaka",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "All pot sizes sold out."
    ],
@@ -6000,7 +6000,7 @@
    "price_confirmed": true,
    "url": "https://plantmegreen.com/products/persimmon-trees-nikitas-gift",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Both pot sizes sold out."
    ],
@@ -6022,7 +6022,7 @@
    "price_confirmed": true,
    "url": "https://www.buypottedplants.com/product-page/deer-candy-persimmon",
    "first_seen": "2026-10-01",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6042,7 +6042,7 @@
    "price_confirmed": true,
    "url": "https://www.advancednurserygrowers.com/products/persimmon-nikitas-gift",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Add to Cart works, 6 items left; local pickup, shipping limited to 3-gal or smaller, call first"
    ],
@@ -6069,7 +6069,7 @@
    "price_confirmed": true,
    "url": "https://www.advancednurserygrowers.com/products/deer-magnet-persimmon",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "3 gal 3-4 ft $49; under 2 ft size sold out."
    ],
@@ -6106,7 +6106,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/deer-magnet-persimmon-tree",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out; site offers 'notify me' for restock."
    ],
@@ -6156,7 +6156,7 @@
    "price_confirmed": true,
    "url": "https://treepeony.com/products/persimmon-steiermark-available-for-summer-fall-2021",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6220,7 +6220,7 @@
    "price_confirmed": true,
    "url": "https://bowerandbranch.com/products/garretson-common-persimmon-treeling",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out; site lists an expected ship window of Spring 2026."
    ],
@@ -6264,7 +6264,7 @@
    "price_confirmed": true,
    "url": "https://www.logees.com/products/persimmon-tree-nikitas-gift-tg",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Listed with 37 units in stock. Hardy to zone 5 per Logee's listing; cannot ship to CA."
    ],
@@ -6286,7 +6286,7 @@
    "price_confirmed": true,
    "url": "https://treesofantiquity.com/products/saijo-persimmon",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "In stock; orders now ship for the 2027 bareroot season."
    ],
@@ -6346,7 +6346,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/nikitas-gift-persimmon-tree",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out in all sizes as of Oct 7."
    ],
@@ -6623,7 +6623,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/u20a-celebrity-american-persimmon/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6651,7 +6651,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/mohler-american-persimmon/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6674,7 +6674,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/early-jewel-american-persimmon-2/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6702,7 +6702,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/dec-goliath-american-persimmon-2/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6730,7 +6730,7 @@
    "price_confirmed": true,
    "url": "https://beautifulbeginningsnursery.com/product/valeene-beauty-american-persimmon/",
    "first_seen": "2026-10-15",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Ships spring (dormant) or autumn (potted), subject to availability; the page's price range is $54.99 to $74.99 by size and does not map prices to sizes."
    ],
@@ -6834,7 +6834,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/persimmon-nikitas-gift-4-5-tall/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6855,7 +6855,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-early-golden/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6876,7 +6876,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-meader/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6907,7 +6907,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/persimmon-prairie-gem/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6928,7 +6928,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-prairie-star/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6949,7 +6949,7 @@
    "price_confirmed": true,
    "url": "https://restoringeden.co/product/american-persimmon-tree-prairie-sun/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6970,7 +6970,7 @@
    "price_confirmed": false,
    "url": "https://restoringeden.co/product/american-persimmon-tree-szukis/",
    "first_seen": "2026-11-05",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Stock status could not be read from the product page."
    ],
@@ -6998,7 +6998,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/prok-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page shows 'More Are Growing' with no stock count; status unconfirmed."
    ],
@@ -7049,7 +7049,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/zima-khurma-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page shows 'More Are Growing' with no stock count; status unconfirmed. Listed as 'Zima Khurma'."
    ],
@@ -7077,7 +7077,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/saijo-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page shows 'More Are Growing' with no stock count; status unconfirmed."
    ],
@@ -7105,7 +7105,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/journey-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says 5 available."
    ],
@@ -7128,7 +7128,7 @@
    "price_confirmed": true,
    "url": "https://madisoncitrusnursery.com/products/kasandra-persimmon-tree-for-sale",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says 3 available."
    ],
@@ -7156,7 +7156,7 @@
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/rosseyanka-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7185,7 +7185,7 @@
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/prok-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7214,7 +7214,7 @@
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/meader-persimmon-tree",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7243,7 +7243,7 @@
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/early-golden-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],
@@ -7272,7 +7272,7 @@
    "price_confirmed": false,
    "url": "https://rootstofruitsnursery.com/collections/persimmons-1/products/deer-candy-persimmon",
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page says trees ship in spring 2027; stock not shown."
    ],

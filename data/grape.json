@@ -1,10 +1,10 @@
 {
  "fruit": "grape",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scope": "Named cold-hardy grape cultivars for fresh eating, juice, jelly and wine, shippable to Annandale, NJ (zone 6b/7a): American (Vitis labrusca and relatives) and cold-hardy American-European hybrids that survive zone 5-6 winters. Muscadines (zone 7b+), ungrafted European wine grapes (V. vinifera) and unnamed generic vines are left out. Own-rooted vines are the norm here; grafted vines are noted.",
  "last_run": {
-  "date": "2026-12-31",
-  "summary": "Back in stock at Roots to Fruits Nursery: Somerset Seedless $25, Marquette $25. Back in stock at Maya Gardens: Concord $69.99, Niagara $69.99. Sold out at Double A Vineyards: Concord Seedless, Delaware. Sold out at One Green World: Jupiter, Venus. Price changes at One Green World: Valiant $14.95 → $19.95, Marquis $22.95 → $24.95.",
+  "date": "2027-01-01",
+  "summary": "Sold out at Raintree Nursery: Vanessa, Einset Seedless.",
   "gaps": [],
   "checked": [],
   "held": [
@@ -38,7 +38,8 @@
   "Nov 29: Catalog deep dive added 15 grapes: Frontenac Gris, Frontenac Blanc, Crimson Pearl, Valvin Muscat, Arandell, Aromella, Kay Gray, La Crosse, Swenson White, Léon Millot, Elvira, Seyval Blanc, Vignoles, Chardonel, Van Buren; Reworded five grape descriptions so the site's trait tags match the sources",
   "Dec 11: Catalog deep dive added 15 grapes: Everest Seedless, Aravelle, Geneva Red, Horizon, Buffalo, Golden Muscat, Seneca, Worden, Norton, Trollhaugen, Esprit, Petite Amie, Isabella, Diamond and Moore Early",
   "Dec 23: Added 15 grapes: Baco Noir, De Chaunac, Suffolk Red, Remaily Seedless, Joy, and heirlooms Campbell Early, Brighton, Agawam, Clinton, Herbert, Lindley, Salem, Wilder, Pocklington and Winchell",
-  "Dec 31: Back in stock at Roots to Fruits Nursery: Somerset Seedless $25, Marquette $25; Back in stock at Maya Gardens: Concord $69.99, Niagara $69.99; Sold out at Double A Vineyards: Concord Seedless, Delaware; Sold out at One Green World: Jupiter, Venus; Price changes at One Green World: Valiant $14.95 → $19.95, Marquis $22.95 → $24.95"
+  "Dec 31: Back in stock at Roots to Fruits Nursery: Somerset Seedless $25, Marquette $25; Back in stock at Maya Gardens: Concord $69.99, Niagara $69.99; Sold out at Double A Vineyards: Concord Seedless, Delaware; Sold out at One Green World: Jupiter, Venus; Price changes at One Green World: Valiant $14.95 → $19.95, Marquis $22.95 → $24.95",
+  "Jan 1: Sold out at Raintree Nursery: Vanessa, Einset Seedless"
  ],
  "sources": {
   "directories": [],
@@ -2993,7 +2994,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/concord",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3013,7 +3014,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/concord-seedless-grape-vines",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3038,7 +3039,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/niagara",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3058,7 +3059,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/catawba-grapevine-standard",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3078,7 +3079,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/bluebell",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3098,7 +3099,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/himrod-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3128,7 +3129,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/reliance-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3148,7 +3149,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/canadice-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3168,7 +3169,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/mars-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3188,7 +3189,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/jupiter-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3208,7 +3209,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/einset-seedless-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3228,7 +3229,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/vanessa-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3248,7 +3249,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/somerset-seedless",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3268,7 +3269,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/marquis-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3288,7 +3289,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/neptune-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3308,7 +3309,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/glenora",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3328,7 +3329,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/lakemont-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3348,7 +3349,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/valiant-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3368,7 +3369,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/compassion",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3388,7 +3389,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/fredonia-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3408,7 +3409,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/marquette-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3429,7 +3430,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/frontenac-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3449,7 +3450,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/brianna",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3469,7 +3470,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/itasca-grapevine-mn-1285-standard",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3489,7 +3490,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/sabrevois",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3509,7 +3510,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/marechal-foch-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3529,7 +3530,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/st-pepin-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3549,7 +3550,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/l-acadie",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3569,7 +3570,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/louise-swenson",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3589,7 +3590,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/prairie-star",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3609,7 +3610,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/swenson-red-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3629,7 +3630,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/st-croix-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3649,7 +3650,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/edelweiss-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3669,7 +3670,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/delaware-1",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3694,7 +3695,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/steuben-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3714,7 +3715,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/la-crescent-grapevine-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Protocol 2010 variant available; CPCNW variant unavailable."
    ],
@@ -3736,7 +3737,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/interlaken",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page says 'Currently unavailable' (category page showed in stock; product page trusted)."
    ],
@@ -3763,7 +3764,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/canadice-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3785,7 +3786,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/interlaken-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3801,13 +3802,13 @@
    "id": "raintree--vanessa",
    "variety": "vanessa",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 29.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/vanessa-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "1-gal pot ($34.99) sold out."
    ],
@@ -3816,6 +3817,11 @@
      "date": "2026-10-06",
      "price": 29.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 29.99,
+     "status": "sold_out"
     }
    ],
    "ships": "2-qt pot; ships fall (zone 6+) or spring",
@@ -3825,19 +3831,24 @@
    "id": "raintree--einset",
    "variety": "einset",
    "nursery": "raintree",
-   "status": "in_stock",
+   "status": "sold_out",
    "price": 24.99,
    "price_from": false,
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/einset-seedless-grape-non-certified",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
      "date": "2026-10-06",
      "price": 24.99,
      "status": "in_stock"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 24.99,
+     "status": "sold_out"
     }
    ],
    "ships": "2-qt pot; ships fall (zone 6+) or spring",
@@ -3853,7 +3864,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/himrod-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3874,7 +3885,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/concord-grape-seeded",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3895,7 +3906,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/glenora-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3916,7 +3927,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/lakemont-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -3937,7 +3948,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/valiant-blue-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows Add to cart; category page shows 'Email me when available'."
    ],
@@ -4012,7 +4023,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/marquis-seedless-yellow-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page reads in stock; category page shows 'Email me'."
    ],
@@ -4068,7 +4079,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/jupiter-seedless-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page: 'Email me when available' (Oct 7)."
    ],
@@ -4100,7 +4111,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/venus-seedless-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows Add to cart (restocked; was out of stock Oct 6)."
    ],
@@ -4133,7 +4144,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/vanessa-red-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page: 'Email me when available' (Oct 7)."
    ],
@@ -4165,7 +4176,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/glenora-seedless-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page: Join Waitlist; price now $24.95 (was $29.95)."
    ],
@@ -4197,7 +4208,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/concord-seedless-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Category page shows Out of stock; product page not opened."
    ],
@@ -4219,7 +4230,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/einset-seedless-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Category page shows Out of stock; product page not opened."
    ],
@@ -4241,7 +4252,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/interlaken-green-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows Add to cart (restocked; was out of stock Oct 6)."
    ],
@@ -4269,7 +4280,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/lakemont-green-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Category page shows Out of stock; product page not opened."
    ],
@@ -4291,7 +4302,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/mars-seedless-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page: out of stock, 'Email me when available' (Oct 7)."
    ],
@@ -4313,7 +4324,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/reliance-seedless-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows Add to cart (restocked; was out of stock Oct 6)."
    ],
@@ -4346,7 +4357,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/swenson-red-table-grape/",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Category page shows Out of stock; product page not opened."
    ],
@@ -4368,7 +4379,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/concord-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4392,7 +4403,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/seedless-concord-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4416,7 +4427,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/catawba-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4440,7 +4451,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/bluebell-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4464,7 +4475,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/reliance-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4488,7 +4499,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/fredonia-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4512,7 +4523,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/frontenac-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4536,7 +4547,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/niagara-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available.",
     "Product URL slug is 'niagara-grape' but the page is La Crescent."
@@ -4561,7 +4572,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/brianna-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4585,7 +4596,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/sabrevois-grape-vines",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4609,7 +4620,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/louise-swenson-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4633,7 +4644,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/prairie-star-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root 18-24in $25; 1-gal container $27-29 where available."
    ],
@@ -4657,7 +4668,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/niagara-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root unavailable."
    ],
@@ -4681,7 +4692,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/himrod-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root unavailable."
    ],
@@ -4705,7 +4716,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/glenora-grape-vines",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Bare-root unavailable."
    ],
@@ -4729,7 +4740,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/somerset-seedless-grape-vine",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -4755,7 +4766,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/marquette-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -5017,7 +5028,7 @@
    "price_confirmed": true,
    "url": "https://naturehills.com/products/grape-mars",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -5039,7 +5050,7 @@
    "price_confirmed": true,
    "url": "https://naturehills.com/products/grape-canadice",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -5061,7 +5072,7 @@
    "price_confirmed": true,
    "url": "https://naturehills.com/products/grape-lakemont",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Collection page; product page not opened."
    ],
@@ -5085,7 +5096,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/concord-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Also quart $18, 1-gal $30. Category shows 'low stock'."
    ],
@@ -5109,7 +5120,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/niagra-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Also quart $18, 1-gal $30. Category shows 'low stock'. Site spells it 'Niagra'."
    ],
@@ -5133,7 +5144,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/mars-seedless-grape",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Also 1-gal $30, 3-gal $45."
    ],
@@ -5651,7 +5662,7 @@
    "price_confirmed": true,
    "url": "https://rootstofruitsnursery.com/products/beta-grape",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "All sizes unavailable (Oct 7)."
    ],
@@ -5674,7 +5685,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/traminette",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows in stock; ship date not read."
    ],
@@ -5696,7 +5707,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/products/vidal-blanc-certified",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows in stock; ship date not read."
    ],
@@ -6514,7 +6525,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/petite-pearl",
    "first_seen": "2026-10-20",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Quart ($18) and 3-gallon ($45) sizes showed as unavailable; 1-gallon in stock per the product JSON."
    ],
@@ -6537,7 +6548,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/verona-grape",
    "first_seen": "2026-10-20",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Quart ($18) and 3-gallon ($45) sizes showed as unavailable; 1-gallon in stock per the product JSON."
    ],
@@ -6560,7 +6571,7 @@
    "price_confirmed": true,
    "url": "https://ediblelandscaping.com/products/veritage-grape",
    "first_seen": "2026-10-20",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Quart ($18) and 3-gallon ($45) sizes showed as unavailable; 1-gallon in stock per the product JSON."
    ],
@@ -6650,7 +6661,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/corot-noir",
    "first_seen": "2026-11-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6672,7 +6683,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/noiret",
    "first_seen": "2026-11-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6694,7 +6705,7 @@
    "price_confirmed": true,
    "url": "https://doubleavineyards.com/cayuga-white",
    "first_seen": "2026-11-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6833,7 +6844,7 @@
    "price_confirmed": true,
    "url": "https://mayagardensinc.com/products/steuben-grape",
    "first_seen": "2026-11-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6854,7 +6865,7 @@
    "price_confirmed": true,
    "url": "https://mayagardensinc.com/products/concord-grape",
    "first_seen": "2026-11-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -6880,7 +6891,7 @@
    "price_confirmed": true,
    "url": "https://mayagardensinc.com/products/niagara-grape",
    "first_seen": "2026-11-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {

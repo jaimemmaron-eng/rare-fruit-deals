@@ -1,10 +1,10 @@
 {
  "fruit": "raspberry",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scope": "Specialty raspberries only: black, purple, gold/yellow, thornless or otherwise unusual. Ordinary red types (Heritage, Caroline, Joan J, Polana, Encore, Nova, Latham, Killarney and similar) are deliberately left out.",
  "last_run": {
-  "date": "2026-12-31",
-  "summary": "Back in stock at Greenwood Nursery: Cumberland $9.95. Back in stock at Ison's Nursery & Vineyard: Royalty $8.95. Back in stock at Johnny's Selected Seeds: Royalty $72.45. Back in stock at Wayside Gardens: Royalty $42.95.",
+  "date": "2027-01-01",
+  "summary": "",
   "gaps": [],
   "checked": [],
   "held": [],
@@ -3943,7 +3943,7 @@
    "price_confirmed": true,
    "url": "https://www.slngrow.com/products/brandywine-purple-raspberry",
    "first_seen": "2026-09-26",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Shipped Spring 2027."
    ],
@@ -5041,7 +5041,7 @@
    "price_confirmed": true,
    "url": "https://scenichillfarmnursery.com/products/potted-royalty-purple-raspberry-plants-sweet-great-flavor-productive",
    "first_seen": "2026-09-29",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "6-8 month starter plant $24.95 (sale); 2-year potted plant $32.95."
    ],
@@ -5157,7 +5157,7 @@
    "price_confirmed": true,
    "url": "https://myperfectplants.com/products/jewel-black-raspberry-plant",
    "first_seen": "2026-09-30",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "“Inventory on the way.”"
    ],
@@ -5278,7 +5278,7 @@
    "price_confirmed": true,
    "url": "https://www.pixiesgardens.com/products/black-raspberry-plants",
    "first_seen": "2026-10-02",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "1-gallon single-plant price; all sizes sold out."
    ],
@@ -5384,7 +5384,7 @@
    "price_confirmed": true,
    "url": "https://www.greenwoodnursery.com/products/cumberland-black-raspberry-plants",
    "first_seen": "2026-10-03",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Page shows Sold out; estimated to ship in November."
    ],
@@ -5423,7 +5423,7 @@
    "price_confirmed": true,
    "url": "https://migardener.com/collections/dormant-plants/products/royalty-purple-raspberry",
    "first_seen": "2026-10-04",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -5595,7 +5595,7 @@
    "price_confirmed": true,
    "url": "https://www.groworganic.com/products/organic-raspberry-anne-golden-ea",
    "first_seen": "2026-10-06",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Product page shows Add to cart (pre-order), $34.99"
    ],
@@ -5645,7 +5645,7 @@
    "price_confirmed": true,
    "url": "https://springhillnursery.com/products/jewel-raspberry",
    "first_seen": "2026-10-07",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out; pre-order shown, \"ships in spring.\" Not on restricted-state list (AE, AK, GU, HI, PR)."
    ],
@@ -5695,7 +5695,7 @@
    "price_confirmed": true,
    "url": "https://www.johnnyseeds.com/fruits/raspberry/royalty-purple-raspberry-plants-5037.html",
    "first_seen": "2026-10-08",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Listed for sale; price and stock status not shown on the product page as fetched Oct 8, 2026."
    ],
@@ -5790,7 +5790,7 @@
    "price_confirmed": true,
    "url": "https://plantaddicts.com/jewel-black-raspberry-bush",
    "first_seen": "2026-10-10",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "#2 pot size. Ships lower 48 except AZ, CA, ID, MT, NV, OR, UT, WA."
    ],
@@ -5841,7 +5841,7 @@
    "price_confirmed": true,
    "url": "https://springhillnursery.com/products/anne-raspberry",
    "first_seen": "2026-10-13",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out; pre-order, ships in spring. Not shippable to AE, AK, GU, HI, PR."
    ],
@@ -5874,7 +5874,7 @@
    "price_confirmed": true,
    "url": "https://www.waysidegardens.com/products/rubus-royalty-raspberry-27609-pk-3",
    "first_seen": "2026-10-13",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out; sale price shown."
    ],
@@ -5948,7 +5948,7 @@
    "price_confirmed": true,
    "url": "https://blessingsgrowmeadows.com/products/tahi-thornless-black-raspberry",
    "first_seen": "2026-10-23",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [
     "Sold out as of Oct 23; shipping would begin in March."
    ],

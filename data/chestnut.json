@@ -1,15 +1,13 @@
 {
  "fruit": "chestnut",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scope": "Named chestnut cultivars for zone 6b/7a sold as grafted, layered, tissue-culture or self-rooted trees, which come true to name: Chinese, Japanese, European, European × Japanese and complex hybrids, plus the Dunstan line, which is sold only as seedlings and tagged so. Seedlings grown from a named cultivar, unnamed seedlings, horse chestnut (Aesculus) and water chestnut are left out. Prices are for one grafted tree, the 2–4 ft size where a seller offers it. Every chestnut needs a second, pollen-producing tree nearby; pollen-sterile types are tagged.",
  "last_run": {
-  "date": "2026-12-31",
-  "summary": "Back in stock at One Green World: Nevada $59.95. Back in stock at Spencer Creek Nursery: Bouche de Bétizac $40, Gillet $40, Marron Comballe $40, Marrone di Val di Susa $40, Marrone di Chiusa Pesio $40.",
+  "date": "2027-01-01",
+  "summary": "",
   "gaps": [],
   "checked": [],
-  "held": [
-   "spencer-creek--colossal: price 50 -> 10.0 is a 80% move"
-  ],
+  "held": [],
   "notes": []
  },
  "history_log": [
@@ -2580,7 +2578,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/nevada-chestnut/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -2607,7 +2605,7 @@
    "price_confirmed": true,
    "url": "https://onegreenworld.com/product/colossal-chestnut-tc-tree/",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
@@ -2629,7 +2627,7 @@
    "price_confirmed": true,
    "url": "https://raintreenursery.com/products/colossal-chestnut",
    "first_seen": "2026-10-22",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "notes": [],
    "history": [
     {
