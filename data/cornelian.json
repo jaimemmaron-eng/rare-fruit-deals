@@ -1,14 +1,22 @@
 {
  "fruit": "cornelian",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "scope": "Named cornelian cherry (Cornus mas) cultivars grown for fruit, shippable to Annandale, NJ (zone 6b/7a; the species is hardy to zone 4). Unnamed seedlings and ornamental leaf-color forms (Variegata, Tricolor, Aurea, Golden Glory, Saffron Sentinel) are left out. US sellers mostly use trademark names for the Ukrainian cultivars (Pioneer = Lukianivskyi, Sunrise = Marina, Red Star = Vydubetskyi, Yellow = Yantarnyi), so the same tree shows up under both names. Plant two different cultivars for a good crop.",
  "last_run": {
-  "date": "2027-01-01",
-  "summary": "",
-  "gaps": [],
+  "date": "2027-01-02",
+  "summary": "Added seven cultivars: Mykhailivskyi (Ukraine), Zhalt Hadzhiyski (Bulgaria), Bodacious (US), Violacea, Ak-Zogal and Armudi-Zogal (Azerbaijan), and Bordo (Romania).",
+  "gaps": [
+   "Cormas (naturadb.de) may be the Danish Cornmas; not added or aliased without a source linking them",
+   "Bulgarian register names Kazanlashki krushoviden, Shumenski prodalgovat and Pancharevski yaytseviden may be the native names of Kazanlak, Schumener and Pancharevo; left unaliased pending a source",
+   "Ukrainian register name Bylda and forms Stoyan and Hrafskyi lack enough description; skipped",
+   "TSO says Radost is distinct from Siretsky (Red Dawn), but Radost is on file as a Red Dawn alias; left for review",
+   "Several fetches (harvester.nas.gov.ua, journal.pttz.org) were blocked"
+  ],
   "checked": [],
   "held": [],
-  "notes": []
+  "notes": [
+   "Added seven cultivars: Mykhailivskyi (Ukraine), Zhalt Hadzhiyski (Bulgaria), Bodacious (US), Violacea, Ak-Zogal and Armudi-Zogal (Azerbaijan), and Bordo (Romania)"
+  ]
  },
  "history_log": [
   "Oct 3: seeded from One Green World, Cricket Hill Garden, Restoring Eden, Raintree and Burnt Ridge.",
@@ -38,7 +46,8 @@
   "Nov 27: Catalog deep dive added 15 named cornelian cherry cultivars from Austria, Bulgaria, Poland, Slovakia, Ukraine and Crimea (Jolico, Kazanlak, Schönbrunner Gourmet-Dirndl, Szafer, Bolestraszycki, Dublany, Paczoski, Nikolka, Olena, Semen, Devin, Titus, Yevgenia, Koralovyi, Vyshgorodsky) and synonyms for 8 varieties on file",
   "Dec 9: Added 15 cornelian cherry cultivars from European breeding and trial sources: Słowianin, Podolski, Raciborski, Florianka and Kresowiak from Poland's Bolestraszyce Arboretum; Schumener and Pancharevo from Bulgaria; Grenader, Kostya, Nizhnyi and Prezent from the Ukrainian lines; Hecoma (Vienna), Cornello Castle (Switzerland), Bukowiński and Shan",
   "Dec 21: Catalog deep dive added 14 cornelian cherry cultivars: Matador, Prikubansky, Artemy, Nastya, Samokhvalovsky, Solnechny, Vytivka Svitlany, Bulgarico, Pancharevsky, Cornmas, Pavlusha, Ntoulia 1, Ntoulia 2, Őszi Tűz",
-  "Dec 31: Back in stock at Cricket Hill Garden: Sunrise $52, Juliusz $52, Exotica $52; Back in stock at Planting Justice: Elegant $36, Pioneer $36, Red Dawn $36, Red Star $36, Sunrise $36, Yellow $36; Sold out at One Green World: Yellow"
+  "Dec 31: Back in stock at Cricket Hill Garden: Sunrise $52, Juliusz $52, Exotica $52; Back in stock at Planting Justice: Elegant $36, Pioneer $36, Red Dawn $36, Red Star $36, Sunrise $36, Yellow $36; Sold out at One Green World: Yellow",
+  "Jan 2: Added seven cultivars: Mykhailivskyi (Ukraine), Zhalt Hadzhiyski (Bulgaria), Bodacious (US), Violacea, Ak-Zogal and Armudi-Zogal (Azerbaijan), and Bordo (Romania)"
  ],
  "sources": {
   "directories": [
@@ -1746,6 +1755,158 @@
    "tags": [],
    "fruit": "cornelian",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "mykhailivskyi",
+   "name": "Mykhailivskyi",
+   "aliases": [
+    "Mikhailovsky",
+    "Mykhailivsky",
+    "Михайлівський"
+   ],
+   "summary": "Early Ukrainian cultivar with large, red, bottle-shaped fruit.",
+   "description": "A Ukrainian cultivar on the national variety register, originated at the Symyrenko Institute of Pomology (Mliiv). It is early-ripening, in the first part of August, with large, bottle-shaped red fruit whose juicy red flesh has a sweet-sour taste and a small stone. In a Uman trial it had the largest fruit of the early group, about 4.3 g.",
+   "one_liner": "The early one with large fruit and a small stone",
+   "refs": [
+    "https://science.udau.edu.ua/assets/files/diser/postolenko/dis.pdf",
+    "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-900e6b97-e4b8-404c-9747-84a0f790ae27/c/14_Moskalets_Ecological_EEET_2024_4.pdf"
+   ],
+   "breeder": {
+    "name": "Symyrenko Institute of Pomology",
+    "kind": "university",
+    "short": "Symyrenko Inst."
+   },
+   "awards": [],
+   "notes": [],
+   "color": "red",
+   "tags": [
+    "Red",
+    "Early"
+   ],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "zhalt-hadzhiyski",
+   "name": "Zhalt Hadzhiyski",
+   "aliases": [
+    "Жълт Хаджийски"
+   ],
+   "summary": "Bulgarian yellow-fruited cultivar, very early to ripen.",
+   "description": "A registered Bulgarian cultivar selected from local stock, with yellow fruit. In a Bulgarian trial it was the earliest-ripening of the group, ripening all at once in mid-July, but its fruit was the smallest, about 3.6 g.",
+   "one_liner": "The very early yellow one from Bulgaria",
+   "refs": [
+    "https://ishs.org/ishs-article/1259_10/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "yellow",
+   "tags": [
+    "Yellow fruit",
+    "Early"
+   ],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "bodacious",
+   "name": "Bodacious",
+   "aliases": [],
+   "summary": "US nursery selection once offered by Hidden Springs Nursery.",
+   "description": "A selection offered by Hidden Springs Nursery in Tennessee in the mid-2000s, sold as a plant that might resist dogwood anthracnose. In a University of Wisconsin planting it survived where infected plants had stood but did not thrive, showed anthracnose symptoms, and had not yet fruited, so its fruit is not documented.",
+   "one_liner": "The Bodacious selection we're still learning about",
+   "refs": [
+    "https://uncommonfruit.cias.wisc.edu/cornelian-cherry/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "violacea",
+   "name": "Violacea",
+   "aliases": [
+    "Fructu Violaceo"
+   ],
+   "summary": "Old dark-fruited form whose fruit ripens purplish-violet, almost black.",
+   "description": "A long-known form, described in 1896 and probably a spontaneous mutant, whose fruit ripens to deep purplish-violet, almost black, instead of red. Some European nurseries sell a dark-fruited culinary plant under this name, though it is unclear whether all plants sold this way are one clone.",
+   "one_liner": "The old near-black form with purple-violet fruit",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-s-z/",
+    "https://plants.ces.ncsu.edu/plants/cornus-mas/common-name/cornelian-cherry/"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "color": "dark",
+   "tags": [
+    "Near-black"
+   ],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "ak-zogal",
+   "name": "Ak-Zogal",
+   "aliases": [],
+   "summary": "Azerbaijani cultivar from the Institute of Genetics and Selection.",
+   "description": "A cultivar from the Azerbaijan Institute of Genetics and Selection, listed in a cultivar review but with no fruit details recorded there.",
+   "one_liner": "The Ak-Zogal selection we're still learning about",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": {
+    "name": "Azerbaijan Institute of Genetics and Selection",
+    "kind": "university",
+    "short": "Azerbaijan Inst."
+   },
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "armudi-zogal",
+   "name": "Armudi-Zogal",
+   "aliases": [],
+   "summary": "Azerbaijani cultivar from the Institute of Genetics and Selection.",
+   "description": "A cultivar from the Azerbaijan Institute of Genetics and Selection, listed in a cultivar review but with no fruit details recorded there.",
+   "one_liner": "The Armudi-Zogal selection we're still learning about",
+   "refs": [
+    "https://www.treesandshrubsonline.org/articles/cornus/cornus-mas-cultivars-a-g/"
+   ],
+   "breeder": {
+    "name": "Azerbaijan Institute of Genetics and Selection",
+    "kind": "university",
+    "short": "Azerbaijan Inst."
+   },
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "bordo",
+   "name": "Bordo",
+   "aliases": [],
+   "summary": "Romanian cultivar selected from wild plants, kept at the Pitești fruit institute.",
+   "description": "A Romanian cultivar selected from wild-growing cornelian cherries and held in the field collection of the Research Institute for Fruit Growing at Pitești-Mărăcineni, where it is recorded as an improved cultivar. No fruit details are published in that record.",
+   "one_liner": "The Bordo selection we're still learning about",
+   "refs": [
+    "https://www.genesys-pgr.org/a/6598d6d2-8ca0-4458-a711-2a107c08249f"
+   ],
+   "breeder": null,
+   "awards": [],
+   "notes": [],
+   "tags": [],
+   "fruit": "cornelian",
+   "first_seen": "2027-01-02"
   }
  ],
  "listings": [
